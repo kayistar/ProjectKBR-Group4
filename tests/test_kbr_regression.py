@@ -131,6 +131,37 @@ def test_t5_five_education_cards():
         assert "Disclaimer" in card
 
 
+def test_t6_promethazine_and_sympathomimetic_safety():
+    eng = KBRKnowledgeEngine()
+
+    # 1. Promethazine (ZAT-035): HALMEZIN, PROMEDEX Sirup, ZENIREX terdeteksi ZAT-035
+    prom_slugs = [
+        p["slug"] for p in eng.products.values()
+        if any(k in p["nama"].upper() for k in ("HALMEZIN", "PROMEDEX SYRUP", "ZENIREX"))
+    ]
+    assert len(prom_slugs) >= 3, f"Produk promethazine ditemukan: {prom_slugs}"
+    for s in prom_slugs:
+        assert "ZAT-035" in eng.products[s]["zids"], f"{s} tidak mendeteksi ZAT-035 (Promethazine)"
+
+    # Promethazine ditolak di T1 untuk BPH, glaukoma sudut sempit, dan lansia >= 65 th
+    for kond in ("pembesaran_prostat_bph", "glaukoma_sudut_sempit", "lansia_65_plus"):
+        rec = eng.recommend_t1(["SYMP:0000025"], durasi_hari=2, umur_tahun=70 if kond == "lansia_65_plus" else 55, kondisi=[kond], top_n=50)
+        for item in rec["rekomendasi_produk"]:
+            assert "promethazine" not in item["komposisi"].lower(), f"Promethazine lolos untuk {kond}: {item['nama']}"
+
+    # Promethazine ditolak di T4 untuk BPH & menghasilkan alternatif aman
+    s_prom = eng.safe_substitution_t4(prom_slugs[0], "pembesaran_prostat_bph")
+    assert any("Promethazine" in a for a in s_prom["alasan_penolakan"])
+    assert len(s_prom["alternatif_aman"]) >= 1
+
+    # 2. PPA (ZAT-032), Ephedrine (ZAT-033), Ethylephedrine (ZAT-034) ditolak untuk hipertensi!
+    rec_ht = eng.recommend_t1(["SYMP:0000025"], durasi_hari=2, umur_tahun=50, kondisi=["hipertensi_tidak_terkontrol"], top_n=100)
+    for item in rec_ht["rekomendasi_produk"]:
+        komp = item["komposisi"].lower()
+        assert "phenylpropanolamine" not in komp, f"PPA lolos untuk hipertensi: {item['nama']}"
+        assert "ephedrine" not in komp and "efedrin" not in komp, f"Ephedrine/Ethylephedrine lolos untuk hipertensi: {item['nama']}"
+
+
 if __name__ == "__main__":
     test_t1_five_scenarios()
     print("[PASS] T1: 5 skenario rekomendasi personal")
@@ -142,4 +173,6 @@ if __name__ == "__main__":
     print("[PASS] T4: 3 skenario substitusi aman")
     test_t5_five_education_cards()
     print("[PASS] T5: 5 kartu edukasi & explainability")
+    test_t6_promethazine_and_sympathomimetic_safety()
+    print("[PASS] T6: Keamanan Promethazine (BPH/glaukoma/lansia) & PPA/Ephedrine/Ethylephedrine (hipertensi)")
     print("=== SEMUA UJI REGRESI LULUS 100% ===")

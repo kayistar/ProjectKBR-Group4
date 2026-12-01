@@ -10,11 +10,11 @@ Repositori proyek **Knowledge-Based Reasoning (KBR) — Kelompok 4 (UNS)** untuk
 
 | Task | Deskripsi | Implementasi Utama |
 | :--- | :--- | :--- |
-| **T1 — Rekomendasi Terapi Personal** | Input gejala, durasi, umur, berat badan, kondisi khusus, obat rutin, dan alergi $\rightarrow$ 1–3 produk aman + aturan pakai + peringatan + triase (`Pantau` / `TanyaApoteker` / `SegeraKeDokter`). | `scrape/kbr_engine.py` (`recommend_t1`), `queries/q5_rekomendasi.rq` |
-| **T2 — Alternatif Lebih Murah** | Membandingkan produk dengan kandungan zat aktif identik & satuan sebanding (`mL`/`tablet`/`sachet`) dari `data/apotek/harga_per_unit.csv`, mengecualikan produk rusak/kosong (`dikecualikan.csv`). | `scrape/kbr_engine.py` (`cheaper_alternatives_t2`), `queries/q6_alternatif_murah.rq` |
+| **T1 — Rekomendasi Terapi Personal** | Input gejala, durasi, umur, kondisi khusus, obat rutin, dan alergi $\rightarrow$ 1–3 produk aman + aturan pakai + peringatan + triase (`Pantau` / `TanyaApoteker` / `SegeraKeDokter`). *Catatan:* berat badan (`bb_min_swamedikasi_kg` & `dosis_mg_per_kg`) ditampilkan sebagai catatan rujukan pada kartu edukasi, bukan kalkulator dosis per produk. | `scrape/kbr_engine.py` (`recommend_t1` untuk filtering & ranking personal); `queries/q5_rekomendasi.rq` (contoh filter SPARQL batuk kering bebas kontraindikasi hipertensi) |
+| **T2 — Alternatif Lebih Murah** | Membandingkan produk dengan kandungan zat aktif identik & satuan sebanding (`mL`/`tablet`/`sachet`) serta alternatif mono-kandungan dari `data/apotek/harga_per_unit.csv`, mengecualikan produk rusak/kosong (`dikecualikan.csv`). | `scrape/kbr_engine.py` (`cheaper_alternatives_t2`), `queries/q6_alternatif_murah.rq` |
 | **T3 — Skrining Keranjang & Obat Rutin** | Mendeteksi `DuplikasiKandungan`, `DuplikasiKelasATC` (ATC Level-4), interaksi obat kurasi + DDInter (termasuk `InteraksiUnknown`), konflik jadwal makan, dan kontraindikasi kondisi. | `scrape/kbr_engine.py` (`screen_cart_t3`), `queries/q7_keranjang.rq`, `queries/q4_skenario_pasien_actifed_digoxin.rq` |
-| **T4 — Substitusi Aman** | Mengganti produk yang mengandung zat kontraindikasi (mis. PSE pada hipertensi, CTM pada BPH, Ibuprofen pada tukak lambung) dengan alternatif aman yang tetap mencakup keluhan pasien. | `scrape/kbr_engine.py` (`safe_substitution_t4`), `queries/q8_substitusi_aman.rq` |
-| **T5 — Kartu Edukasi & Explainability** | Menghasilkan kartu edukasi Markdown lengkap dengan bahasa awam, cara pakai, pantangan, alergi silang (OpenFDA/DailyMed), rantai bukti interaksi (`SumberBukti`), serta pemisahan antara inferensi aturan vs data kurasi. | `scrape/kbr_engine.py` (`generate_education_card_t5`), `out/kartu_edukasi/`, `queries/q9_kartu_edukasi.rq` |
+| **T4 — Substitusi Aman** | Mengganti produk yang mengandung zat kontraindikasi (mis. PSE/PPA/Ephedrine/Ethylephedrine pada hipertensi, CTM/Promethazine pada BPH/glaukoma/lansia, Ibuprofen pada tukak lambung) dengan alternatif aman yang tetap mencakup keluhan pasien. | `scrape/kbr_engine.py` (`safe_substitution_t4`), `queries/q8_substitusi_aman.rq` |
+| **T5 — Kartu Edukasi & Explainability** | Menghasilkan kartu edukasi Markdown lengkap dengan bahasa awam, cara pakai, catatan batas BB/umur, pantangan, alergi silang (OpenFDA/DailyMed), rantai bukti interaksi (`SumberBukti`), serta pemisahan antara inferensi aturan vs data kurasi. | `scrape/kbr_engine.py` (`generate_education_card_t5`), `out/kartu_edukasi/`, `queries/q9_kartu_edukasi.rq` |
 
 ---
 
@@ -52,16 +52,23 @@ ProjectKBR-Group4/
 
 | Berkas Ontologi | Kelas | Object Prop | Data Prop | Individu | Logical Axioms | Total Axioms | DL / SWRL |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| `out/kb_v2_reasoned.owl` (`measure_kb_v2.tsv`) | 115 | 21 | 47 | 546 | 8,741 | 10,169 | **SROIQ(D) + 11 SWRL (OWL 2 DL)** |
-| `out/kb_v2_lengkap.owl` (`measure_kb_v2_lengkap.tsv`) | 953 | 55 | 47 | 546 | 10,760 | 21,228 | **SROIQ(D) + 11 SWRL (OWL 2 DL)** |
+| `out/kb_v2_reasoned.owl` (`measure_kb_v2.tsv`) | 119 | 21 | 47 | 552 | 8,996 | 10,440 | **SROIQ(D) + 11 SWRL (OWL 2 DL)** |
+| `out/kb_v2_lengkap.owl` (`measure_kb_v2_lengkap.tsv`) | 957 | 55 | 47 | 552 | 11,015 | 21,499 | **SROIQ(D) + 11 SWRL (OWL 2 DL)** |
 
-**Hasil Inferensi Murni Reasoner HermiT (0 asserted $\rightarrow$ dimaterialisasi oleh HermiT dengan `owl:AllDisjointClasses` & *closure axiom*):**
-- `ObatBatukMurni` (R-01): **118** produk
-- `ObatPilekMurni` (R-02): **158** produk
-- `ObatKombinasiBatukPilek`: **96** produk
-- `_AH1Product` (R-03, pemicu peringatan kantuk): **190** produk
-- `_DekongestanProduct` (R-04, Phenylephrine): **18** produk
-- `ProdukDenganPSE` (R-04 & R-08, kontraindikasi hipertensi): **83** produk
+**Hasil Inferensi Murni Reasoner HermiT (35 zat aktif; 0 asserted $\rightarrow$ dimaterialisasi di `out/kb_v2_reasoned.owl`):**
+- `ObatBatukMurni` (R-01): **87** produk
+- `ObatPilekMurni` (R-02): **159** produk
+- `ObatKombinasiBatukPilek`: **102** produk
+- `_AH1Product` (R-03, termasuk Promethazine): **193** produk
+- `_DekongestanProduct` (R-04, termasuk PSE, PE, PPA, Ephedrine, Ethylephedrine): **77** produk
+- `ProdukDenganPSE` (R-08): **83** produk
+- `KasusPolifarmasi` ($\mathcal{Q}$, $\ge 2$ obat): **3** kasus uji
+- `DuplikasiKandungan` (**inferensi SWRL-R07/R08/R10 oleh HermiT**): **2** kasus uji (`kasus_DobelParacetamol`, `kasus_KomixActifed`)
+
+### Batasan Data & Pembagian Peran (OWL vs Engine)
+- **OWL 2 DL (`kb_v2_reasoned.owl`) + HermiT:** menyimpan struktur pengetahuan, klasifikasi produk berbasis TBox/GCI, serta inferensi `ClassAssertion` SWRL (`DuplikasiKandungan`). Aturan SWRL bertipe `ObjectPropertyAssertion` (`SWRL-R01` s.d. `SWRL-R06`, `R09`, `R11`) tersimpan valid sebagai `swrl:Imp` dan dieksekusi langsung saat reasoning interaktif di Protégé/HermiT (tidak dimaterialisasi massal oleh ROBOT `--axiom-generators ClassAssertion`).
+- **Engine Python (`scrape/kbr_engine.py` & `app.py`):** menangani penyaringan multi-parameter personal (umur, durasi gejala, kondisi penyerta, obat rutin, alergi) dan perankingan rekomendasi.
+- **Cakupan Harga & Zat:** dari 933 produk katalog K24Klik, **710** memiliki harga per unit terurai penuh (`status_parsing=ok`), **118** perkiraan per kemasan, dan **105** tanpa harga. Zat minor/eksipien non-target (menthol, amonium klorida, vitamin C, zinc) belum masuk 35 zat kurasi.
 
 ---
 

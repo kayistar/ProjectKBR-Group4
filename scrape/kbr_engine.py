@@ -69,7 +69,7 @@ class KBRKnowledgeEngine:
 
         # Load clean cough/cold products (+ OTC antipyretic/NSAID like Ibuprofen from produk_detail.csv)
         self.products = {}
-        otc_zids = {f"ZAT-{i:03d}" for i in range(1, 12)} | {"ZAT-030", "ZAT-031"}
+        otc_zids = {f"ZAT-{i:03d}" for i in range(1, 12)} | {"ZAT-030", "ZAT-031", "ZAT-032", "ZAT-033", "ZAT-034", "ZAT-035"}
         raw_sources = (
             load_csv("data/apotek/produk_batuk.csv")
             + load_csv("data/apotek/produk_pilek.csv")
@@ -305,10 +305,10 @@ class KBRKnowledgeEngine:
                     break
 
                 # Check sedative / decongestant side-effect warnings (R-03, R-04)
-                if zid in ("ZAT-006", "ZAT-007", "ZAT-030", "ZAT-031"):
-                    prod_warnings.append(f"[R-03] Mengandung {self.zat_by_id[zid]['nama_zat']}: menyebabkan mengantuk berat, jangan berkendara.")
-                if zid in ("ZAT-004", "ZAT-005"):
-                    prod_warnings.append(f"[R-04] Mengandung {self.zat_by_id[zid]['nama_zat']}: risiko palpitasi/jantung berdebar, hindari kafein berlebih.")
+                if zid in ("ZAT-006", "ZAT-007", "ZAT-030", "ZAT-031", "ZAT-035"):
+                    prod_warnings.append(f"[R-03] Mengandung {self.zat_by_id[zid]['nama_zat']}: menyebabkan mengantuk berat & efek antikolinergik, jangan berkendara.")
+                if zid in ("ZAT-004", "ZAT-005", "ZAT-032", "ZAT-033", "ZAT-034"):
+                    prod_warnings.append(f"[R-04] Mengandung {self.zat_by_id[zid]['nama_zat']}: risiko palpitasi/jantung berdebar & vasokonstriksi, hindari kafein berlebih.")
 
             if blocked:
                 continue
@@ -630,9 +630,9 @@ class KBRKnowledgeEngine:
         md.append("\n## 3. Peringatan Efek Samping, Kondisi Khusus, & Alergi")
         for zid in p["zids"]:
             zname = self.zat_by_id[zid]["nama_zat"]
-            if zid in ("ZAT-006", "ZAT-007", "ZAT-030", "ZAT-031"):
+            if zid in ("ZAT-006", "ZAT-007", "ZAT-030", "ZAT-031", "ZAT-035"):
                 md.append(f"- **[Kesimpulan Aturan R-03]** Mengandung **{zname}** $\\rightarrow$ efek samping **Mengantuk berat** (dilarang berkendara/mengoperasikan mesin).")
-            if zid in ("ZAT-004", "ZAT-005"):
+            if zid in ("ZAT-004", "ZAT-005", "ZAT-032", "ZAT-033", "ZAT-034"):
                 md.append(f"- **[Kesimpulan Aturan R-04 & R-08]** Mengandung **{zname}** $\\rightarrow$ risiko **Palpitasi** & **Kontraindikasi Hipertensi Tidak Terkontrol**.")
             al = self.alergi_map[zid]
             md.append(f"- **[Alergi Silang — {al['status_sumber']}]** {zname}: waspada alergi silang dengan *{al['pemicu_alergi_silang']}* ([Sumber]({al['url_sumber']})).")

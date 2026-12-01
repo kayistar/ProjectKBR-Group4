@@ -1,18 +1,31 @@
 zatA,zatB,keparahan,tindakLanjut,penjelasan
-Alpha-Mangostin,Simvastatin,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Interaksi Major: Alpha-Mangostin inhibisi CYP3A4 → akumulasi Simvastatin
-Ibuprofen,Warfarin,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Interaksi Major: Ibuprofen inhibisi COX-1 + efek anti-agregasi → risiko perdarahan GI bersama Warfarin
-Itraconazole,Simvastatin,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Interaksi Major: Itraconazole inhibisi CYP3A4 → akumulasi Simvastatin → risiko rhabdomyolysis
-Ketoconazole,Atorvastatin,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Interaksi Major: Ketoconazole inhibisi CYP3A4 → toksisitas Atorvastatin
-Omeprazole,Clopidogrel,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Interaksi Major: Omeprazole inhibisi CYP2C19 → penurunan efikasi Clopidogrel
-Cetirizine,Chlorpheniramine (CTM),Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri,"Interaksi Moderate: Cetirizine + CTM → kehilangan keunggulan non-sedatif, penekanan SSP aditif"
-Cetirizine,Chlorpheniramine (CTM),Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri (Self-Monitor),"Interaksi Moderate: Cetirizine + CTM → kehilangan keunggulan non-sedatif, penekanan SSP aditif"
-Chlorpheniramine (CTM),Dextromethorphan,Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri,"Interaksi Moderate: CTM + DXM (dalam obat flu kombinasi) → depresan SSP aditif, mengantuk"
-Chlorpheniramine (CTM),Diphenhydramine,Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri,"Interaksi Moderate: CTM + DXM (dalam obat flu kombinasi) → depresan SSP aditif, mengantuk"
-Chlorpheniramine (CTM),Dextromethorphan,Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri (Self-Monitor),"Interaksi Moderate: CTM + DXM (dalam obat flu kombinasi) → depresan SSP aditif, mengantuk"
-Chlorpheniramine (CTM),Diphenhydramine,Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri (Self-Monitor),"Interaksi Moderate: CTM + DXM (dalam obat flu kombinasi) → depresan SSP aditif, mengantuk"
-Chlorpheniramine (CTM),Dextromethorphan,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Interaksi Moderate: CTM + Diphenhydramine → duplikasi antihistamin H1 → sedasi berat
-Chlorpheniramine (CTM),Diphenhydramine,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Interaksi Moderate: CTM + Diphenhydramine → duplikasi antihistamin H1 → sedasi berat
-Paracetamol,Warfarin,Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri,Interaksi Moderate: Paracetamol dosis tinggi → peningkatan INR ringan pada pasien Warfarin
-Paracetamol,Warfarin,Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri (Self-Monitor),Interaksi Moderate: Paracetamol dosis tinggi → peningkatan INR ringan pada pasien Warfarin
-Phenylephrine,Digoxin,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Interaksi Moderate: Phenylephrine alfa-1 → aritmia pada jantung terdigitalisasi
-Pseudoephedrine,Digoxin,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Interaksi Moderate: Pseudoephedrine stimulasi adrenergik + Digoxin → risiko aritmia
+Alpha-Mangostin,Simvastatin,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Alpha-Mangostin + Simvastatin (Major)
+Amlodipine,Simvastatin,Interaksi Major (Kontraindikasi Klinis),Konsultasikan ke Apoteker,Amlodipine + Simvastatin (Major)
+Atorvastatin,Ketoconazole,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Ketoconazole + Atorvastatin (Major)
+Ciprofloxacin,Glimepiride,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Ciprofloxacin + Glimepiride (Major)
+Clopidogrel,Omeprazole,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Omeprazole + Clopidogrel (Major)
+Itraconazole,Simvastatin,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Itraconazole + Simvastatin (Major)
+Warfarin,Ibuprofen,Interaksi Major (Kontraindikasi Klinis),Segera ke Dokter / IGD,Ibuprofen + Warfarin (Major)
+Ciprofloxacin,Omeprazole,Interaksi Minor (Risiko Klinis Rendah),Pantau Mandiri,Omeprazole + Ciprofloxacin (Minor)
+Glimepiride,Metformin,Interaksi Minor (Risiko Klinis Rendah),Pantau Mandiri,Glimepiride + Metformin (Minor)
+Amlodipine,Alpha-Mangostin,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Alpha-Mangostin + Amlodipine (Moderate)
+Amlodipine,Ibuprofen,Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri,Amlodipine + Ibuprofen (Moderate)
+Captopril,Ibuprofen,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Captopril + Ibuprofen (Moderate)
+Captopril,Diphenhydramine,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Diphenhydramine + Captopril (DDInter: Moderate)
+Cetirizine,Chlorpheniramine (CTM),Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri,Cetirizine + Chlorpheniramine (Moderate)
+Chlorpheniramine (CTM),Dextromethorphan,Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri,Chlorpheniramine + Dextromethorphan (Moderate)
+Chlorpheniramine (CTM),Diphenhydramine,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Chlorpheniramine + Diphenhydramine (Moderate)
+Ciprofloxacin,Ibuprofen,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Ibuprofen + Ciprofloxacin (DDInter: Moderate)
+Clopidogrel,Ibuprofen,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Ibuprofen + Clopidogrel (DDInter: Moderate)
+Digoxin,Ibuprofen,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Ibuprofen + Digoxin (DDInter: Moderate)
+Digoxin,Phenylephrine,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Phenylephrine + Digoxin (Moderate)
+Digoxin,Pseudoephedrine,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Pseudoephedrine + Digoxin (Moderate)
+Glimepiride,Ibuprofen,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Ibuprofen + Glimepiride (DDInter: Moderate)
+Glimepiride,Phenylephrine,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Phenylephrine + Glimepiride (DDInter: Moderate)
+Ibuprofen,Metformin,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Ibuprofen + Metformin (DDInter: Moderate)
+Metformin,Phenylephrine,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Phenylephrine + Metformin (DDInter: Moderate)
+Pseudoephedrine,Glimepiride,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Pseudoephedrine + Glimepiride (DDInter: Moderate)
+Pseudoephedrine,Metformin,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Pseudoephedrine + Metformin (DDInter: Moderate)
+Warfarin,Curcumin,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Curcumin + Warfarin (Moderate)
+Warfarin,Gingerol,Interaksi Moderate (Perlu Pemantauan Klinis),Konsultasikan ke Apoteker,Gingerol + Warfarin (Moderate)
+Warfarin,Paracetamol,Interaksi Moderate (Perlu Pemantauan Klinis),Pantau Mandiri,Paracetamol + Warfarin (Moderate)

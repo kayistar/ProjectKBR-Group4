@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KBR Group 4 — Test UI (T1–T5)</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --primary: #0969da;
+      --green: #1a7f37;
+      --amber: #9a6700;
+      --red: #cf222e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.5;
+    }
+    header {
+      background: #fff; border-bottom: 1px solid var(--border); padding: 14px 24px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+    }
+    header h1 { margin: 0; font-size: 18px; }
+    header span { font-size: 13px; color: var(--muted); }
+    .container { max-width: 1050px; margin: 20px auto; padding: 0 16px; }
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; }
+    .tab-btn {
+      padding: 8px 14px; border: 1px solid var(--border); background: #fff; border-radius: 6px;
+      cursor: pointer; font-weight: 600; font-size: 13px; color: var(--text);
+    }
+    .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .panel { display: none; background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 18px; }
+    .panel.active { display: block; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 14px; }
+    label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; color: var(--muted); }
+    input[type="text"], input[type="number"], select {
+      width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 14px;
+    }
+    .checks { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .check-pill {
+      display: inline-flex; align-items: center; gap: 5px; padding: 4px 9px;
+      border: 1px solid var(--border); border-radius: 999px; font-size: 12px; background: #fff; cursor: pointer;
+    }
+    .btn {
+      padding: 9px 16px; background: var(--primary); color: #fff; border: none; border-radius: 6px;
+      cursor: pointer; font-weight: 600; font-size: 14px;
+    }
+    .btn-ghost {
+      padding: 6px 10px; background: #f3f4f6; color: var(--text); border: 1px solid var(--border);
+      border-radius: 6px; cursor: pointer; font-size: 12px; margin-right: 6px; margin-bottom: 6px;
+    }
+    .result-box { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .badge {
+      display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #fff;
+    }
+    .badge.Pantau { background: var(--green); }
+    .badge.TanyaApoteker { background: var(--amber); }
+    .badge.SegeraKeDokter { background: var(--red); }
+    .item-card {
+      border: 1px solid var(--border); border-radius: 6px; padding: 12px; margin-top: 10px; background: #fafbfc;
+    }
+    pre {
+      background: #0d1117; color: #e6edf3; padding: 12px; border-radius: 6px;
+      overflow-x: auto; font-size: 12px; white-space: pre-wrap;
+    }
+    .muted { color: var(--muted); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>KBR Group 4 — Sandbox Uji T1–T5</h1>
+    <span>Basis: KB v2.0 (SROIQ(D) + 11 SWRL) • 345+ Produk K24Klik • 31 Zat Aktif</span>
+  </header>
+
+  <div class="container">
+    <datalist id="product-list"></datalist>
+    <datalist id="zat-list"></datalist>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('t1', this)">T1: Rekomendasi Personal</button>
+      <button class="tab-btn" onclick="switchTab('t2', this)">T2: Alternatif Lebih Murah</button>
+      <button class="tab-btn" onclick="switchTab('t3', this)">T3: Skrining Keranjang</button>
+      <button class="tab-btn" onclick="switchTab('t4', this)">T4: Substitusi Aman</button>
+      <button class="tab-btn" onclick="switchTab('t5', this)">T5: Kartu Edukasi</button>
+    </div>
+
+    <!-- T1 -->
+    <section id="panel-t1" class="panel active">
+      <div style="margin-bottom:10px">
+        <span class="muted">Preset cepat:</span>
+        <button class="btn-ghost" onclick="presetT1('kering')">Batuk Kering Dewasa</button>
+        <button class="btn-ghost" onclick="presetT1('anak4')">Batuk Berdahak Anak 4 th</button>
+        <button class="btn-ghost" onclick="presetT1('hipertensi')">Hipertensi + Hidung Tersumbat</button>
+        <button class="btn-ghost" onclick="presetT1('demam5')">Demam 5 Hari (Red Flag Durasi)</button>
+      </div>
+      <label>Gejala / Keluhan</label>
+      <div id="t1-symptoms" class="checks"></div>
+      <div class="grid">
+        <div><label>Durasi (hari)</label><input id="t1-durasi" type="number" value="2" min="1" /></div>
+        <div><label>Umur (tahun)</label><input id="t1-umur" type="number" value="28" min="0" step="0.5" /></div>
+        <div><label>Obat Rutin (pisahkan koma)</label><input id="t1-rutin" type="text" list="zat-list" placeholder="mis: Digoxin, Warfarin" /></div>
+        <div><label>Alergi (pisahkan koma)</label><input id="t1-alergi" type="text" placeholder="mis: paracetamol, nsaid" /></div>
+      </div>
+      <label>Kondisi Khusus Pasien</label>
+      <div id="t1-kondisi" class="checks"></div>
+      <button class="btn" onclick="runT1()">Jalankan T1</button>
+      <div id="out-t1" class="result-box"></div>
+    </section>
+
+    <!-- T2 -->
+    <section id="panel-t2" class="panel">
+      <div class="grid">
+        <div>
+          <label>Pilih / Ketik Nama Produk</label>
+          <input id="t2-prod" type="text" list="product-list" value="PROCOLD-FLU&BATUK-CAPL-6S-STRIP-24S-2072" />
+        </div>
+      </div>
+      <button class="btn" onclick="runT2()">Cari Alternatif Lebih Murah</button>
+      <div id="out-t2" class="result-box"></div>
+    </section>
+
+    <!-- T3 -->
+    <section id="panel-t3" class="panel">
+      <div style="margin-bottom:10px">
+        <span class="muted">Preset cepat:</span>
+        <button class="btn-ghost" onclick="presetT3('paracetamol')">Dobel Paracetamol</button>
+        <button class="btn-ghost" onclick="presetT3('komix_actifed')">Komix + Actifed</button>
+        <button class="btn-ghost" onclick="presetT3('actifed_digoxin')">Actifed + Digoxin Rutin</button>
+      </div>
+      <div class="grid">
+        <div><label>Produk 1</label><input id="t3-p1" type="text" list="product-list" value="KOMIX-JERUK-NIPIS-7ML-SACH-30S-8909" /></div>
+        <div><label>Produk 2 (opsional)</label><input id="t3-p2" type="text" list="product-list" value="ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275" /></div>
+        <div><label>Obat Rutin (pisahkan koma)</label><input id="t3-rutin" type="text" list="zat-list" placeholder="mis: Digoxin" /></div>
+        <div><label>Kondisi Pasien (opsional)</label><select id="t3-kond"><option value="">-- Tidak ada --</option></select></div>
+      </div>
+      <button class="btn" onclick="runT3()">Skrining Keranjang</button>
+      <div id="out-t3" class="result-box"></div>
+    </section>
+
+    <!-- T4 -->
+    <section id="panel-t4" class="panel">
+      <div style="margin-bottom:10px">
+        <span class="muted">Preset cepat:</span>
+        <button class="btn-ghost" onclick="presetT4('ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275','hipertensi_tidak_terkontrol')">Actifed + Hipertensi</button>
+        <button class="btn-ghost" onclick="presetT4('KOMIX-JERUK-NIPIS-7ML-SACH-30S-8909','pembesaran_prostat_bph')">Komix + BPH</button>
+        <button class="btn-ghost" onclick="presetT4('PRORIS-200MG-CAPL-100S-19570','tukak_lambung_gerd')">Proris (Ibuprofen) + Tukak Lambung</button>
+      </div>
+      <div class="grid">
+        <div><label>Produk Awal</label><input id="t4-prod" type="text" list="product-list" value="ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275" /></div>
+        <div><label>Kondisi Pasien</label><select id="t4-kond"></select></div>
+      </div>
+      <button class="btn" onclick="runT4()">Cari Substitusi Aman</button>
+      <div id="out-t4" class="result-box"></div>
+    </section>
+
+    <!-- T5 -->
+    <section id="panel-t5" class="panel">
+      <div class="grid">
+        <div>
+          <label>Pilih Produk untuk Kartu Edukasi</label>
+          <input id="t5-prod" type="text" list="product-list" value="ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275" />
+        </div>
+      </div>
+      <button class="btn" onclick="runT5()">Tampilkan Kartu Edukasi</button>
+      <div id="out-t5" class="result-box"></div>
+    </section>
+  </div>
+
+  <script>
+    let META = null;
+
+    function switchTab(id, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('panel-' + id).classList.add('active');
+    }
+
+    async function postJSON(url, data) {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+      return res.json();
+    }
+
+    function esc(s) {
+      return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+    async function initMeta() {
+      const res = await fetch('/api/meta');
+      META = await res.json();
+
+      const pList = document.getElementById('product-list');
+      META.products.forEach(p => {
+        const opt = document.createElement('option');
+        opt.value = p.slug;
+        opt.label = `${p.nama} (${p.komposisi})`;
+        pList.appendChild(opt);
+      });
+
+      const zList = document.getElementById('zat-list');
+      META.zat_list.forEach(z => {
+        const opt = document.createElement('option');
+        opt.value = z.nama;
+        zList.appendChild(opt);
+      });
+
+      const sympBox = document.getElementById('t1-symptoms');
+      META.symptoms.forEach(s => {
+        const lbl = document.createElement('label');
+        lbl.className = 'check-pill';
+        lbl.innerHTML = `<input type="checkbox" name="symp" value="${esc(s.id)}"> ${esc(s.label)} ${s.kategori==='GejalaRedFlag'?'(Red Flag)':''}`;
+        sympBox.appendChild(lbl);
+      });
+
+      const kondBox = document.getElementById('t1-kondisi');
+      const t3Sel = document.getElementById('t3-kond');
+      const t4Sel = document.getElementById('t4-kond');
+      META.kondisi_list.forEach(k => {
+        const lbl = document.createElement('label');
+        lbl.className = 'check-pill';
+        lbl.innerHTML = `<input type="checkbox" name="kond" value="${esc(k.id)}"> ${esc(k.label)}`;
+        kondBox.appendChild(lbl);
+
+        t3Sel.add(new Option(k.label, k.id));
+        t4Sel.add(new Option(k.label, k.id));
+      });
+    }
+
+    function presetT1(mode) {
+      document.querySelectorAll('input[name="symp"]').forEach(c => c.checked = false);
+      document.querySelectorAll('input[name="kond"]').forEach(c => c.checked = false);
+      document.getElementById('t1-rutin').value = '';
+      document.getElementById('t1-alergi').value = '';
+      if (mode === 'kering') {
+        document.querySelector('input[name="symp"][value="SYMP:0000025"]').checked = true;
+        document.getElementById('t1-durasi').value = 2; document.getElementById('t1-umur').value = 28;
+      } else if (mode === 'anak4') {
+        document.querySelector('input[name="symp"][value="SYMP:0020027"]').checked = true;
+        document.getElementById('t1-durasi').value = 2; document.getElementById('t1-umur').value = 4;
+      } else if (mode === 'hipertensi') {
+        document.querySelector('input[name="symp"][value="SYMP:0000869"]').checked = true;
+        document.querySelector('input[name="kond"][value="hipertensi_tidak_terkontrol"]').checked = true;
+        document.getElementById('t1-durasi').value = 2; document.getElementById('t1-umur').value = 50;
+      } else if (mode === 'demam5') {
+        document.querySelector('input[name="symp"][value="SYMP:0000613"]').checked = true;
+        document.getElementById('t1-durasi').value = 5; document.getElementById('t1-umur').value = 30;
+      }
+      runT1();
+    }
+
+    async function runT1() {
+      const gejala_ids = [...document.querySelectorAll('input[name="symp"]:checked')].map(c => c.value);
+      const kondisi = [...document.querySelectorAll('input[name="kond"]:checked')].map(c => c.value);
+      const obat_rutin = document.getElementById('t1-rutin').value.split(',').map(s => s.trim()).filter(Boolean);
+      const alergi_keywords = document.getElementById('t1-alergi').value.split(',').map(s => s.trim()).filter(Boolean);
+      const data = await postJSON('/api/t1', {
+        gejala_ids, kondisi, obat_rutin, alergi_keywords,
+        durasi_hari: document.getElementById('t1-durasi').value,
+        umur_tahun: document.getElementById('t1-umur').value,
+      });
+      let html = `<div>Triase: <span class="badge ${esc(data.triase)}">${esc(data.triase)}</span></div>`;
+      if (data.peringatan?.length) {
+        html += '<ul>' + data.peringatan.map(w => `<li>${esc(w)}</li>`).join('') + '</ul>';
+      }
+      (data.rekomendasi_produk || []).forEach(p => {
+        html += `<div class="item-card">
+          <strong>${esc(p.nama)}</strong><br/>
+          <span class="muted">${esc(p.komposisi)} | Harga: ${p.harga_rp ? 'Rp'+p.harga_rp : '-'}</span>
+          <ul>${p.aturan_pakai_per_zat.map(a => `<li><b>${esc(a.zat)}</b>: ${esc(a.dosis)} (${esc(a.frekuensi)}, ${esc(a.waktu_minum)}, maks ${esc(a.maks_hari)})</li>`).join('')}</ul>
+          <div class="muted">Peringatan: ${p.peringatan_produk.map(esc).join(' | ')}</div>
+        </div>`;
+      });
+      document.getElementById('out-t1').innerHTML = html;
+    }
+
+    async function runT2() {
+      const data = await postJSON('/api/t2', { product: document.getElementById('t2-prod').value });
+      if (data.error) { document.getElementById('out-t2').innerHTML = esc(data.error); return; }
+      const pa = data.produk_awal;
+      let html = `<div class="item-card"><strong>Produk Awal: ${esc(pa.nama)}</strong><br/>
+        <span class="muted">Zat: ${esc(pa.zids.join(', '))} | Harga/unit: Rp${esc(pa.harga_per_unit)} / ${esc(pa.satuan_unit)}</span></div>`;
+      html += '<h4>(a) Alternatif Kandungan Identik Lebih Murah</h4>';
+      html += data.alternatif_lebih_murah.length
+        ? data.alternatif_lebih_murah.map(a => `<div class="item-card"><b>${esc(a.nama)}</b> — Rp${esc(a.harga_per_unit)}/${esc(a.satuan_unit)} (hemat Rp${esc(a.hemat_per_unit_rp)}/unit)</div>`).join('')
+        : '<p class="muted">Tidak ada yang lebih murah dengan satuan sebanding.</p>';
+      if (data.alternatif_mono_kandungan?.length) {
+        html += '<h4>(b) Alternatif Mono-Kandungan Lebih Murah</h4>';
+        html += data.alternatif_mono_kandungan.map(m => `<div class="item-card"><b>${esc(m.nama)}</b> (${esc(m.zat_tunggal)}) — Rp${esc(m.harga_per_unit)}/${esc(m.satuan_unit)}</div>`).join('');
+      }
+      document.getElementById('out-t2').innerHTML = html;
+    }
+
+    function presetT3(mode) {
+      if (mode === 'paracetamol') {
+        document.getElementById('t3-p1').value = 'PROCOLD-FLU&BATUK-CAPL-6S-STRIP-24S-2072';
+        document.getElementById('t3-p2').value = 'SANMOL-F-650MG-TAB-4S-STRIP-25S-17789';
+        document.getElementById('t3-rutin').value = '';
+      } else if (mode === 'komix_actifed') {
+        document.getElementById('t3-p1').value = 'KOMIX-JERUK-NIPIS-7ML-SACH-30S-8909';
+        document.getElementById('t3-p2').value = 'ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275';
+        document.getElementById('t3-rutin').value = '';
+      } else if (mode === 'actifed_digoxin') {
+        document.getElementById('t3-p1').value = 'ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275';
+        document.getElementById('t3-p2').value = '';
+        document.getElementById('t3-rutin').value = 'Digoxin';
+      }
+      runT3();
+    }
+
+    async function runT3() {
+      const products = [document.getElementById('t3-p1').value, document.getElementById('t3-p2').value].map(s => s.trim()).filter(Boolean);
+      const obat_rutin = document.getElementById('t3-rutin').value.split(',').map(s => s.trim()).filter(Boolean);
+      const kond = document.getElementById('t3-kond').value;
+      const data = await postJSON('/api/t3', { products, obat_rutin, kondisi: kond ? [kond] : [] });
+      let html = `<div>Triase Akhir: <span class="badge ${esc(data.triase_akhir)}">${esc(data.triase_akhir)}</span> (${data.jumlah_masalah} masalah)</div>`;
+      html += data.masalah.map(m => `<div class="item-card">
+        <b>[${esc(m.jenis)}]</b> ${esc(m.pasangan || '')} — <span class="badge ${esc(m.aksi)}">${esc(m.aksi)}</span><br/>
+        ${esc(m.detail)}<br/>
+        <span class="muted">Sumber: ${esc(m.sumber)} ${m.status_data ? '| Status: ' + esc(m.status_data) : ''}</span>
+      </div>`).join('');
+      document.getElementById('out-t3').innerHTML = html;
+    }
+
+    function presetT4(prod, kond) {
+      document.getElementById('t4-prod').value = prod;
+      document.getElementById('t4-kond').value = kond;
+      runT4();
+    }
+
+    async function runT4() {
+      const data = await postJSON('/api/t4', {
+        product: document.getElementById('t4-prod').value,
+        kondisi: document.getElementById('t4-kond').value,
+      });
+      if (data.error) { document.getElementById('out-t4').innerHTML = esc(data.error); return; }
+      let html = `<div class="item-card"><b>Produk Awal: ${esc(data.produk_awal)}</b><br/>
+        Alasan penolakan: ${(data.alasan_penolakan||[]).map(esc).join('; ') || 'Tidak ada pelanggaran'}</div>`;
+      html += '<h4>Alternatif Aman</h4>' + data.alternatif_aman.map(a => `<div class="item-card">
+        <b>${esc(a.nama)}</b><br/><span class="muted">${esc(a.komposisi)} | Menutup gejala: ${esc(a.gejala_tercakup.join(', '))}</span>
+      </div>`).join('');
+      document.getElementById('out-t4').innerHTML = html;
+    }
+
+    async function runT5() {
+      const data = await postJSON('/api/t5', { product: document.getElementById('t5-prod').value });
+      if (data.error) { document.getElementById('out-t5').innerHTML = esc(data.error); return; }
+      document.getElementById('out-t5').innerHTML = `<pre>${esc(data.markdown)}</pre>`;
+    }
+
+    initMeta();
+  </script>
+</body>
+</html>

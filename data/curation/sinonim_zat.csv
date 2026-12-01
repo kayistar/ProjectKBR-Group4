@@ -30,3 +30,8 @@ ZAT-028,Curcumin,CHEBI:3962,http://purl.obolibrary.org/obo/CHEBI_3962,curcumin|k
 ZAT-029,Gingerol,CHEBI:10136,http://purl.obolibrary.org/obo/CHEBI_10136,gingerol|jahe merah|jahe|zingiber,jahe; jahe merah; zingiber,senyawa_herbal_kandidat_v1
 ZAT-030,Triprolidine,CHEBI:84116,http://purl.obolibrary.org/obo/CHEBI_84116,triprolidine|tripolidine|triprolidin,tripolidine; triprolidin,zat_aktif_v1
 ZAT-031,Doxylamine,CHEBI:51380,http://purl.obolibrary.org/obo/CHEBI_51380,doxylamine|doksilamin|doxylamin,doksilamin suksinat,zat_aktif_v1
+
+ZAT-032,Phenylpropanolamine (PPA),CHEBI:8104,http://purl.obolibrary.org/obo/CHEBI_8104,phenylpropanolamine|fenilpropanolamin|ppa,fenilpropanolamin; ppa,zat_aktif_v2
+ZAT-033,Ephedrine,CHEBI:15407,http://purl.obolibrary.org/obo/CHEBI_15407,ephedrine|efedrin,efedrin hcl,zat_aktif_v2
+ZAT-034,Ethylephedrine (Etafedrine),CHEBI:134847,http://purl.obolibrary.org/obo/CHEBI_134847,ethylephedrine|etilefedrin|etafedrine,etilefedrin hcl,zat_aktif_v2
+ZAT-035,Promethazine,CHEBI:8461,http://purl.obolibrary.org/obo/CHEBI_8461,promethazine|prometazin,prometazin hcl,zat_aktif_v2

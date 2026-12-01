@@ -20,7 +20,7 @@
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v2_lengkap.owl">
         <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v2_lengkap.owl/2.0"/>
         <oboInOwl:creator xml:lang="id">Group 4 KBR - Universitas Sebelas Maret</oboInOwl:creator>
-        <oboInOwl:date>2026-11-24T15:01:36.424847+07:00</oboInOwl:date>
+        <oboInOwl:date>2026-12-01T16:06:45.943781+07:00</oboInOwl:date>
         <rdfs:comment xml:lang="id">KB v2 non-hardcode sesuai RENCANA_KERJA.md. Memuat 31 zat aktif + enzim CYP450 + ATC-4, aturan pakai/waktu konsumsi/umur/BB, 14 kondisi kontraindikasi, alergi OpenFDA, 22 gejala + durasi, 20 interaksi kurasi + DDInter domain (termasuk Unknown), 21 SumberBukti, dan 345+ produk apotek + herbal.</rdfs:comment>
         <rdfs:label xml:lang="id">KB v2 Basis Pengetahuan Interaksi Obat Batuk-Pilek &amp; Swamedikasi (Group 4)</rdfs:label>
     </owl:Ontology>
@@ -2279,6 +2279,14 @@ A continuant cannot have an occurrent as part: use &apos;participates in&apos;. 
     
 
 
+    <!-- http://purl.obolibrary.org/obo/CHEBI_134847 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_134847">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/CHEBI_136859 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_136859">
@@ -2715,6 +2723,14 @@ A continuant cannot have an occurrent as part: use &apos;participates in&apos;. 
         <owl:annotatedTarget>kegg.compound:C16722</owl:annotatedTarget>
         <oboInOwl:source>kegg.compound</oboInOwl:source>
     </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/CHEBI_15407 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
+    </owl:Class>
     
 
 
@@ -23564,6 +23580,14 @@ A continuant cannot have an occurrent as part: use &apos;participates in&apos;. 
     
 
 
+    <!-- http://purl.obolibrary.org/obo/CHEBI_8104 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/CHEBI_83039 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_83039">
@@ -23834,6 +23858,14 @@ A continuant cannot have an occurrent as part: use &apos;participates in&apos;. 
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/chebi/3_STAR"/>
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/chebi.owl"/>
         <rdfs:label>L-proline derivative</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/CHEBI_8461 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
     </owl:Class>
     
 
@@ -27150,8 +27182,11 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                                 <owl:complementOf>
                                     <owl:Class>
                                         <owl:unionOf rdf:parseType="Collection">
+                                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_134847"/>
+                                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
                                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+                                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                                         </owl:unionOf>
                                     </owl:Class>
                                 </owl:complementOf>
@@ -27212,10 +27247,15 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:someValuesFrom>
                             <owl:Class>
                                 <owl:unionOf rdf:parseType="Collection">
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_2688"/>
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3180"/>
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_134847"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_84116"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461"/>
                                 </owl:unionOf>
                             </owl:Class>
                         </owl:someValuesFrom>
@@ -27225,11 +27265,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:someValuesFrom>
                             <owl:Class>
                                 <owl:unionOf rdf:parseType="Collection">
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_84116"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_2688"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
                                 </owl:unionOf>
                             </owl:Class>
                         </owl:someValuesFrom>
@@ -27264,12 +27303,16 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:someValuesFrom>
                             <owl:Class>
                                 <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_134847"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3561"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_84116"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461"/>
                                 </owl:unionOf>
                             </owl:Class>
                         </owl:someValuesFrom>
@@ -27492,6 +27535,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_51380"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_84116"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461"/>
                                 </owl:unionOf>
                             </owl:Class>
                         </owl:someValuesFrom>
@@ -27523,8 +27567,11 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:someValuesFrom>
                             <owl:Class>
                                 <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_134847"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
                                     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                                 </owl:unionOf>
                             </owl:Class>
                         </owl:someValuesFrom>
@@ -27667,6 +27714,94 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:urlSumberAlergi>https://pionas.pom.go.id / DOI: 10.1016/j.phymed.2011.01.010</kbr:urlSumberAlergi>
         <kbr:usiaMinSwamedikasi>6</kbr:usiaMinSwamedikasi>
         <kbr:waktuMinumTeks>Sesudah makan</kbr:waktuMinumTeks>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/CHEBI_134847 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/CHEBI_134847">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CHEBI_134847"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
+        <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R03CA"/>
+        <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
+        <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep dokter</kbr:aksiBawahBatas>
+        <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
+        <kbr:chebiID>CHEBI:134847</kbr:chebiID>
+        <kbr:dosisAnak>6-12 th: sesuai takaran label (sekitar 12.5 mg); tidak untuk &lt;6 th</kbr:dosisAnak>
+        <kbr:dosisDewasa>25-50 mg tiap 6-8 jam (kombinasi sirup sesuai label)</kbr:dosisDewasa>
+        <kbr:dosisMgPerKg>Berbasis umur (non-mg/kg)</kbr:dosisMgPerKg>
+        <kbr:frekuensiMinum>3 kali sehari (pagi &amp; siang)</kbr:frekuensiMinum>
+        <kbr:gejalaAlergi>Ruam kulit, urtikaria, hipersensitivitas simpatomimetik</kbr:gejalaAlergi>
+        <kbr:golonganAlergen>Simpatomimetik Amina</kbr:golonganAlergen>
+        <kbr:kodeATC>R03CA</kbr:kodeATC>
+        <kbr:kodeATC4>R03CA</kbr:kodeATC4>
+        <kbr:kodeHubunganMakan>BebasMakan_PagiSiang</kbr:kodeHubunganMakan>
+        <kbr:kutipanSumberAlergi>Kontraindikasi pada pasien dengan hipersensitivitas terhadap etilefedrin atau golongan efedrin.</kbr:kutipanSumberAlergi>
+        <kbr:maksDosisHarian>150 mg/hari</kbr:maksDosisHarian>
+        <kbr:maksHariSwamedikasi>3-5 hari</kbr:maksHariSwamedikasi>
+        <kbr:pantanganMakanan>Kafein/kopi/minuman berenergi (efek simpatomimetik aditif)</kbr:pantanganMakanan>
+        <kbr:pemicuAlergiSilang>Ephedrine; Pseudoephedrine; Phenylpropanolamine (sesama simpatomimetik amina)</kbr:pemicuAlergiSilang>
+        <kbr:peringatanKhusus>Simpatomimetik golongan efedrin; KONTRAINDIKASI hipertensi tidak terkontrol &amp; PJK.</kbr:peringatanKhusus>
+        <kbr:urlSumberAlergi>https://pionas.pom.go.id</kbr:urlSumberAlergi>
+        <kbr:usiaMinSwamedikasi>6</kbr:usiaMinSwamedikasi>
+        <kbr:waktuMinumTeks>Pagi/siang hari; bebas makan</kbr:waktuMinumTeks>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/CHEBI_15407 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
+        <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R03CA"/>
+        <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
+        <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep dokter</kbr:aksiBawahBatas>
+        <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
+        <kbr:chebiID>CHEBI:15407</kbr:chebiID>
+        <kbr:dosisAnak>6-12 th: 6.25 mg tiap 6-8 jam; tidak untuk &lt;6 th</kbr:dosisAnak>
+        <kbr:dosisDewasa>12.5-25 mg tiap 6-8 jam (batas kombinasi OTC &lt;=12.5 mg/dosis)</kbr:dosisDewasa>
+        <kbr:dosisMgPerKg>Berbasis umur (non-mg/kg)</kbr:dosisMgPerKg>
+        <kbr:frekuensiMinum>3 kali sehari (pagi &amp; siang)</kbr:frekuensiMinum>
+        <kbr:gejalaAlergi>Ruam kulit, pruritus, reaksi hipersensitivitas</kbr:gejalaAlergi>
+        <kbr:golonganAlergen>Simpatomimetik Amina</kbr:golonganAlergen>
+        <kbr:kodeATC>R03CA02</kbr:kodeATC>
+        <kbr:kodeATC4>R03CA</kbr:kodeATC4>
+        <kbr:kodeHubunganMakan>BebasMakan_PagiSiang</kbr:kodeHubunganMakan>
+        <kbr:kutipanSumberAlergi>Kontraindikasi pada pasien dengan riwayat hipersensitivitas terhadap efedrin atau simpatomimetik amina lain.</kbr:kutipanSumberAlergi>
+        <kbr:maksDosisHarian>75 mg/hari (swamedikasi)</kbr:maksDosisHarian>
+        <kbr:maksHariSwamedikasi>3-5 hari</kbr:maksHariSwamedikasi>
+        <kbr:pantanganMakanan>Kafein/kopi/teh kental/minuman berenergi (takikardia &amp; hipertensi)</kbr:pantanganMakanan>
+        <kbr:pemicuAlergiSilang>Pseudoephedrine; Phenylpropanolamine; Ethylephedrine (sesama simpatomimetik amina)</kbr:pemicuAlergiSilang>
+        <kbr:peringatanKhusus>KONTRAINDIKASI hipertensi</kbr:peringatanKhusus>
+        <kbr:urlSumberAlergi>https://pionas.pom.go.id</kbr:urlSumberAlergi>
+        <kbr:usiaMinSwamedikasi>6</kbr:usiaMinSwamedikasi>
+        <kbr:waktuMinumTeks>Pagi/siang hari (hindari malam hari karena insomnia); bebas makan</kbr:waktuMinumTeks>
     </owl:NamedIndividual>
     
 
@@ -28801,6 +28936,50 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     
 
 
+    <!-- http://purl.obolibrary.org/obo/CHEBI_8104 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
+        <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R01BA"/>
+        <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
+        <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep dokter</kbr:aksiBawahBatas>
+        <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
+        <kbr:chebiID>CHEBI:8104</kbr:chebiID>
+        <kbr:dosisAnak>6-12 th: 6.25-7.5 mg tiap 4-6 jam; tidak untuk &lt;6 th</kbr:dosisAnak>
+        <kbr:dosisDewasa>12.5-15 mg tiap 4-6 jam (batas BPOM &lt;=15 mg/dosis)</kbr:dosisDewasa>
+        <kbr:dosisMgPerKg>Berbasis umur (non-mg/kg)</kbr:dosisMgPerKg>
+        <kbr:frekuensiMinum>3 kali sehari (pagi &amp; siang)</kbr:frekuensiMinum>
+        <kbr:gejalaAlergi>Ruam, gatal, bengkak wajah, palpitasi/reaksi hipersensitivitas</kbr:gejalaAlergi>
+        <kbr:golonganAlergen>Simpatomimetik Amina</kbr:golonganAlergen>
+        <kbr:kodeATC>R01BA01</kbr:kodeATC>
+        <kbr:kodeATC4>R01BA</kbr:kodeATC4>
+        <kbr:kodeHubunganMakan>BebasMakan_PagiSiang</kbr:kodeHubunganMakan>
+        <kbr:kutipanSumberAlergi>Hipersensitivitas terhadap phenylpropanolamine atau simpatomimetik amina lain merupakan kontraindikasi.</kbr:kutipanSumberAlergi>
+        <kbr:maksDosisHarian>45-60 mg/hari (batas regulasi BPOM RI)</kbr:maksDosisHarian>
+        <kbr:maksHariSwamedikasi>3-5 hari</kbr:maksHariSwamedikasi>
+        <kbr:pantanganMakanan>Kafein/kopi/minuman berenergi (risiko lonjakan tekanan darah &amp; palpitasi)</kbr:pantanganMakanan>
+        <kbr:pemicuAlergiSilang>Pseudoephedrine; Ephedrine; Phenylephrine (sesama simpatomimetik amina)</kbr:pemicuAlergiSilang>
+        <kbr:peringatanKhusus>KONTRAINDIKASI hipertensi tidak terkontrol &amp; PJK; risiko vasokonstriksi &amp; palpitasi.</kbr:peringatanKhusus>
+        <kbr:urlSumberAlergi>https://pionas.pom.go.id</kbr:urlSumberAlergi>
+        <kbr:usiaMinSwamedikasi>6</kbr:usiaMinSwamedikasi>
+        <kbr:waktuMinumTeks>Pagi/siang hari (hindari menjelang tidur); bebas makan</kbr:waktuMinumTeks>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/CHEBI_84116 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/CHEBI_84116">
@@ -28838,6 +29017,48 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:urlSumberAlergi>https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c693f15-5d76-3dbf-e063-6294a90af9ac</kbr:urlSumberAlergi>
         <kbr:usiaMinSwamedikasi>6</kbr:usiaMinSwamedikasi>
         <kbr:waktuMinumTeks>Sebaiknya malam / tidak berkendara; bebas makan</kbr:waktuMinumTeks>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/CHEBI_8461 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8461"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
+        <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P10635"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
+        <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R06AD"/>
+        <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000139"/>
+        <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000372"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
+        <kbr:aksiBawahBatas>KONTRAINDIKASI mutlak anak &lt;2 th (risiko depresi napas fatal)</kbr:aksiBawahBatas>
+        <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
+        <kbr:chebiID>CHEBI:8461</kbr:chebiID>
+        <kbr:dosisAnak>6-12 th: 5-10 mg tiap 6-8 jam; KONTRAINDIKASI anak &lt;2 th</kbr:dosisAnak>
+        <kbr:dosisDewasa>10-25 mg tiap 6-8 jam (atau malam hari)</kbr:dosisDewasa>
+        <kbr:dosisMgPerKg>Berbasis umur (non-mg/kg)</kbr:dosisMgPerKg>
+        <kbr:frekuensiMinum>2-3 kali sehari (utamakan malam hari)</kbr:frekuensiMinum>
+        <kbr:gejalaAlergi>Ruam fotosensitivitas, urtikaria, angioedema, reaksi hipersensitivitas sulfit pada sediaan tertentu</kbr:gejalaAlergi>
+        <kbr:golonganAlergen>Antihistamin Fenotiazin</kbr:golonganAlergen>
+        <kbr:kodeATC>R06AD02</kbr:kodeATC>
+        <kbr:kodeATC4>R06AD</kbr:kodeATC4>
+        <kbr:kodeHubunganMakan>BebasMakan_SebaiknyaMalam</kbr:kodeHubunganMakan>
+        <kbr:kutipanSumberAlergi>Promethazine is contraindicated in patients who have demonstrated an idiosyncrasy or hypersensitivity to promethazine or to other phenothiazines.</kbr:kutipanSumberAlergi>
+        <kbr:maksDosisHarian>75 mg/hari</kbr:maksDosisHarian>
+        <kbr:maksHariSwamedikasi>3-5 hari</kbr:maksHariSwamedikasi>
+        <kbr:pantanganMakanan>Alkohol (depresi SSP &amp; depresi napas berat)</kbr:pantanganMakanan>
+        <kbr:pemicuAlergiSilang>Chlorpromazine; Prochlorperazine; Fenotiazin lain (alergi silang kelas fenotiazin)</kbr:pemicuAlergiSilang>
+        <kbr:peringatanKhusus>SEDASI &amp; ANTIKOLINERGIK KUAT. Hindari pada lansia &gt;=65 th (Beers)</kbr:peringatanKhusus>
+        <kbr:urlSumberAlergi>https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=promethazine-label</kbr:urlSumberAlergi>
+        <kbr:usiaMinSwamedikasi>6</kbr:usiaMinSwamedikasi>
+        <kbr:waktuMinumTeks>Sebaiknya malam hari / tidak berkendara; bebas makan</kbr:waktuMinumTeks>
     </owl:NamedIndividual>
     
 
@@ -29558,6 +29779,16 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     
 
 
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R03CA -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R03CA">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KelasTerapiATC4"/>
+        <kbr:kodeATC4>R03CA</kbr:kodeATC4>
+        <rdfs:label xml:lang="en">Alpha- and beta-adrenoreceptor agonists</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R05CA -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R05CA">
@@ -29604,6 +29835,16 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KelasTerapiATC4"/>
         <kbr:kodeATC4>R06AB</kbr:kodeATC4>
         <rdfs:label xml:lang="en">Substituted alkylamines</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R06AD -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R06AD">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KelasTerapiATC4"/>
+        <kbr:kodeATC4>R06AD</kbr:kodeATC4>
+        <rdfs:label xml:lang="en">Phenothiazine derivatives</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -31662,10 +31903,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ALPARA_CAPL_10S_STRIP_15S_1603 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ALPARA_CAPL_10S_STRIP_15S_1603">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -31675,6 +31916,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -31685,6 +31927,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Dos isi 15 Strip</kbr:kemasanTeks>
         <kbr:komposisiTeks>Paracetamol 500mg, phenylpropanolamine HCl 12,5mg, chlorpheniramine maleate 2mg, dextromethorphan HBr 15mg</kbr:komposisiTeks>
@@ -31703,10 +31946,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ANACETINE_PLUS_SYR_60ML_24278 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ANACETINE_PLUS_SYR_60ML_24278">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -31716,6 +31959,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -31726,6 +31970,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">325.9</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19554</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -31749,6 +31994,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -31757,6 +32003,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -31766,6 +32013,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">278.55</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16713</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -31825,10 +32073,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ANADEX_TAB_100S_11167 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ANADEX_TAB_100S_11167">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -31838,6 +32086,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -31848,6 +32097,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">490.85</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">49085</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -32087,10 +32337,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ANTIZA_CAPL_100S_17778 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ANTIZA_CAPL_100S_17778">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -32100,6 +32350,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -32110,6 +32361,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">164.74</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16474</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -32129,10 +32381,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ANTIZA_SYR_60ML_3282 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ANTIZA_SYR_60ML_3282">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -32142,6 +32394,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -32152,6 +32405,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">481.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28860</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -32214,14 +32468,23 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BETAFLU_CAPL_100S_33477">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
             </owl:Restriction>
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">95.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9500</kbr:hargaRupiah>
@@ -32772,10 +33035,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BROCHIFAR_CAPL_100S_29739 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BROCHIFAR_CAPL_100S_29739">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -32785,6 +33048,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -32795,6 +33059,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">81.96</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8196</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -32814,10 +33079,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BROCHIFAR_PLUS_CAPL_10S_STRIP_10S_24565 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BROCHIFAR_PLUS_CAPL_10S_STRIP_10S_24565">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -32828,6 +33093,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -32839,6 +33105,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">99.62</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9962</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -33157,10 +33424,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BRONCHITIN_FLU_SYR_60ML_29698 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BRONCHITIN_FLU_SYR_60ML_29698">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -33170,6 +33437,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -33180,6 +33448,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">162.15</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9729</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -33328,10 +33597,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_CALOREX_SYR_60ML_15962 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_CALOREX_SYR_60ML_15962">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -33341,6 +33610,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -33351,6 +33621,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">360.75</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">21645</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -33806,8 +34077,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_CODECON_CAP_4S_STRIP_25S_33369 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_CODECON_CAP_4S_STRIP_25S_33369">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -33816,6 +34088,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -33825,6 +34098,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">28.34</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2834</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -33999,17 +34273,27 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_COLLERIN_EXPECT_SYR_60ML_12499 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_COLLERIN_EXPECT_SYR_60ML_12499">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
             </owl:Restriction>
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">513.13</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30788</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -34402,6 +34686,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -34410,6 +34695,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -34419,6 +34705,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Dos isi 25 Strip</kbr:kemasanTeks>
         <kbr:komposisiTeks>paracetamol 400 mg, fenilpropanolamin 12,5 mg, ctm 1 mg</kbr:komposisiTeks>
@@ -34633,20 +34920,22 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_DECOLSIN_SYR_60ML_2143 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_DECOLSIN_SYR_60ML_2143">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_134847"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -34654,10 +34943,12 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_134847"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Botol isi 1 Botol</kbr:kemasanTeks>
         <kbr:komposisiTeks>Per 5 mL: Paracetamol 150 mg, phenylpropanolamine HCl 6,25 mg, ethylephedrine HCl 6,25 mg, chlorpheniramine maleate 0,75 mg, dextromethorphan HBr 5 mg, guaifenesin 50 mg</kbr:komposisiTeks>
@@ -34824,10 +35115,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_DEXTRAL_TAB_150S_3550 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_DEXTRAL_TAB_150S_3550">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -34837,6 +35128,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -34847,6 +35139,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.89</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11833</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">150</kbr:jumlahUnitKemasan>
@@ -35222,16 +35515,17 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ERLAFLU_STRAWBERRY_SYR_60ML_14422 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ERLAFLU_STRAWBERRY_SYR_60ML_14422">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
@@ -35242,6 +35536,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
@@ -35268,6 +35563,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -35276,6 +35572,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -35285,6 +35582,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">284.25</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17055</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -35367,6 +35665,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -35375,6 +35674,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -35384,6 +35684,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">66.03</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6603</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -35548,10 +35849,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUCADEX_SYR_60ML_13554 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUCADEX_SYR_60ML_13554">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -35562,6 +35863,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -35573,6 +35875,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">405.93</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24356</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -35593,10 +35896,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUCODIN_TAB_100S_34412 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUCODIN_TAB_100S_34412">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -35606,6 +35909,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -35616,6 +35920,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">19879.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19879</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
@@ -35677,6 +35982,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -35685,6 +35991,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -35694,6 +36001,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5866.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5866</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
@@ -35842,10 +36150,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUTAMOL_SYR_60ML_4483 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUTAMOL_SYR_60ML_4483">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -35855,6 +36163,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -35865,6 +36174,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">218.42</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13105</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -35885,10 +36195,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUTOP_C_TAB_100S_33498 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUTOP_C_TAB_100S_33498">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -35899,6 +36209,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -35910,6 +36221,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">93.97</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9397</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -35969,9 +36281,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUZA_DAY_CAPL_100S_35360 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FLUZA_DAY_CAPL_100S_35360">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -35981,6 +36293,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -35991,6 +36304,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14910.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14910</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
@@ -36013,6 +36327,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -36021,6 +36336,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -36030,6 +36346,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10879.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10879</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
@@ -36392,7 +36709,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_HALMEZIN_SYR_100ML_3693">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -36401,6 +36720,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3180"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -36410,6 +36730,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3180"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8461"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Botol isi 1 Botol</kbr:kemasanTeks>
         <kbr:komposisiTeks>per 5 ml: Dextromethorphan HBr 7,5 mg, promethazine HCl 5 mg, Bromhexine HCl 4 mg, ammon Cl 44 mg, Na citrate 197 mg</kbr:komposisiTeks>
@@ -36688,16 +37009,17 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_HUFAGRIPP_FORTE_CAPL_100S_10726 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_HUFAGRIPP_FORTE_CAPL_100S_10726">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
                         </owl:unionOf>
@@ -36707,6 +37029,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">64.18</kbr:hargaPerUnitRp>
@@ -37268,10 +37591,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_INTUNAL_F_TAB_4S_STRIP_25S_270 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_INTUNAL_F_TAB_4S_STRIP_25S_270">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -37281,6 +37604,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -37291,6 +37615,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Dos isi 25 Strip x 4 Tablet</kbr:kemasanTeks>
         <kbr:komposisiTeks>paracetamol 500 mg, phenylpropanolamine HCL 15 mg, dexchlorpheniramine maleat 2 mg, dextromethorpan HBr 15 mg, glyceryl guaiacolate 50 mg</kbr:komposisiTeks>
@@ -37309,10 +37634,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_INZA_FLU_BATUK_CAPL_4S_STRIP_25S_47116 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_INZA_FLU_BATUK_CAPL_4S_STRIP_25S_47116">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -37322,6 +37647,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -37332,6 +37658,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3735.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3735</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
@@ -37634,16 +37961,17 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_KOMIX_KID_STRAW_5ML_SACH_10S_8931 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_KOMIX_KID_STRAW_5ML_SACH_10S_8931">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
                         </owl:unionOf>
@@ -37653,6 +37981,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sachet"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2692.0</kbr:hargaPerUnitRp>
@@ -37707,16 +38036,17 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_KOMIX_OBH_KID_MADU_5ML_SACH_10S_3100 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_KOMIX_OBH_KID_MADU_5ML_SACH_10S_3100">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
                         </owl:unionOf>
@@ -37726,6 +38056,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sachet"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">269.2</kbr:hargaPerUnitRp>
@@ -37919,10 +38250,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_LACOLDIN_TAB_100S_2029 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_LACOLDIN_TAB_100S_2029">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -37932,6 +38263,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -37942,6 +38274,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">390.53</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">39053</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -38418,16 +38751,17 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_MIXADIN_TAB_4S_STRIP_25S_13672 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_MIXADIN_TAB_4S_STRIP_25S_13672">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
@@ -38438,6 +38772,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
@@ -38505,6 +38840,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -38513,6 +38849,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -38522,6 +38859,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4178.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4178</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
@@ -38605,6 +38943,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -38613,6 +38952,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -38622,6 +38962,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">140.84</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7042</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</kbr:jumlahUnitKemasan>
@@ -38645,6 +38986,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -38653,6 +38995,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -38662,6 +39005,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100.2</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10020</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -38711,9 +39055,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_MUCOTUSSAN_SYR_100ML_47180 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_MUCOTUSSAN_SYR_100ML_47180">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -38723,6 +39068,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3180"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -38733,6 +39079,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3180"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">624.76</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">62476</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -38857,6 +39204,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -38865,6 +39213,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -38874,6 +39223,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Dos isi 25 Strip</kbr:kemasanTeks>
         <kbr:komposisiTeks>fenilpropanolamin hcl 15 mg, ctm 2mg, paracetamol 250mg, salisilamida 150 mg</kbr:komposisiTeks>
@@ -38964,10 +39314,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_NODROF_FLU_ANTITUSIVE_CAPL_100S_24271 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_NODROF_FLU_ANTITUSIVE_CAPL_100S_24271">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -38977,6 +39327,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -38987,6 +39338,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">99.39</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9939</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -39391,12 +39743,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -39406,6 +39760,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">291.06</kbr:hargaPerUnitRp>
@@ -39431,12 +39786,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -39446,6 +39803,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">355.93</kbr:hargaPerUnitRp>
@@ -39471,12 +39829,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -39486,6 +39846,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -39509,12 +39870,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -39524,6 +39887,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">355.93</kbr:hargaPerUnitRp>
@@ -39549,12 +39913,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -39564,6 +39930,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -39587,12 +39954,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -39602,6 +39971,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -39625,14 +39995,23 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
             </owl:Restriction>
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatHerbalJamu"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">303.71</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30371</kbr:hargaRupiah>
@@ -39656,14 +40035,23 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
             </owl:Restriction>
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatHerbalJamu"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">468.2</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25751</kbr:hargaRupiah>
@@ -39727,12 +40115,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -39742,6 +40132,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">487.36</kbr:hargaPerUnitRp>
@@ -39765,12 +40156,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -39780,6 +40173,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">333.93</kbr:hargaPerUnitRp>
@@ -39971,12 +40365,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -39986,6 +40382,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">353.46</kbr:hargaPerUnitRp>
@@ -40011,12 +40408,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -40026,6 +40425,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">450.7</kbr:hargaPerUnitRp>
@@ -40157,16 +40557,25 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_OSKADRYL_SACH_10S_19879 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_OSKADRYL_SACH_10S_19879">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
             </owl:Restriction>
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sachet"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">234.8</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2348</kbr:hargaRupiah>
@@ -40910,12 +41319,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
                         </owl:unionOf>
@@ -40925,6 +41336,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">408.23</kbr:hargaPerUnitRp>
@@ -41029,16 +41441,26 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_PROMEDEX_SYR_60ML_18727">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
             </owl:Restriction>
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8461"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">988.45</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">59307</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
@@ -41573,9 +41995,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_SANAFLU_PLUS_BATUK_SYR_60ML_2215 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_SANAFLU_PLUS_BATUK_SYR_60ML_2215">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -41584,6 +42006,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -41593,6 +42016,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Botol isi 1 Botol</kbr:kemasanTeks>
         <kbr:komposisiTeks>Per 5 mL: Paracetamol 120 mg, dextromethorphan HBr 7,5 mg, phenylpropanolamine HCl 3,5 mg</kbr:komposisiTeks>
@@ -42274,15 +42698,24 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
             </owl:Restriction>
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">80.7</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8070</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -42755,10 +43188,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_TUZALOS_CAPL_4S_STRIP_25S_2361 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_TUZALOS_CAPL_4S_STRIP_25S_2361">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -42768,6 +43201,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -42778,6 +43212,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Strip isi 4 Tablet</kbr:kemasanTeks>
         <kbr:komposisiTeks>Paracetamol 500 mg, dextromethorphan HBr 10 mg, phenylpropanolamine HCl 15 mg, chlorpheniramine maleate 1 mg</kbr:komposisiTeks>
@@ -42799,6 +43234,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -42807,6 +43243,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -42816,6 +43253,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Dos isi 25 Strip</kbr:kemasanTeks>
         <kbr:komposisiTeks>paracetamol 600 mg, Phenylpropanolamine 15 mg, ctm 2 mg</kbr:komposisiTeks>
@@ -42836,6 +43274,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatPilekMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -42844,6 +43283,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -42853,6 +43293,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">44.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4400</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
@@ -42872,10 +43313,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ULTRAFLU_FLU_BATUK_CAPL_4S_STRIP_25S_35876 -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ULTRAFLU_FLU_BATUK_CAPL_4S_STRIP_25S_35876">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_DekongestanProduct"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -42885,6 +43326,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
                             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
@@ -42895,6 +43337,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
         <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4365.0</kbr:hargaPerUnitRp>
         <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4365</kbr:hargaRupiah>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</kbr:jumlahUnitKemasan>
@@ -43457,16 +43900,26 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ZENIREX_SYR_60ML_2447">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBatukMurni"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatKombinasiBatukPilek"/>
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#_AH1Product"/>
         <rdf:type>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
             </owl:Restriction>
         </rdf:type>
         <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
         <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
         <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8461"/>
         <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</kbr:jumlahUnitKemasan>
         <kbr:kemasanTeks>1 Botol isi 1 Botol</kbr:kemasanTeks>
         <kbr:komposisiTeks>Tiap 5ml mengandung Promethazine HCl 5 mg, Ipecacuanhea Extractum 4 mg, Guaifenesin 50 mg</kbr:komposisiTeks>
@@ -44083,6 +44536,12 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <owl:annotatedTarget>wikipedia.en:Gingerol</owl:annotatedTarget>
         <oboInOwl:source>wikipedia.en</oboInOwl:source>
     </owl:Axiom>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_134847">
+        <rdfs:label xml:lang="id">Ethylephedrine (Etafedrine)</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407">
+        <rdfs:label xml:lang="id">Ephedrine</rdfs:label>
+    </rdf:Description>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_2668">
         <obo:IAO_0000115>A fully substituted dialkyl 1,4-dihydropyridine-3,5-dicarboxylate derivative, which is used for the treatment of hypertension, chronic stable angina and confirmed or suspected vasospastic angina.</obo:IAO_0000115>
         <oboInOwl:hasDbXref>cas:88150-42-9</oboInOwl:hasDbXref>
@@ -47240,8 +47699,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093">
         <rdfs:label xml:lang="id">Phenylephrine</rdfs:label>
     </rdf:Description>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104">
+        <rdfs:label xml:lang="id">Phenylpropanolamine (PPA)</rdfs:label>
+    </rdf:Description>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_84116">
         <rdfs:label xml:lang="id">Triprolidine</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461">
+        <rdfs:label xml:lang="id">Promethazine</rdfs:label>
     </rdf:Description>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_9150">
         <obo:IAO_0000115>A member of the class of hexahydronaphthalenes that is lovastatin in which the 2-methylbutyrate ester moiety has been replaced by a 2,2-dimethylbutyrate ester group. It is used as a cholesterol-lowering and anti-cardiovascular disease drug.</obo:IAO_0000115>
@@ -47922,6 +48387,8 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_100241"/>
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_10033"/>
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_10136"/>
+            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_134847"/>
+            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_2668"/>
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_2676"/>
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_2688"/>
@@ -47948,7 +48415,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_6801"/>
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_7772"/>
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_84116"/>
+            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461"/>
             <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_9150"/>
         </owl:members>
     </rdf:Description>

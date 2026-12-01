@@ -429,7 +429,7 @@ for cid in ("CHEBI:4480", "CHEBI:5536", "CHEBI:3180", "CHEBI:2688"):
 w("        </owl:unionOf></owl:Class></owl:someValuesFrom></owl:Restriction>")
 w('      <owl:Restriction><owl:onProperty rdf:resource="' + iri("memilikiKandungan") + '"/>')
 w('        <owl:allValuesFrom><owl:Class><owl:complementOf><owl:Class><owl:unionOf rdf:parseType="Collection">')
-for cid in ("CHEBI:50346", "CHEBI:8093"):
+for cid in ("CHEBI:50346", "CHEBI:8093", "CHEBI:8104", "CHEBI:15407", "CHEBI:134847"):
     w(f'          <rdf:Description rdf:about="{chebi_by_id[cid]}"/>')
 w("        </owl:unionOf></owl:Class></owl:complementOf></owl:Class></owl:allValuesFrom></owl:Restriction>")
 w("    </owl:intersectionOf></owl:Class></owl:equivalentClass>")
@@ -441,7 +441,7 @@ w('    <owl:equivalentClass><owl:Class><owl:intersectionOf rdf:parseType="Collec
 w(f'      <rdf:Description rdf:about="{iri("ProduktObat")}"/>')
 w('      <owl:Restriction><owl:onProperty rdf:resource="' + iri("memilikiKandungan") + '"/>')
 w('        <owl:someValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">')
-for cid in ("CHEBI:50346", "CHEBI:8093", "CHEBI:3587", "CHEBI:3561", "CHEBI:46195", "CHEBI:84116"):
+for cid in ("CHEBI:50346", "CHEBI:8093", "CHEBI:8104", "CHEBI:15407", "CHEBI:134847", "CHEBI:3587", "CHEBI:3561", "CHEBI:46195", "CHEBI:84116", "CHEBI:8461"):
     w(f'          <rdf:Description rdf:about="{chebi_by_id[cid]}"/>')
 w("        </owl:unionOf></owl:Class></owl:someValuesFrom></owl:Restriction>")
 w('      <owl:Restriction><owl:onProperty rdf:resource="' + iri("memilikiKandungan") + '"/>')
@@ -463,7 +463,7 @@ for cid in ("CHEBI:4480", "CHEBI:5536", "CHEBI:3180", "CHEBI:2688"):
 w("        </owl:unionOf></owl:Class></owl:someValuesFrom></owl:Restriction>")
 w('      <owl:Restriction><owl:onProperty rdf:resource="' + iri("memilikiKandungan") + '"/>')
 w('        <owl:someValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">')
-for cid in ("CHEBI:50346", "CHEBI:8093", "CHEBI:3587", "CHEBI:46195", "CHEBI:84116"):
+for cid in ("CHEBI:50346", "CHEBI:8093", "CHEBI:8104", "CHEBI:15407", "CHEBI:134847", "CHEBI:3587", "CHEBI:46195", "CHEBI:84116", "CHEBI:8461"):
     w(f'          <rdf:Description rdf:about="{chebi_by_id[cid]}"/>')
 w("        </owl:unionOf></owl:Class></owl:someValuesFrom></owl:Restriction>")
 w("    </owl:intersectionOf></owl:Class></owl:equivalentClass>")
@@ -476,7 +476,7 @@ w('    <owl:equivalentClass><owl:Class><owl:intersectionOf rdf:parseType="Collec
 w(f'      <rdf:Description rdf:about="{iri("ProduktObat")}"/>')
 w('      <owl:Restriction><owl:onProperty rdf:resource="' + iri("memilikiKandungan") + '"/>')
 w('        <owl:someValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">')
-for cid in ("CHEBI:3587", "CHEBI:4634", "CHEBI:84116", "CHEBI:51380"):
+for cid in ("CHEBI:3587", "CHEBI:4634", "CHEBI:84116", "CHEBI:51380", "CHEBI:8461"):
     w(f'          <rdf:Description rdf:about="{chebi_by_id[cid]}"/>')
 w("        </owl:unionOf></owl:Class></owl:someValuesFrom></owl:Restriction>")
 w("    </owl:intersectionOf></owl:Class></owl:equivalentClass>")
@@ -490,7 +490,7 @@ w('    <owl:equivalentClass><owl:Class><owl:intersectionOf rdf:parseType="Collec
 w(f'      <rdf:Description rdf:about="{iri("ProduktObat")}"/>')
 w('      <owl:Restriction><owl:onProperty rdf:resource="' + iri("memilikiKandungan") + '"/>')
 w('        <owl:someValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">')
-for cid in ("CHEBI:50346", "CHEBI:8093"):
+for cid in ("CHEBI:50346", "CHEBI:8093", "CHEBI:8104", "CHEBI:15407", "CHEBI:134847"):
     w(f'          <rdf:Description rdf:about="{chebi_by_id[cid]}"/>')
 w("        </owl:unionOf></owl:Class></owl:someValuesFrom></owl:Restriction>")
 w("    </owl:intersectionOf></owl:Class></owl:equivalentClass>")

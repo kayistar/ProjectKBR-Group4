@@ -1,64 +1,775 @@
-namaProduk,efekSamping,namaZat
-Actifed Plus Cough Suppress Syrup Merah 60mL,Jantung berdebar-debar,Dextromethorphan
-Actifed Plus Cough Suppress Syrup Merah 60mL,Jantung berdebar-debar,Pseudoephedrine
-Actifed Plus Cough Suppress Syrup Merah 60mL,Mengantuk berat,Dextromethorphan
-Actifed Plus Cough Suppress Syrup Merah 60mL,Mengantuk berat,Pseudoephedrine
-Actifed Plus Cough Suppress Syrup Merah 60mL,Mulut kering,Dextromethorphan
-Actifed Plus Cough Suppress Syrup Merah 60mL,Mulut kering,Pseudoephedrine
-Alpara Kaplet,Mengantuk berat,Chlorpheniramine (CTM)
-Alpara Kaplet,Mengantuk berat,Dextromethorphan
-Alpara Kaplet,Mengantuk berat,Paracetamol
-Alpara Kaplet,Mulut kering,Chlorpheniramine (CTM)
-Alpara Kaplet,Mulut kering,Dextromethorphan
-Alpara Kaplet,Mulut kering,Paracetamol
-Komix Jeruk Nipis 7mL Sachet,Mengantuk berat,Chlorpheniramine (CTM)
-Komix Jeruk Nipis 7mL Sachet,Mengantuk berat,Dextromethorphan
-Komix Jeruk Nipis 7mL Sachet,Mengantuk berat,Guaifenesin (Glyceryl Guaiacolate)
-Komix Jeruk Nipis 7mL Sachet,Mual / eneg,Chlorpheniramine (CTM)
-Komix Jeruk Nipis 7mL Sachet,Mual / eneg,Dextromethorphan
-Komix Jeruk Nipis 7mL Sachet,Mual / eneg,Guaifenesin (Glyceryl Guaiacolate)
-Komix Jeruk Nipis 7mL Sachet,Mulut kering,Chlorpheniramine (CTM)
-Komix Jeruk Nipis 7mL Sachet,Mulut kering,Dextromethorphan
-Komix Jeruk Nipis 7mL Sachet,Mulut kering,Guaifenesin (Glyceryl Guaiacolate)
-Lapifed DM Syrup 100mL,Jantung berdebar-debar,Dextromethorphan
-Lapifed DM Syrup 100mL,Jantung berdebar-debar,Pseudoephedrine
-Lapifed DM Syrup 100mL,Mengantuk berat,Dextromethorphan
-Lapifed DM Syrup 100mL,Mengantuk berat,Pseudoephedrine
-Lapifed DM Syrup 100mL,Mulut kering,Dextromethorphan
-Lapifed DM Syrup 100mL,Mulut kering,Pseudoephedrine
-OB Combi ATT Menthol Sirup 60mL,Mengantuk berat,Dextromethorphan
-OB Combi ATT Menthol Sirup 60mL,Mengantuk berat,Diphenhydramine
-OB Combi ATT Menthol Sirup 60mL,Mulut kering,Dextromethorphan
-OB Combi ATT Menthol Sirup 60mL,Mulut kering,Diphenhydramine
-Paramex Flu dan Batuk Tablet,Jantung berdebar-debar,Dextromethorphan
-Paramex Flu dan Batuk Tablet,Jantung berdebar-debar,Paracetamol
-Paramex Flu dan Batuk Tablet,Jantung berdebar-debar,Pseudoephedrine
-Paramex Flu dan Batuk Tablet,Mual / eneg,Dextromethorphan
-Paramex Flu dan Batuk Tablet,Mual / eneg,Paracetamol
-Paramex Flu dan Batuk Tablet,Mual / eneg,Pseudoephedrine
-Procold Flu dan Batuk Kaplet,Jantung berdebar-debar,Dextromethorphan
-Procold Flu dan Batuk Kaplet,Jantung berdebar-debar,Paracetamol
-Procold Flu dan Batuk Kaplet,Jantung berdebar-debar,Pseudoephedrine
-Procold Flu dan Batuk Kaplet,Mual / eneg,Dextromethorphan
-Procold Flu dan Batuk Kaplet,Mual / eneg,Paracetamol
-Procold Flu dan Batuk Kaplet,Mual / eneg,Pseudoephedrine
-Promedex Tablet,Mengantuk berat,Chlorpheniramine (CTM)
-Promedex Tablet,Mengantuk berat,Dextromethorphan
-Promedex Tablet,Mengantuk berat,Guaifenesin (Glyceryl Guaiacolate)
-Promedex Tablet,Mual / eneg,Chlorpheniramine (CTM)
-Promedex Tablet,Mual / eneg,Dextromethorphan
-Promedex Tablet,Mual / eneg,Guaifenesin (Glyceryl Guaiacolate)
-Promedex Tablet,Mulut kering,Chlorpheniramine (CTM)
-Promedex Tablet,Mulut kering,Dextromethorphan
-Promedex Tablet,Mulut kering,Guaifenesin (Glyceryl Guaiacolate)
-Sanmol Forte 250mg/5mL Syrup 60mL,Mual / eneg,Paracetamol
-Siladex Cough N Cold Syrup 100mL,Jantung berdebar-debar,Dextromethorphan
-Siladex Cough N Cold Syrup 100mL,Jantung berdebar-debar,Pseudoephedrine
-Siladex Cough N Cold Syrup 100mL,Mengantuk berat,Dextromethorphan
-Siladex Cough N Cold Syrup 100mL,Mengantuk berat,Pseudoephedrine
-Triaminic Batuk Pilek Syrup 60mL,Jantung berdebar-debar,Dextromethorphan
-Triaminic Batuk Pilek Syrup 60mL,Jantung berdebar-debar,Pseudoephedrine
-Triaminic Batuk Pilek Syrup 60mL,Pusing / melayang,Dextromethorphan
-Triaminic Batuk Pilek Syrup 60mL,Pusing / melayang,Pseudoephedrine
-Vicks F44 Anak Syrup 54mL,Mual / eneg,Dextromethorphan
-Vicks F44 Anak Syrup 54mL,Mual / eneg,Guaifenesin (Glyceryl Guaiacolate)
+namaProduk,kelasInferensi,efekSamping,namaZat
+ACTIFED COUGH SIRUP MERAH 120ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ACTIFED COUGH SIRUP MERAH 120ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ACTIFED COUGH SIRUP MERAH 120ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+ACTIFED PLUS COUGH SUPPRESS SIRUP MERAH 25ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+ACTIFED PLUS COUGH SUPPRESS SYRUP MERAH 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ACTIFED PLUS COUGH SUPPRESS SYRUP MERAH 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ACTIFED PLUS COUGH SUPPRESS SYRUP MERAH 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+ACTIFED PLUS EXP SYRUP HIJAU 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ACTIFED PLUS EXP SYRUP HIJAU 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+ACTIFED PLUS EXPECTORANT SIRUP HIJAU 25ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+ACTIFED SYRUP KUNING 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ACTIFED SYRUP KUNING 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+AFLUCAPS PE KAPLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+AFLUCAPS PE KAPLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+ALERFED PLUS EXPECTORANT SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+ALERFED SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ALERFED SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+ALERMAX 4MG KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ALLERGEN 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ALLERIN EXP SYRUP 120ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+ALLERIN EXP SYRUP 120ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ALLERIN EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+ALLERIN EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ALPARA KAPLET 1 STRIP ISI 10 KAPLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ALPARA KAPLET 1 STRIP ISI 10 KAPLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+ALPARA KAPLET 1 STRIP ISI 10 KAPLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ALPARA KAPLET 1 STRIP ISI 10 KAPLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ALPARA KAPLET 1 STRIP ISI 10 KAPLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ALPARA KAPLET 1 STRIP ISI 10 KAPLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ALPARA KAPLET 1 STRIP ISI 10 KAPLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ALPARA KAPLET 1 STRIP ISI 10 KAPLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+ANACETINE PLUS SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ANACETINE PLUS SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+ANACETINE PLUS SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ANACETINE PLUS SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ANACETINE PLUS SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ANACETINE PLUS SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+ANACETINE PLUS SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ANACETINE PLUS SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+ANACETINE SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ANACETINE SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ANACETINE SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ANACETINE SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ANACETINE SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ANACETINE SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+ANADEX TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ANADEX TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+ANADEX TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ANADEX TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ANADEX TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ANADEX TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ANADEX TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ANADEX TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+ANAKONIDIN OBH SYRUP 30ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ANAKONIDIN OBH SYRUP 30ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ANAKONIDIN OBH SYRUP 30ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ANAKONIDIN OBH SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ANAKONIDIN OBH SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ANAKONIDIN OBH SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ANAKONIDIN SYRUP 30ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ANAKONIDIN SYRUP 30ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+ANAKONIDIN SYRUP 30ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ANAKONIDIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ANAKONIDIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ANAKONIDIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+ANAKONIDIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ANDONEX SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+ANDONEX SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Diphenhydramine
+ANDONEX SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+ANDONEX SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+ANDONEX SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ANDONEX SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+ANDONEX SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+ANDONEX SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylephrine
+ANTIZA KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ANTIZA KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+ANTIZA KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ANTIZA KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ANTIZA KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ANTIZA KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ANTIZA KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ANTIZA KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+ANTIZA SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ANTIZA SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+ANTIZA SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ANTIZA SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ANTIZA SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ANTIZA SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ANTIZA SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ANTIZA SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+BETAFLU KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+BETAFLU KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+BODREX FLU &amp; BATUK BERDAHAK PE KAPLET 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Bromhexine
+BODREX FLU &amp; BATUK BERDAHAK PE KAPLET 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+BODREX FLU &amp; BATUK BERDAHAK PE KAPLET 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+BODREX FLU &amp; BATUK BERDAHAK PE KAPLET 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+BODREXIN FLU&amp;BATUK PE SYRUP 56ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Bromhexine
+BODREXIN FLU&amp;BATUK PE SYRUP 56ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+BODREXIN FLU&amp;BATUK PE SYRUP 56ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+BODREXIN FLU&amp;BATUK PE SYRUP 56ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+BODREXIN FLU&amp;BATUK PE SYRUP 56ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+BODREXIN FLU&amp;BATUK TIDAK BERDAHAK DPH SYRUP 56ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Diphenhydramine
+BODREXIN FLU&amp;BATUK TIDAK BERDAHAK DPH SYRUP 56ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+BODREXIN FLU&amp;BATUK TIDAK BERDAHAK DPH SYRUP 56ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+BODREXIN FLU&amp;BATUK TIDAK BERDAHAK DPH SYRUP 56ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+BODREXIN FLU&amp;BATUK TIDAK BERDAHAK DPH SYRUP 56ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+BODREXIN FLU&amp;BATUK TIDAK BERDAHAK DPH SYRUP 56ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylephrine
+BODREXIN PILEK ALERGI PE SYRUP 56ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+BROCHIFAR KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+BROCHIFAR KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+BROCHIFAR KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+BROCHIFAR KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+BROCHIFAR KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+BROCHIFAR KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+BROCHIFAR KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+BROCHIFAR KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+BROCHIFAR PLUS KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+BROCON KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+BROCON KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+BROCON KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+BROCON KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+BROCON KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+BROCON KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+BROCON KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+BROCON KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylephrine
+BRONCHITIN EXP SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+BRONCHITIN EXP SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+BRONCHITIN EXP SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+BRONCHITIN FLU SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+BRONCHITIN FLU SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+BRONCHITIN FLU SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+BRONCHITIN FLU SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+BRONCHITIN FLU SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+BRONCHITIN FLU SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+BRONCHITIN FLU SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+BRONCHITIN FLU SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+BRONKAF SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+BRONKAF SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+C AUGENTONIC EYE DROP 15ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+C AUGENTONIC EYE DROP 5ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+CALOREX SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+CALOREX SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+CALOREX SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+CALOREX SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+CALOREX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+CALOREX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+CALOREX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+CALOREX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+CETEME 4MG TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+CHLORPHENAMINE RAMA 4MG TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+CHLORPHENIRAMINE IMFARMIND 4MG TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+CHLORPHENIRAMINE TRIFA 4MG TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+CODECON KAPSUL STRIP 1 STRIP ISI 4 KAPSUL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+CODECON KAPSUL STRIP 1 STRIP ISI 4 KAPSUL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+CODECON KAPSUL STRIP 1 STRIP ISI 4 KAPSUL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+COHISTAN EXP SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+COHISTAN EXP SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+COHISTAN EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+COHISTAN EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+COLFIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+COLFIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+COLFIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+COLLERIN EXPECT SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Diphenhydramine
+COLLERIN EXPECT SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+COLLERIN EXPECT SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+COLLERIN EXPECT SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+CONTREX FLU&amp;PILEK TABLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+CONTREX FLU&amp;PILEK TABLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+CONTREX FLU&amp;PILEK TABLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+CROFED TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+CROFED TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+CTM CITO STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+CTM PIM 4MG TABLET LOS 1 Botol isi 100 Tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+CTM PIM 4MG TABLET LOS 1 Botol isi 1000 Tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DECOLGEN FX KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DECOLGEN FX KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+DECOLGEN FX KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+DECOLGEN KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+DECOLGEN KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+DECOLGEN KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+DECOLGEN KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DECOLGEN KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+DECOLGEN KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+DECOLGEN KIDS FLU SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DECOLGEN KIDS FLU SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+DECOLGEN KIDS FLU SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+DECOLGEN PE KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DECOLGEN PE KAPLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+DECOLSIN KAPSUL STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DECOLSIN KAPSUL STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+DECOLSIN KAPSUL STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+DECOLSIN KAPSUL STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+DECOLSIN KAPSUL STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ethylephedrine (Etafedrine)
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ethylephedrine (Etafedrine)
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+DECOLSIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+DEHISTA 4MG TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DEMACOLIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DEMACOLIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+DEMACOLIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+DEMACOLIN TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DEMACOLIN TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+DEMACOLIN TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+DEXTRAL TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+DEXTRAL TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+DEXTRAL TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+DEXTRAL TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+DEXTRAL TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DEXTRAL TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+DEXTRAL TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+DEXTRAL TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+DEXYL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DEXYL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+DICOM TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+DONEXAN DX SIRUP 120ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+DONEXAN DX SIRUP 120ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Diphenhydramine
+DONEXAN DX SIRUP 120ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+DONEXAN DX SIRUP 120ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+DONEXAN DX SIRUP 120ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+DONEXAN DX SIRUP 120ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylephrine
+DONEXAN TABLET 1 strip isi 10 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+DONEXAN TABLET 1 strip isi 10 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+DONEXAN TABLET 1 strip isi 10 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+DONEXAN TABLET 1 strip isi 10 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+DONEXAN TABLET 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+DONEXAN TABLET 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+DONEXAN TABLET 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+DONEXAN TABLET 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylephrine
+EFLIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+EFLIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+ERLAFLU STRAWBERRY SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ERLAFLU STRAWBERRY SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+ERLAFLU STRAWBERRY SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+ERLAFLU STRAWBERRY SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ERLAFLU STRAWBERRY SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ERLAFLU STRAWBERRY SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+ERLAFLU STRAWBERRY SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+ERLAFLU STRAWBERRY SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ERPHAFLU SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ERPHAFLU SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ERPHAFLU SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ERPHAFLU SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ERPHAFLU SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ERPHAFLU SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+EXTRA FLU TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+EXTRA FLU TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+EXTRA FLU TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+EXTRA FLU TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+EXTRA FLU TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+EXTRA FLU TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+FLU TABLET 1 STRIP ISI 8 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+FLU TABLET 1 STRIP ISI 8 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+FLU TABLET 1 STRIP ISI 8 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+FLU TABLET 1 STRIP ISI 8 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLU TABLET 1 STRIP ISI 8 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+FLU TABLET 1 STRIP ISI 8 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+FLUANZA SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLUANZA SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUANZA SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+FLUANZA SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+FLUCADEX PE 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+FLUCADEX PE 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+FLUCADEX PE 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+FLUCADEX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+FLUCODIN 1 strip isi 10 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+FLUCODIN 1 strip isi 10 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUCODIN 1 strip isi 10 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+FLUCODIN 1 strip isi 10 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+FLUCODIN 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLUCODIN 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUCODIN 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+FLUCODIN 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+FLUKID SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLUKID SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+FLUMIN KAPLET STRIP 1 STRIP,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+FLUMIN KAPLET STRIP 1 STRIP,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+FLUMIN KAPLET STRIP 1 STRIP,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+FLUMIN KAPLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLUMIN KAPLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+FLUMIN KAPLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+FLUTAMOL P KAPSUL 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLUTAMOL P KAPSUL 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+FLUTAMOL P KAPSUL 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+FLUTAMOL P SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLUTAMOL P SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+FLUTAMOL P SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+FLUTAMOL SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+FLUTAMOL SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUTAMOL SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+FLUTAMOL SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+FLUTAMOL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLUTAMOL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUTAMOL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+FLUTAMOL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+FLUTOP C TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+FLUTROP SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+FLUTROP SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+FLUZA DAY 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+FLUZA DAY 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+FLUZA DAY 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+FLUZA DAY 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+FORTUSIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+GRANTUSIF KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+GRANTUSIF KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+GRANTUSIF KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+HALMEZIN SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Bromhexine
+HALMEZIN SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+HALMEZIN SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Promethazine
+HUFADRYL EXPECT SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+HUFAGRIPP BP BATUK KERING&amp;PILEK ANAK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+HUFAGRIPP BP BATUK KERING&amp;PILEK ANAK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+HUFAGRIPP BP BATUK KERING&amp;PILEK ANAK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+HUFAGRIPP BP BERDAHAK SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+HUFAGRIPP BP BERDAHAK SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+HUFAGRIPP BP BERDAHAK SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+HUFAGRIPP FLU&amp;BATUK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+HUFAGRIPP FLU&amp;BATUK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+HUFAGRIPP FLU&amp;BATUK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+HUFAGRIPP FLU&amp;BATUK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+HUFAGRIPP FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+HUFAGRIPP FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+HUFAGRIPP FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+HUFAGRIPP FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+HUFAGRIPP FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+HUFAGRIPP FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+HUFAGRIPP PILEK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+HUFAGRIPP PILEK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+HUSTADIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+HUSTADIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+IAFED SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+IAFED SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+IAFED SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+IAFED TABLET 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+IFARSYL KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+IFARSYL KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+IFARSYL KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+IKADRYL FLU SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+IKADRYL FLU SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+IKADRYL FLU SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+IKADRYL FLU SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+IKADRYL FLU SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+IKADRYL FLU SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+INADRYL EXP SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+INADRYL EXP SYRUP 50ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+INTUNAL FORTE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+INZA FLU DAN BATUK 1 strip isi 4 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+INZA FLU DAN BATUK 1 strip isi 4 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+INZA FLU DAN BATUK 1 strip isi 4 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+INZA FLU DAN BATUK 1 strip isi 4 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+INZA FLU DAN BATUK 1 strip isi 4 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+INZA FLU DAN BATUK 1 strip isi 4 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+INZA FLU DAN BATUK 1 strip isi 4 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+INZA FLU DAN BATUK 1 strip isi 4 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+INZA MAX TABLET STRIP 1 STRIP ISI 5 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+INZA MAX TABLET STRIP 1 STRIP ISI 5 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+INZA MAX TABLET STRIP 1 STRIP ISI 5 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ITRABAT SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ITRABAT SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+KOMIX JAHE 7ML SACHET 1 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+KOMIX JAHE 7ML SACHET 1 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+KOMIX JAHE 7ML SACHET 1 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+KOMIX JERUK NIPIS 7ML SACHET 1 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+KOMIX JERUK NIPIS 7ML SACHET 1 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+KOMIX JERUK NIPIS 7ML SACHET 1 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+KOMIX KID STRAW 5ML SACHET 1 DOS ISI 10 PCS,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+KOMIX KID STRAW 5ML SACHET 1 DOS ISI 10 PCS,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+KOMIX KID STRAW 5ML SACHET 1 DOS ISI 10 PCS,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+KOMIX KID STRAW 5ML SACHET 1 DOS ISI 10 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+KOMIX KID STRAW 5ML SACHET 1 DOS ISI 10 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+KOMIX KID STRAW 5ML SACHET 1 DOS ISI 10 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+KOMIX OBH 7ML SACHET PER 3 SACHET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+KOMIX OBH KID MADU 5ML SACHET 1 SACHET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+KOMIX OBH KID MADU 5ML SACHET 1 SACHET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+KOMIX OBH KID MADU 5ML SACHET 1 SACHET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+KOMIX OBH KID MADU 5ML SACHET 1 SACHET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+KOMIX OBH KID MADU 5ML SACHET 1 SACHET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+KOMIX OBH KID MADU 5ML SACHET 1 SACHET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+KOMIX PEPPERMINT 7ML SACHET 1 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+KOMIX PEPPERMINT 7ML SACHET 1 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+KOMIX PEPPERMINT 7ML SACHET 1 PCS,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+KONIDIN 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+KONIDIN 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+KONIDIN 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+KONIDIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+KONIDIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+KONIDIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+KONTRABAT SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+KONTRABAT SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+KONTRABAT SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+KONTRABAT SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+LACOLDIN TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+LACOLDIN TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+LACOLDIN TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+LACOLDIN TABLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+LACOLDIN TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+LACOLDIN TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+LACOLDIN TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+LACOLDIN TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+LAPIFED DM SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+LAPIFED DM SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+LAPIFED DM SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+LAPIFED EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+LAPIFED EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+LAPIFED EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+LAPIFED SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+LAPIFED SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+LAPISIV-T TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+LAPISIV-T TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+LAPISIV-T TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+LIBROFED TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+LIBROFED TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+LODECON FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+LODECON FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+LODECON FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+LODECON FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+LODECON KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylephrine
+MEXTRIL TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+MEXTRIL TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+MEZINEX ANTITUSIF SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+MIXADIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+MIXADIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+MIXADIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+MIXADIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+MIXADIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+MIXADIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+MIXADIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+MIXADIN TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+MIXAGRIP FLU CAPLET 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+MIXAGRIP FLU CAPLET 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+MIXAGRIP FLU CAPLET 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+MIXAGRIP FLU CAPLET 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+MIXAGRIP FLU CAPLET 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+MIXAGRIP FLU CAPLET 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+MOLEXDRYL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+MOLEXFLU KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+MOLEXFLU KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+MOLEXFLU KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+MOLEXFLU KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+MOLEXFLU KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+MOLEXFLU KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+MOLEXFLU PE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+MOLEXFLU PE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+MOLEXFLU PE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+MOLEXFLU PE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+MOLEXFLU PE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+MOLEXFLU PE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+MUCOTUSSAN SIRUP 100ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Bromhexine
+MUCOTUSSAN SIRUP 100ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+MUCOTUSSAN SIRUP 100ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Diphenhydramine
+MUCOTUSSAN SIRUP 100ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+MUCOTUSSAN SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Bromhexine
+MUCOTUSSAN SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+MUCOTUSSAN SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+MUCOTUSSAN SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+NASAMEX FORTE 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+NASAMEX FORTE 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+NEO UNIBEBI COUGH SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+NEO UNIBEBI COUGH SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+NEOZEP FORTE TABLET STRIP 1 STRIP,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+NEOZEP FORTE TABLET STRIP 1 STRIP,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+NEOZEP FORTE TABLET STRIP 1 STRIP,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+NEOZEP FORTE TABLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+NEOZEP FORTE TABLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+NEOZEP FORTE TABLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+NODROF FLU ANTITUSIVE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+NODROF FLU ANTITUSIVE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+NODROF FLU ANTITUSIVE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+NODROF FLU ANTITUSIVE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+NODROF FLU ANTITUSIVE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+NODROF FLU ANTITUSIVE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+NODROF FLU ANTITUSIVE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+NODROF FLU ANTITUSIVE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+NODROF PE 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Diphenhydramine
+NODROF PE 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+NODROF PE 1 strip isi 10 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+NODROF PE 1 strip isi 10 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+NODROF PE 1 strip isi 10 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+NODROF PE 1 strip isi 10 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylephrine
+NODROF PE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+NODROF PE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+NOVACOLIN 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+NOVACOLIN 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+NOVACOLIN 1 strip isi 10 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+NOZA KAPLET 1 STRIP ISI 4 KAPLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+NOZA KAPLET 1 STRIP ISI 4 KAPLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+NOZA KAPLET 1 STRIP ISI 4 KAPLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+OB COMBI ANAK BP STRAWBERRY SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OB COMBI ANAK BP STRAWBERRY SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+OB COMBI ANAK BP STRAWBERRY SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+OB COMBI ATT MENTHOL SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+OB COMBI ATT MENTHOL SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+OBH COMBI PLUS ANAK APEL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS ANAK APEL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH COMBI PLUS ANAK APEL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+OBH COMBI PLUS ANAK JERUK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS ANAK JERUK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH COMBI PLUS ANAK JERUK SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+OBH COMBI PLUS ANAK STRAW SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS ANAK STRAW SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH COMBI PLUS ANAK STRAW SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH COMBI PLUS BATUK FLU JAHE SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH COMBI PLUS BATUK FLU MADU SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU MADU SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH COMBI PLUS BATUK FLU MADU SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH COMBI PLUS BATUK FLU MADU SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU MADU SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH COMBI PLUS BATUK FLU MADU SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH COMBI PLUS BATUK FLU MADU SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU MADU SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH COMBI PLUS BATUK FLU MADU SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH COMBI PLUS BATUK FLU MADU SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU MADU SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH COMBI PLUS BATUK FLU MADU SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH COMBI PLUS BATUK FLU MENTHOL SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH NELLCO PLUS 100ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH NELLCO PLUS 100ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH NELLCO PLUS 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH NELLCO PLUS 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH NELLCO PLUS 55ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH NELLCO PLUS 55ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH NELLCO PLUS 55ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH NELLCO PLUS 55ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH NELLCO SPECIAL MADU SIRUP 55ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH NELLCO SPECIAL MADU SIRUP 55ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH NELLCO SPECIAL MADU SIRUP 55ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH NELLCO SPECIAL MADU SIRUP 55ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH NELLCO SPECIAL MADU SIRUP 55ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH NELLCO SPECIAL MADU SIRUP 55ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH NELLCO SPECIAL PE MENTHOL SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH NELLCO SPECIAL PE MENTHOL SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH TROPICA EXP MENTHOL SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH TROPICA EXP MENTHOL SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH TROPICA EXP MENTHOL SYRUP 100ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH TROPICA EXP MENTHOL SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH TROPICA EXP MENTHOL SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH TROPICA EXP MENTHOL SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH TROPICA EXTRA ANAK JERUK SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH TROPICA EXTRA ANAK JERUK SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+OBH TROPICA EXTRA ANAK STRAW SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH TROPICA EXTRA ANAK STRAW SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+OBH TROPICA PLUS ANAK JERUK SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH TROPICA PLUS ANAK JERUK SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+OBH TROPICA PLUS ANAK STRAW SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH TROPICA PLUS ANAK STRAW SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH TROPICA PLUS ANAK STRAW SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+OBH TROPICA PLUS MENTHOL SIRUP 100ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH TROPICA PLUS MENTHOL SIRUP 100ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH TROPICA PLUS MENTHOL SIRUP 100ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH TROPICA PLUS MENTHOL SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH TROPICA PLUS MENTHOL SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH TROPICA PLUS MENTHOL SIRUP 100ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBH TROPICA PLUS MENTHOL SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OBH TROPICA PLUS MENTHOL SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OBH TROPICA PLUS MENTHOL SIRUP 60ML,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+OBH TROPICA PLUS MENTHOL SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OBH TROPICA PLUS MENTHOL SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+OBH TROPICA PLUS MENTHOL SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+OBHDRYL SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+OSKADRYL SACHET 1 PCS,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+OSKADRYL SACHET 1 PCS,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+OSKADRYL TABLET 1 strip isi 4 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+OSKADRYL TABLET 1 strip isi 4 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+OSKADRYL TABLET 1 strip isi 4 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Guaifenesin (Glyceryl Guaiacolate)
+OSKADRYL TABLET 1 strip isi 4 tablet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+OSKADRYL TABLET 1 strip isi 4 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+OSKADRYL TABLET 1 strip isi 4 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+OSKADRYL TABLET 1 strip isi 4 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+OSKADRYL TABLET 1 strip isi 4 tablet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylephrine
+PACDIN COUGH SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+PACDIN COUGH SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+PACETIK BP SYRUP 55ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+PACETIK BP SYRUP 55ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+PACETIK BP SYRUP 55ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+PANADOL FLU&amp;BATUK KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+PANADOL FLU&amp;BATUK KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+PANADOL FLU&amp;BATUK KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+PARAMEX FLU&amp;BATUK PE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+PARAMEX FLU&amp;BATUK PE TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+PARATUSIN PE SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+PASABA BABY COUGH EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+PASABA COUGH &amp;FLU STRAW SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+PASABA COUGH &amp;FLU STRAW SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+PASABA COUGH &amp;FLU STRAW SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+PASABA COUGH &amp;FLU STRAW SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+PHENACOLD EXP SYRUP 120ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+PHENACOLD EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+PIMTRAKOL CHERRY SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+PIMTRAKOL CHERRY SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Ephedrine
+PIMTRAKOL CHERRY SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+PIMTRAKOL CHERRY SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+PIMTRAKOL CHERRY SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Ephedrine
+PIMTRAKOL CHERRY SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+PROCOLD FLU KAPLET STRIP 1 STRIP,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+PROCOLD FLU KAPLET STRIP 1 STRIP,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+PROCOLD FLU KAPLET STRIP 1 STRIP,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylephrine
+PROCOLD FLU KAPLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+PROCOLD FLU KAPLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+PROCOLD FLU KAPLET STRIP 1 STRIP,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylephrine
+PROMEDEX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+PROMEDEX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Promethazine
+PROMEDEX TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+PROMEDEX TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+PROMEDEX TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+QUANTIDEX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+QUANTIDEX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+RHINOS JUNIOR SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+RHINOS JUNIOR SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+SAMCODIN TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+SAMCODIN TABLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+SANADRYL DMP SYRUP 120ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+SANADRYL DMP SYRUP 120ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+SANADRYL DMP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+SANADRYL DMP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+SANADRYL EXP SYRUP 120ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+SANADRYL EXP SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Diphenhydramine
+SANAFLU PLUS BATUK SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+SANAFLU PLUS BATUK SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+SANAFLU PLUS BATUK SYRUP 60ML 1 BOTOL,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+SELEDRYL KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+SELEDRYL KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+SELEDRYL KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+SILADEX COUGH N COLD SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+SILADEX COUGH N COLD SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Doxylamine
+SILADEX COUGH N COLD SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+SIMFED EXPECTORANT SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+SIMFED EXPECTORANT SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+SIMFED EXPECTORANT SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+SIMFED SIRUP 60 ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+SIMFED SIRUP 60 ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+STOP COLD TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+STOP COLD TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+STOP COLD TABLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+TERA FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+TERA FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+TERA FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+TERA FORTE KAPLET 1 STRIP ISI 10 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+TERMOREX PLUS SYRUP 30ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+TERMOREX PLUS SYRUP 30ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+TERMOREX PLUS SYRUP 30ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+TERMOREX PLUS SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+TERMOREX PLUS SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+TERMOREX PLUS SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+TERNIX PLUS SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+TERNIX PLUS SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+TERNIX PLUS SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+TERNIX SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+TERNIX SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+TERNIX SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+TREMENZA SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+TREMENZA SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+TRIFED SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+TRIFED SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+TRIFEDRIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+TRIFEDRIN SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine
+TUZALOS KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+TUZALOS KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+TUZALOS KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+TUZALOS KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+TUZALOS KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+TUZALOS KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+TUZALOS KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+TUZALOS KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+ULTRAFLU EXTRA CAPL 4S STRIP 25S,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ULTRAFLU EXTRA CAPL 4S STRIP 25S,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ULTRAFLU EXTRA CAPL 4S STRIP 25S,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ULTRAFLU EXTRA CAPL 4S STRIP 25S,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ULTRAFLU EXTRA CAPL 4S STRIP 25S,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ULTRAFLU EXTRA CAPL 4S STRIP 25S,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+ULTRAFLU FLU &amp; BATUK 1 strip isi 4 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ULTRAFLU FLU &amp; BATUK 1 strip isi 4 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Dextromethorphan
+ULTRAFLU FLU &amp; BATUK 1 strip isi 4 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ULTRAFLU FLU &amp; BATUK 1 strip isi 4 kaplet,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ULTRAFLU FLU &amp; BATUK 1 strip isi 4 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ULTRAFLU FLU &amp; BATUK 1 strip isi 4 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ULTRAFLU FLU &amp; BATUK 1 strip isi 4 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ULTRAFLU FLU &amp; BATUK 1 strip isi 4 kaplet,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+ULTRAFLU KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Chlorpheniramine (CTM)
+ULTRAFLU KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Paracetamol
+ULTRAFLU KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Dekongestan Oral (R-04),Jantung berdebar / palpitasi,Phenylpropanolamine (PPA)
+ULTRAFLU KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+ULTRAFLU KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ULTRAFLU KAPLET STRIP 1 STRIP ISI 4 TABLET,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Phenylpropanolamine (PPA)
+VICKS F44 DWS SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+VICKS F44 DWS SYRUP 100ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Doxylamine
+VICKS F44 DWS SYRUP 27ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+VICKS F44 DWS SYRUP 27ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Doxylamine
+VICKS F44 DWS SYRUP 54ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+VICKS F44 DWS SYRUP 54ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Doxylamine
+WICOLD SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Chlorpheniramine (CTM)
+WICOLD SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+WICOLD SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Paracetamol
+ZENIREX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Guaifenesin (Glyceryl Guaiacolate)
+ZENIREX SYRUP 60ML 1 BOTOL,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Promethazine
+ZENTRA DM SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Dextromethorphan
+ZENTRA DM SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Pseudoephedrine
+ZENTRA DM SIRUP 60ML,Produk Antihistamin H1 Gen-1 (R-03),Mengantuk berat / sedasi,Triprolidine

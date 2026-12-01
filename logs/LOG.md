@@ -322,3 +322,17 @@ Folder Kerja: D:\UNS\SMT_5\KBR\PROJECT
   - Metrik `measure_kb_v2.tsv`: **115 classes, 21 object properties, 47 data properties, 546 individuals, 8,741 logical axioms, 10,169 total axioms**.
   - Metrik `measure_kb_v2_lengkap.tsv`: **953 classes, 55 object properties, 47 data properties, 546 individuals, 10,760 logical axioms, 21,228 total axioms**.
   - Inferensi HermiT terverifikasi pada 3 `KasusPasien`: `kasus_ActifedDigoxin` $\rightarrow$ `KasusPolifarmasi`; `kasus_DobelParacetamol` & `kasus_KomixActifed` $\rightarrow$ `KasusPolifarmasi` + `DuplikasiKandungan`.
+
+## 19. Perbaikan Klinis (4 Zat Kritis Baru: 31 → 35 Zat) & Sinkronisasi Satu Generasi Artefak (2026-12-01)
+- **Kurasi 4 Zat Aktif Kritis Baru (`ZAT-032` s.d. `ZAT-035`)** ke `sheet1_zat_aktif.csv`, `sinonim_zat.csv`, `substansi_aturan_pakai.csv`, `substansi_kontraindikasi.csv`, dan `substansi_alergi.csv`:
+  - `ZAT-032` **Phenylpropanolamine (PPA)** (`CHEBI:8104`, `R01BA01`) — menutup celah 36 produk (mis. Alpara, Tuzalos, Codecon) agar diblokir pada hipertensi/PJK.
+  - `ZAT-033` **Ephedrine** (`CHEBI:15407`, `R03CA02`) — menutup celah 20 produk (mis. Oskadryl, Mixadin, OBH Tropica Plus, OBH Nellco Plus).
+  - `ZAT-034` **Ethylephedrine / Etafedrine** (`CHEBI:134847`, `R03CA`) — menutup celah Decolsin Sirup.
+  - `ZAT-035` **Promethazine** (`CHEBI:8461`, `R06AD02`) — menutup celah 3 produk (Halmezin, Promedex Sirup, Zenirex) agar terdeteksi sedasi & antikolinergik kuat serta diblokir pada BPH, glaukoma sudut sempit, lansia ≥ 65 th, dan anak < 2 th.
+- **Uji Regresi Baru (`T6` di `tests/test_kbr_regression.py`):** **6/6 suite LULUS 100%** (memverifikasi penolakan Promethazine untuk BPH/glaukoma/lansia dan penolakan PPA/Ephedrine/Ethylephedrine untuk hipertensi).
+- **Regenerasi Satu Generasi Penuh (`out/kb_v2.owl`, `kb_v2_reasoned.owl`, `kb_v2_lengkap.owl`, `measure_kb_v2*.tsv`, `q1`–`q9_result.csv`):**
+  - `measure_kb_v2.tsv`: **119 classes**, **21 object props**, **47 data props**, **552 individuals**, **8,996 logical axioms**, **10,440 total axioms**, **OWL 2 DL = TRUE**.
+  - `measure_kb_v2_lengkap.tsv`: **957 classes**, **55 object props**, **47 data props**, **552 individuals**, **11,015 logical axioms**, **21,499 total axioms**, **OWL 2 DL = TRUE**.
+  - Inferensi HermiT (`kb_v2_reasoned.owl`): `ObatBatukMurni` = 87, `ObatPilekMurni` = 159, `ObatKombinasiBatukPilek` = 102, `_AH1Product` = 193, `_DekongestanProduct` = 77, `ProdukDenganPSE` = 83, `KasusPolifarmasi` = 3, `DuplikasiKandungan` (SWRL) = 2.
+  - Hasil seluruh 9 query SPARQL (`q1`–`q9`) dari `kb_v2_reasoned.owl`: `q1` = 345, `q2` = 774 (diperbarui dari kelas inferensi `_AH1Product`/`_DekongestanProduct`), `q3` = 30, `q4` = 1, `q5` = 30, `q6` = 11, `q7` = 2, `q8` = 20 (**0 produk PPA/Ephedrine/Ethylephedrine**), `q9` = 30.
+- **Pelurusan Klaim di `README.md`:** Berat badan dicatat jujur sebagai catatan rujukan (bukan kalkulasi dosis mg/kg otomatis); pembagian peran OWL/SPARQL vs Engine Python dan cakupan harga/zat ditulis transparan.
