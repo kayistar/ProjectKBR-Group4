@@ -50,15 +50,15 @@ zat_rows = load_csv(SHEET1_PATH)
 SYNONYMS_MAP = {
     "ZAT-001": ("paracetamol|parasetamol|acetaminophen|asetaminofen|pct", "paracetamol; asetaminofen; pct"),
     "ZAT-002": ("ibuprofen", "ibuprofen"),
-    "ZAT-003": ("dextromethorphan|dekstrometorfan|dextrometorphan|dxm|dmp", "dxm; dmp; dekstrometorfan"),
-    "ZAT-004": ("pseudoephedrine|pseudoefedrin|pse", "pseudoefedrin; pse"),
-    "ZAT-005": ("phenylephrine|phenylefrine|fenilefrin|phenilefrin", "fenilefrin; pe"),
-    "ZAT-006": ("chlorpheniramine|chlorpeniramine|chlorpheniramini|klorfeniramin|klorfeniramina|dexchlorpheniramine|ctm", "ctm; klorfeniramin"),
-    "ZAT-007": ("diphenhydramine|difenhidramin|dph", "difenhidramin; dph"),
+    "ZAT-003": ("dextromethorphan|dekstrometorfan|dextrometorphan|dextromethophan|dextromethorpan|dextromethrophane|dextrometrophan|dxm|dmp", "dxm; dmp; dekstrometorfan"),
+    "ZAT-004": ("pseudoephedrine|pseudoefedrin|pseudoefedrine|pseudoepedrid|pseudoepedrine|pseudoephedrin|pse", "pseudoefedrin; pse"),
+    "ZAT-005": ("phenylephrine|phenylephrin|phenylefrine|fenilefrin|fenilefrina|fenilefrine|fenilephrin|phenilefrin", "fenilefrin; pe"),
+    "ZAT-006": ("chlorpheniramine|chlorpeniramine|chlorpheniramini|chlorphenamine|chlorphenoramine|klorfeniramin|klorfeniramina|dexchlorpheniramine|ctm", "ctm; klorfeniramin"),
+    "ZAT-007": ("diphenhydramine|diphenhidramine|diphenhydramine25mg|difenhidramin|difenhidramine|dph", "difenhidramin; dph"),
     "ZAT-008": ("cetirizine|cetirizin|setirizin", "setirizin"),
     "ZAT-009": ("bromhexine|bromheksin|bromhexin", "bromheksin"),
     "ZAT-010": ("ambroxol|ambroksol", "ambroksol"),
-    "ZAT-011": ("guaifenesin|guafenesin|glyceryl guaiacolate|gliceryl guaiacolate|glicerylguaiacolat|gliseril guaiakolat|gg", "gg; glyceryl guaiacolate; guafenesin"),
+    "ZAT-011": ("guaifenesin|guaifenesine|guaifenisin|guaiafenesin|guafenesin|guaiphenesin|glyceryl guaiacolate|gliceryl guaiacolate|glicerylguaiacolat|gliseril guaiakolat|gliseril guaiakoalat|gliseril guaikolat|guaiacolate|guaiacolate50|guaiacolat|guaiacolas|guaiacols|guaiacolsulphonate|guaiakolat|guaikolat|gg", "gg; glyceryl guaiacolate; guafenesin"),
     "ZAT-012": ("simvastatin", "simvastatin"),
     "ZAT-013": ("atorvastatin", "atorvastatin"),
     "ZAT-014": ("amlodipine|amlodipin", "amlodipin"),
@@ -79,6 +79,11 @@ SYNONYMS_MAP = {
     "ZAT-029": ("gingerol|jahe merah|jahe|zingiber", "jahe; jahe merah; zingiber"),
     "ZAT-030": ("triprolidine|tripolidine|triprolidin", "tripolidine; triprolidin"),
     "ZAT-031": ("doxylamine|doksilamin|doxylamin", "doksilamin suksinat"),
+    # Ditambahkan manual di commit "Revisi" (origin); didaftarkan di sini agar rerun tidak menghapusnya
+    "ZAT-032": ("phenylpropanolamine|phenylpropanolamin|phenylpropalamine|fenilpropanolamin|fenilpropanolamina|ppa", "fenilpropanolamin; ppa"),
+    "ZAT-033": ("ephedrine|ephedrin|efedrin", "efedrin hcl"),
+    "ZAT-034": ("ethylephedrine|etilefedrin|etafedrine", "etilefedrin hcl"),
+    "ZAT-035": ("promethazine|prometazin", "prometazin hcl"),
 }
 
 sinonim_out = []

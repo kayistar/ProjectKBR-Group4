@@ -346,3 +346,9 @@ Folder Kerja: D:\UNS\SMT_5\KBR\PROJECT
   - Inferensi HermiT: `ObatBatukMurni` = **84**, `ObatPilekMurni` = **149**, `ObatKombinasiBatukPilek` = **117**, `_AH1Product` = **204**, `_DekongestanProduct` = **90**, `ProdukDenganPSE` = **89**, `KasusPolifarmasi` = **3**, `DuplikasiKandungan` = **2**.
   - Verifikasi `q8_result.csv`: **0 kebocoran dekongestan** (*Flutamol P, Intunal Forte, Flumin Plus, Donexan DX* semuanya terblokir bersih).
   - Uji regresi `tests/test_kbr_regression.py`: **6/6 suite LULUS 100%**.
+
+## 21. Catatan Penggabungan Rebase "punya kesan" → "Revisi" (2026-12-01)
+- **Konteks:** cabang lokal dan `origin/main` sama-sama menutup celah zat simpatomimetik secara independen, dengan nomor berbeda (`ZAT-034`/`ZAT-035`). Resolusi memakai skema `origin/main`: `ZAT-032` PPA, `ZAT-033` Ephedrine, `ZAT-034` Ethylephedrine, `ZAT-035` Promethazine, karena seluruh artefak OWL/measure/query sudah diregenerasi dari skema itu.
+- **Yang dipertahankan dari cabang lokal:** (a) uji T4 diperketat — setiap alternatif dicek statusnya per zat (`Kontraindikasi`/`PerluHatiHati`) plus regresi ALPARA/PPA; (b) pembersihan baris kosong pada 4 CSV kurasi; (c) pendaftaran seluruh varian ejaan `ZAT-003`–`ZAT-011` dan `ZAT-032`–`ZAT-035` di `SYNONYMS_MAP` agar rerun `build_apotek_derivatives.py` tidak menghapus varian yang ditambahkan manual.
+- **Yang masih terbuka:** (a) **Noscapine** (`CHEBI:73237`, 3 produk) belum dikurasi — perlu `ZAT-036` + rebuild + re-reason; (b) namespace kosakata masih `kb_v1.owl#` sementara ontology IRI `kb_v2.owl` (disengaja agar cocok dengan artefak reasoned yang ada); (c) sebagian zat adjuvan (menthol, amonium klorida, vitamin C, zinc) belum dikurasi — dampak gate kecil.
+- **Verifikasi:** `python tests/test_kbr_regression.py` → 6/6 suite LULUS; `q8_result.csv` dari `origin/main` memuat 0 produk bocor (Flutamol P, Intunal Forte, Flumin Plus, Donexan DX sudah terblokir).

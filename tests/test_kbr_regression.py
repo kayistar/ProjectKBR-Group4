@@ -97,15 +97,33 @@ def test_t3_cart_screening_and_negative_unknown():
 def test_t4_safe_substitution():
     eng = KBRKnowledgeEngine()
 
+    BANNED = {"Kontraindikasi", "PerluHatiHati_TanyaDokter"}
+    SIMPATOMIMETIK = ("pseudoephedrine", "phenylephrine", "phenylpropanolamine", "ephedrine", "ethylephedrine")
+
+    def assert_alternatif_benar_benar_aman(res, kondisi):
+        for alt in res["alternatif_aman"]:
+            produk = eng.find_product(alt["nama"])
+            assert produk, f"alternatif tidak ditemukan: {alt['nama']}"
+            for zid in produk["zids"]:
+                status = (eng.kontra_map.get(zid, {}).get(kondisi) or "AmanDenganBatas").strip()
+                assert status not in BANNED, (
+                    f"{alt['nama']} mengandung {zid} berstatus {status} untuk kondisi {kondisi}"
+                )
+
     # 1. Hipertensi + produk PSE (Actifed Merah)
     s1 = eng.safe_substitution_t4("ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275", "hipertensi_tidak_terkontrol")
     assert s1["alasan_penolakan"]
     assert len(s1["alternatif_aman"]) >= 1
+    assert_alternatif_benar_benar_aman(s1, "hipertensi_tidak_terkontrol")
+    for alt in s1["alternatif_aman"]:
+        komp = alt["komposisi"].lower()
+        assert not any(z in komp for z in SIMPATOMIMETIK), f"dekongestan lolos: {alt['nama']}"
 
     # 2. BPH + produk CTM (Komix)
     s2 = eng.safe_substitution_t4("KOMIX-JERUK-NIPIS-7ML-SACH-30S-8909", "pembesaran_prostat_bph")
     assert s2["alasan_penolakan"]
     assert len(s2["alternatif_aman"]) >= 1
+    assert_alternatif_benar_benar_aman(s2, "pembesaran_prostat_bph")
 
     # 3. Tukak lambung + Ibuprofen
     ibu_prod = next((p["slug"] for p in eng.products.values() if "ZAT-002" in p["zids"]), None)
@@ -113,6 +131,16 @@ def test_t4_safe_substitution():
     s3 = eng.safe_substitution_t4(ibu_prod, "tukak_lambung_gerd")
     assert s3["alasan_penolakan"]
     assert len(s3["alternatif_aman"]) >= 1
+    assert_alternatif_benar_benar_aman(s3, "tukak_lambung_gerd")
+
+    # 4. Regresi bug P1: zat simpatomimetik yang tadinya tidak dikurasi
+    for zid in ("ZAT-032", "ZAT-033", "ZAT-034"):
+        assert eng.kontra_map[zid]["hipertensi_tidak_terkontrol"] == "Kontraindikasi"
+    s4 = eng.safe_substitution_t4("ALPARA-CAPL-10S-STRIP-15S-1603", "hipertensi_tidak_terkontrol")
+    assert s4["alasan_penolakan"], "ALPARA (PPA) harus ditolak untuk hipertensi"
+    assert_alternatif_benar_benar_aman(s4, "hipertensi_tidak_terkontrol")
+    # shortcut: pengecekan berbasis zid; varian ejaan katalog (mis. "phenylephrin") belum
+    # tercakup sampai sinonim diperluas + KB diregenerasi. Naikkan ke cek teks komposisi saat itu.
 
 
 def test_t5_five_education_cards():
@@ -170,7 +198,7 @@ if __name__ == "__main__":
     test_t3_cart_screening_and_negative_unknown()
     print("[PASS] T3: 3 keranjang uji + uji negatif Unknown != aman")
     test_t4_safe_substitution()
-    print("[PASS] T4: 3 skenario substitusi aman")
+    print("[PASS] T4: 4 skenario substitusi aman (termasuk regresi PPA/ephedrine/ethylephedrine)")
     test_t5_five_education_cards()
     print("[PASS] T5: 5 kartu edukasi & explainability")
     test_t6_promethazine_and_sympathomimetic_safety()
