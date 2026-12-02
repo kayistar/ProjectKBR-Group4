@@ -154,12 +154,12 @@ def test_t6_promethazine_and_sympathomimetic_safety():
     assert any("Promethazine" in a for a in s_prom["alasan_penolakan"])
     assert len(s_prom["alternatif_aman"]) >= 1
 
-    # 2. PPA (ZAT-032), Ephedrine (ZAT-033), Ethylephedrine (ZAT-034) ditolak untuk hipertensi!
+    # 2. PPA (ZAT-032), Ephedrine (ZAT-033), Ethylephedrine (ZAT-034), & varian ejaan (FLUTAMOL P, INTUNAL FORTE, FLUMIN PLUS, DONEXAN DX) ditolak untuk hipertensi!
     rec_ht = eng.recommend_t1(["SYMP:0000025"], durasi_hari=2, umur_tahun=50, kondisi=["hipertensi_tidak_terkontrol"], top_n=100)
     for item in rec_ht["rekomendasi_produk"]:
         komp = item["komposisi"].lower()
-        assert "phenylpropanolamine" not in komp, f"PPA lolos untuk hipertensi: {item['nama']}"
-        assert "ephedrine" not in komp and "efedrin" not in komp, f"Ephedrine/Ethylephedrine lolos untuk hipertensi: {item['nama']}"
+        for bad in ("phenylpropanol", "phenylpropalamine", "fenilpropanol", "ephedrin", "efedrin", "phenylephrin", "fenilefrin", "fenilephrin"):
+            assert bad not in komp, f"Dekongestan ({bad}) lolos untuk hipertensi: {item['nama']}"
 
 
 if __name__ == "__main__":

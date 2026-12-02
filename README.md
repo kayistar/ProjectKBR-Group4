@@ -52,16 +52,16 @@ ProjectKBR-Group4/
 
 | Berkas Ontologi | Kelas | Object Prop | Data Prop | Individu | Logical Axioms | Total Axioms | DL / SWRL |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| `out/kb_v2_reasoned.owl` (`measure_kb_v2.tsv`) | 119 | 21 | 47 | 552 | 8,996 | 10,440 | **SROIQ(D) + 11 SWRL (OWL 2 DL)** |
-| `out/kb_v2_lengkap.owl` (`measure_kb_v2_lengkap.tsv`) | 957 | 55 | 47 | 552 | 11,015 | 21,499 | **SROIQ(D) + 11 SWRL (OWL 2 DL)** |
+| `out/kb_v2_reasoned.owl` (`measure_kb_v2.tsv`) | 119 | 21 | 47 | 556 | 9,146 | 10,598 | **SROIQ(D) + 11 SWRL (OWL 2 DL)** |
+| `out/kb_v2_lengkap.owl` (`measure_kb_v2_lengkap.tsv`) | 957 | 55 | 47 | 556 | 11,165 | 21,657 | **SROIQ(D) + 11 SWRL (OWL 2 DL)** |
 
-**Hasil Inferensi Murni Reasoner HermiT (35 zat aktif; 0 asserted $\rightarrow$ dimaterialisasi di `out/kb_v2_reasoned.owl`):**
-- `ObatBatukMurni` (R-01): **87** produk
-- `ObatPilekMurni` (R-02): **159** produk
-- `ObatKombinasiBatukPilek`: **102** produk
-- `_AH1Product` (R-03, termasuk Promethazine): **193** produk
-- `_DekongestanProduct` (R-04, termasuk PSE, PE, PPA, Ephedrine, Ethylephedrine): **77** produk
-- `ProdukDenganPSE` (R-08): **83** produk
+**Hasil Inferensi Murni Reasoner HermiT (35 zat aktif, 349 produk apotek; 0 asserted $\rightarrow$ dimaterialisasi di `out/kb_v2_reasoned.owl`):**
+- `ObatBatukMurni` (R-01): **84** produk
+- `ObatPilekMurni` (R-02): **149** produk
+- `ObatKombinasiBatukPilek`: **117** produk
+- `_AH1Product` (R-03, termasuk Promethazine & seluruh varian ejaan CTM/DPH): **204** produk
+- `_DekongestanProduct` (R-04, termasuk PSE, PE, PPA, Ephedrine, Ethylephedrine & varian ejaan): **90** produk
+- `ProdukDenganPSE` (R-08): **89** produk
 - `KasusPolifarmasi` ($\mathcal{Q}$, $\ge 2$ obat): **3** kasus uji
 - `DuplikasiKandungan` (**inferensi SWRL-R07/R08/R10 oleh HermiT**): **2** kasus uji (`kasus_DobelParacetamol`, `kasus_KomixActifed`)
 

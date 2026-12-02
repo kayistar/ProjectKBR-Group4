@@ -336,3 +336,13 @@ Folder Kerja: D:\UNS\SMT_5\KBR\PROJECT
   - Inferensi HermiT (`kb_v2_reasoned.owl`): `ObatBatukMurni` = 87, `ObatPilekMurni` = 159, `ObatKombinasiBatukPilek` = 102, `_AH1Product` = 193, `_DekongestanProduct` = 77, `ProdukDenganPSE` = 83, `KasusPolifarmasi` = 3, `DuplikasiKandungan` (SWRL) = 2.
   - Hasil seluruh 9 query SPARQL (`q1`–`q9`) dari `kb_v2_reasoned.owl`: `q1` = 345, `q2` = 774 (diperbarui dari kelas inferensi `_AH1Product`/`_DekongestanProduct`), `q3` = 30, `q4` = 1, `q5` = 30, `q6` = 11, `q7` = 2, `q8` = 20 (**0 produk PPA/Ephedrine/Ethylephedrine**), `q9` = 30.
 - **Pelurusan Klaim di `README.md`:** Berat badan dicatat jujur sebagai catatan rujukan (bukan kalkulasi dosis mg/kg otomatis); pembagian peran OWL/SPARQL vs Engine Python dan cakupan harga/zat ditulis transparan.
+
+## 20. Penutupan Celah Varian Ejaan/Typo K24Klik (8 Zat, ~62 Produk) & Regenerasi Final (2026-12-01)
+- Menambahkan seluruh varian ejaan & typo K24Klik ke `data/curation/sinonim_zat.csv` untuk 8 zat aktif (`ZAT-003` DXM, `ZAT-004` PSE, `ZAT-005` PE, `ZAT-006` CTM, `ZAT-007` DPH, `ZAT-011` Guaifenesin, `ZAT-032` PPA termasuk `fenilpropanolamina` & `phenylpropalamine`, `ZAT-033` Ephedrine `ephedrin`).
+- Regenerasi penuh satu generasi (`kb_v2.owl` → `kb_v2_reasoned.owl` → `kb_v2_lengkap.owl`, `measure_kb_v2*.tsv`, `q1`–`q9_result.csv`):
+  - **OWL 2 DL = TRUE** (`[Ontology and imports closure in profile]`), **349 produk apotek + 1 herbal**, **35 zat aktif**, **11 SWRL**.
+  - `measure_kb_v2.tsv`: **119 classes**, **21 obj props**, **47 data props**, **556 individuals**, **9,146 logical axioms**, **10,598 total axioms**.
+  - `measure_kb_v2_lengkap.tsv`: **957 classes**, **55 obj props**, **47 data props**, **556 individuals**, **11,165 logical axioms**, **21,657 total axioms**.
+  - Inferensi HermiT: `ObatBatukMurni` = **84**, `ObatPilekMurni` = **149**, `ObatKombinasiBatukPilek` = **117**, `_AH1Product` = **204**, `_DekongestanProduct` = **90**, `ProdukDenganPSE` = **89**, `KasusPolifarmasi` = **3**, `DuplikasiKandungan` = **2**.
+  - Verifikasi `q8_result.csv`: **0 kebocoran dekongestan** (*Flutamol P, Intunal Forte, Flumin Plus, Donexan DX* semuanya terblokir bersih).
+  - Uji regresi `tests/test_kbr_regression.py`: **6/6 suite LULUS 100%**.

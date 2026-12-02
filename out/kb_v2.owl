@@ -14,7 +14,7 @@
     <rdfs:label xml:lang="id">KB v2 Basis Pengetahuan Interaksi Obat Batuk-Pilek &amp; Swamedikasi (Group 4)</rdfs:label>
     <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v2.owl/2.0"/>
     <rdfs:comment xml:lang="id">KB v2 non-hardcode sesuai RENCANA_KERJA.md. Memuat 31 zat aktif + enzim CYP450 + ATC-4, aturan pakai/waktu konsumsi/umur/BB, 14 kondisi kontraindikasi, alergi OpenFDA, 22 gejala + durasi, 20 interaksi kurasi + DDInter domain (termasuk Unknown), 21 SumberBukti, dan 345+ produk apotek + herbal.</rdfs:comment>
-    <oboInOwl:date>2026-12-01T16:06:45.943781+07:00</oboInOwl:date>
+    <oboInOwl:date>2026-12-01T22:29:30.772268+07:00</oboInOwl:date>
     <oboInOwl:creator xml:lang="id">Group 4 KBR - Universitas Sebelas Maret</oboInOwl:creator>
   </owl:Ontology>
 
@@ -4050,9 +4050,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_WOODS_ATT_SYR_60ML_336">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>WOODS ATT SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -4126,12 +4130,14 @@
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
     <kbr:namaDagang>INTUNAL FORTE TABLET STRIP 1 STRIP ISI 10 TABLET</kbr:namaDagang>
@@ -4834,11 +4840,13 @@
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kapsul"/>
     <kbr:namaDagang>FLUTAMOL P KAPSUL 1 STRIP ISI 10 TABLET</kbr:namaDagang>
@@ -4971,10 +4979,14 @@
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>ANADEX SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -5188,10 +5200,12 @@
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
@@ -5268,11 +5282,13 @@
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>FLUMIN PLUS SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -5296,11 +5312,13 @@
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>FLUTAMOL P SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -5769,12 +5787,14 @@
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3180"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3180"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
@@ -5947,11 +5967,13 @@
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
@@ -6063,12 +6085,14 @@
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
@@ -6163,12 +6187,14 @@
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
@@ -6218,10 +6244,12 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
@@ -6291,9 +6319,15 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_KOMIX_OBH_7ML_SACH_30S_1376">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sachet"/>
     <kbr:namaDagang>KOMIX OBH 7ML SACHET PER 3 SACHET</kbr:namaDagang>
@@ -6313,9 +6347,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_PASABA_BABY_COUGH_EXP_SYR_60ML_18707">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>PASABA BABY COUGH EXP SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -6418,9 +6456,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_PHENACOLD_EXP_SYR_120ML_18711">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>PHENACOLD EXP SYRUP 120ML 1 BOTOL</kbr:namaDagang>
@@ -6440,9 +6482,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_PHENACOLD_EXP_SYR_60ML_18712">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>PHENACOLD EXP SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -6920,9 +6966,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BROMIFAR_PLUS_TAB_100S_18899">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
     <kbr:namaDagang>BROMIFAR PLUS TABLET 1 STRIP ISI 10 TABLET</kbr:namaDagang>
@@ -6941,9 +6991,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BROMIFAR_PLUS_SYR_60ML_17782">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>BROMIFAR PLUS SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -7207,6 +7261,27 @@
     <kbr:urlK24 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.k24klik.com/p/GUAIFENESIN-NOVAPHARIN-100MG-TAB-100S-18887</kbr:urlK24>
     <rdfs:label xml:lang="id">GUAIFENESIN NOVAPHARIN 100MG TABLET 1 STRIP ISI 10 TABLET</rdfs:label>
   </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_GUAIFENESIN_KF_100MG_TAB_100S_18920">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+    <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
+      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+    </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+    <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+    <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
+    <kbr:namaDagang>GUAIFENESIN KF 100MG TABLET 1 STRIP ISI 10 TABLET</kbr:namaDagang>
+    <kbr:nomorBPOM>GTL1312701710A2</kbr:nomorBPOM>
+    <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3474</kbr:hargaRupiah>
+    <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">34.74</kbr:hargaPerUnitRp>
+    <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</kbr:jumlahUnitKemasan>
+    <kbr:satuanUnit>tablet/kaplet</kbr:satuanUnit>
+    <kbr:statusParsingHarga>ok</kbr:statusParsingHarga>
+    <kbr:kemasanTeks>1 Dos isi 10 Strip x 10 Tablet</kbr:kemasanTeks>
+    <kbr:komposisiTeks>Glyceril Guaiacolas</kbr:komposisiTeks>
+    <kbr:nomorSlugK24>GUAIFENESIN-KF-100MG-TAB-100S-18920</kbr:nomorSlugK24>
+    <kbr:urlK24 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.k24klik.com/p/GUAIFENESIN-KF-100MG-TAB-100S-18920</kbr:urlK24>
+    <rdfs:label xml:lang="id">GUAIFENESIN KF 100MG TABLET 1 STRIP ISI 10 TABLET</rdfs:label>
+  </owl:NamedIndividual>
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_GUAIFENESIN_TRIMAN_100MG_TAB_100S_18882">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -7326,10 +7401,12 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8461"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8461"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
@@ -7794,10 +7871,12 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
@@ -7918,10 +7997,12 @@
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>OBH NELLCO SPECIAL PE MENTHOL SIRUP 100ML</kbr:namaDagang>
@@ -8263,9 +8344,15 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_DONEXAN_DX_SYR_60ML_3509">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>DONEXAN DX SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -8380,10 +8467,12 @@
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>PACDIN COUGH SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -8402,9 +8491,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ADITUSIN_TAB_100S_36269">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
     <kbr:namaDagang>ADITUSIN 1 strip isi 10 tablet</kbr:namaDagang>
@@ -8456,10 +8549,12 @@
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>NEO UNIBEBI COUGH SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -8721,6 +8816,27 @@
     <kbr:urlK24 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.k24klik.com/p/VICKS-F-JAHE-MADU-SYR-105ML-35313</kbr:urlK24>
     <rdfs:label xml:lang="id">VICKS FORMULA JAHE MADU SIRUP 105ML</rdfs:label>
   </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_DISUDRIN_PED_7_5MG_0_8ML_DROP_10ML_16358">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+    <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
+      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+    </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+    <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+    <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
+    <kbr:namaDagang>DISUDRIN PED 7.5MG/0.8ML DROP 10ML 1 BOTOL</kbr:namaDagang>
+    <kbr:namaProdusen>Medifarma</kbr:namaProdusen>
+    <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64416</kbr:hargaRupiah>
+    <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">80520.0</kbr:hargaPerUnitRp>
+    <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.8</kbr:jumlahUnitKemasan>
+    <kbr:satuanUnit>mL</kbr:satuanUnit>
+    <kbr:statusParsingHarga>ok</kbr:statusParsingHarga>
+    <kbr:kemasanTeks>1 Botol isi 1 Botol</kbr:kemasanTeks>
+    <kbr:komposisiTeks>tiap 0.8ml mengandung pseudoefedrine hcl 7.5mg</kbr:komposisiTeks>
+    <kbr:nomorSlugK24>DISUDRIN-PED-7.5MG-0.8ML-DROP-10ML-16358</kbr:nomorSlugK24>
+    <kbr:urlK24 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.k24klik.com/p/DISUDRIN-PED-7.5MG-0.8ML-DROP-10ML-16358</kbr:urlK24>
+    <rdfs:label xml:lang="id">DISUDRIN PED 7.5MG/0.8ML DROP 10ML 1 BOTOL</rdfs:label>
+  </owl:NamedIndividual>
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_OBH_COMBI_PLUS_ANAK_STRAW_SYR_60ML_313">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -8778,8 +8894,12 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_FORTUSIN_SYR_60ML_10704">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8093"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
@@ -8971,11 +9091,15 @@
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>COLFIN SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -9049,9 +9173,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_PROMEDRYL_SYR_60ML_33658">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>PROMEDRYL SIRUP 60ML</kbr:namaDagang>
@@ -9070,9 +9198,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_GRAXINE_TAB_100S_10718">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3180"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
     <kbr:namaDagang>GRAXINE TABLET 1 STRIP ISI 10 TABLET</kbr:namaDagang>
@@ -9308,11 +9440,13 @@
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8093"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
@@ -9620,8 +9754,12 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_DICOM_TAB_10S_STRIP_10S_24256">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_84116"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_84116"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_84116"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
@@ -9715,9 +9853,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_RYCOX_SYR_60ML_33223">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>RYCOX SIRUP 60ML</kbr:namaDagang>
@@ -10183,11 +10325,13 @@
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>TERNIX PLUS SIRUP 60ML</kbr:namaDagang>
@@ -10279,10 +10423,12 @@
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kapsul"/>
     <kbr:namaDagang>AFLUCAPS PE KAPLET</kbr:namaDagang>
@@ -10771,11 +10917,13 @@
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
@@ -10957,10 +11105,12 @@
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
@@ -10982,11 +11132,13 @@
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
@@ -11007,8 +11159,12 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_BODREXIN_PILEK_ALERGI_PE_SYR_56ML_3540">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8093"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
@@ -11054,15 +11210,38 @@
     <kbr:urlK24 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.k24klik.com/p/FLUCODIN-TAB-100S-34412</kbr:urlK24>
     <rdfs:label xml:lang="id">FLUCODIN 1 strip isi 10 tablet</rdfs:label>
   </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_SEDARES_25MG_TAB_20S_33356">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+    <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
+      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+    </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+    <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+    <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
+    <kbr:namaDagang>SEDARES 25MG TABLET 1 STRIP ISI 10 TABLET</kbr:namaDagang>
+    <kbr:namaProdusen>ETERCON PHARMA</kbr:namaProdusen>
+    <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24935</kbr:hargaRupiah>
+    <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1246.75</kbr:hargaPerUnitRp>
+    <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</kbr:jumlahUnitKemasan>
+    <kbr:satuanUnit>tablet/kaplet</kbr:satuanUnit>
+    <kbr:statusParsingHarga>ok</kbr:statusParsingHarga>
+    <kbr:kemasanTeks>1 Dos isi 2 Strip x 10 Tablet</kbr:kemasanTeks>
+    <kbr:komposisiTeks>Diphenhydramine25mg</kbr:komposisiTeks>
+    <kbr:nomorSlugK24>SEDARES-25MG-TAB-20S-33356</kbr:nomorSlugK24>
+    <kbr:urlK24 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.k24klik.com/p/SEDARES-25MG-TAB-20S-33356</kbr:urlK24>
+    <rdfs:label xml:lang="id">SEDARES 25MG TABLET 1 STRIP ISI 10 TABLET</rdfs:label>
+  </owl:NamedIndividual>
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_NODROF_PE_CAPL_100S_29928">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8093"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8093"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
@@ -11128,10 +11307,12 @@
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
@@ -11809,9 +11990,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ULTRAFLU_PE_CAPL_4S_STRIP_25S_29872">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
     <kbr:namaDagang>ULTRAFLU PE KAPLET STRIP 1 STRIP ISI 4 TABLET</kbr:namaDagang>
@@ -11832,10 +12017,12 @@
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>
@@ -11852,6 +12039,27 @@
     <kbr:urlK24 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.k24klik.com/p/BETAFLU-CAPL-100S-33477</kbr:urlK24>
     <rdfs:label xml:lang="id">BETAFLU KAPLET 1 STRIP ISI 10 TABLET</rdfs:label>
   </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_DISUDRIN_PED_15MG_5ML_SYR_60ML_16357">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
+    <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
+      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+    </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+    <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
+    <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
+    <kbr:namaDagang>DISUDRIN PED 15MG/5ML SYRUP 60ML 1 BOTOL</kbr:namaDagang>
+    <kbr:namaProdusen>Medifarma</kbr:namaProdusen>
+    <kbr:hargaRupiah rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">55826</kbr:hargaRupiah>
+    <kbr:hargaPerUnitRp rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11165.2</kbr:hargaPerUnitRp>
+    <kbr:jumlahUnitKemasan rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</kbr:jumlahUnitKemasan>
+    <kbr:satuanUnit>mL</kbr:satuanUnit>
+    <kbr:statusParsingHarga>ok</kbr:statusParsingHarga>
+    <kbr:kemasanTeks>1 Botol isi 1 Botol</kbr:kemasanTeks>
+    <kbr:komposisiTeks>tiap 5ml mengandung pseudoefedrine hcl 15mg</kbr:komposisiTeks>
+    <kbr:nomorSlugK24>DISUDRIN-PED-15MG-5ML-SYR-60ML-16357</kbr:nomorSlugK24>
+    <kbr:urlK24 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.k24klik.com/p/DISUDRIN-PED-15MG-5ML-SYR-60ML-16357</kbr:urlK24>
+    <rdfs:label xml:lang="id">DISUDRIN PED 15MG/5ML SYRUP 60ML 1 BOTOL</rdfs:label>
+  </owl:NamedIndividual>
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_TERMOREX_PLUS_SYR_60ML_4313">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
@@ -11859,11 +12067,13 @@
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>TERMOREX PLUS SYRUP 60ML 1 BOTOL</kbr:namaDagang>
@@ -11907,9 +12117,13 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_ZENICOLD_SYR_60ML_35382">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>ZENICOLD SIRUP 60ML</kbr:namaDagang>
@@ -11931,11 +12145,13 @@
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_15407"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15407"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
@@ -12032,11 +12248,13 @@
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
     <kbr:namaDagang>TERMOREX PLUS SYRUP 30ML 1 BOTOL</kbr:namaDagang>
@@ -12122,8 +12340,12 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#prod_PARATUSIN_PE_SYR_60ML_272">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProduktObat"/>
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
-      <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_50346"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+      </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50346"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Sirup"/>
@@ -12168,12 +12390,16 @@
     <rdf:type><owl:Restriction><owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#memilikiKandungan"/>
       <owl:allValuesFrom><owl:Class><owl:unionOf rdf:parseType="Collection">
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+        <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_5536"/>
         <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_8104"/>
       </owl:unionOf></owl:Class></owl:allValuesFrom>
     </owl:Restriction></rdf:type>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46195"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3587"/>
+    <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5536"/>
     <kbr:memilikiKandungan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8104"/>
     <kbr:memilikiGolongan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ObatBebasTerbatas"/>
     <kbr:memilikiBentukSediaan rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Tablet"/>

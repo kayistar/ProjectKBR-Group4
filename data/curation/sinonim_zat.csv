@@ -1,15 +1,15 @@
 id_zat,nama_zat,chebi_id,chebi_iri,regex_komposisi,sinonim_katalog,cakupan_v1
 ZAT-001,Paracetamol,CHEBI:46195,http://purl.obolibrary.org/obo/CHEBI_46195,paracetamol|parasetamol|acetaminophen|asetaminofen|pct,paracetamol; asetaminofen; pct,zat_aktif_v1
 ZAT-002,Ibuprofen,CHEBI:5855,http://purl.obolibrary.org/obo/CHEBI_5855,ibuprofen,ibuprofen,zat_aktif_v1
-ZAT-003,Dextromethorphan,CHEBI:4480,http://purl.obolibrary.org/obo/CHEBI_4480,dextromethorphan|dekstrometorfan|dextrometorphan|dxm|dmp,dxm; dmp; dekstrometorfan,zat_aktif_v1
-ZAT-004,Pseudoephedrine,CHEBI:50346,http://purl.obolibrary.org/obo/CHEBI_50346,pseudoephedrine|pseudoefedrin|pse,pseudoefedrin; pse,zat_aktif_v1
-ZAT-005,Phenylephrine,CHEBI:8093,http://purl.obolibrary.org/obo/CHEBI_8093,phenylephrine|phenylefrine|fenilefrin|phenilefrin,fenilefrin; pe,di_luar_pilot_v1
-ZAT-006,Chlorpheniramine (CTM),CHEBI:3587,http://purl.obolibrary.org/obo/CHEBI_3587,chlorpheniramine|chlorpeniramine|chlorpheniramini|klorfeniramin|klorfeniramina|dexchlorpheniramine|ctm,ctm; klorfeniramin,zat_aktif_v1
-ZAT-007,Diphenhydramine,CHEBI:4634,http://purl.obolibrary.org/obo/CHEBI_4634,diphenhydramine|difenhidramin|dph,difenhidramin; dph,zat_aktif_v1
+ZAT-003,Dextromethorphan,CHEBI:4480,http://purl.obolibrary.org/obo/CHEBI_4480,dextromethorphan|dekstrometorfan|dextrometorphan|dextromethophan|dextromethorpan|dextromethrophane|dextrometrophan|dxm|dmp,dxm; dmp; dekstrometorfan,zat_aktif_v1
+ZAT-004,Pseudoephedrine,CHEBI:50346,http://purl.obolibrary.org/obo/CHEBI_50346,pseudoephedrine|pseudoefedrin|pseudoefedrine|pseudoepedrid|pseudoepedrine|pseudoephedrin|pse,pseudoefedrin; pse,zat_aktif_v1
+ZAT-005,Phenylephrine,CHEBI:8093,http://purl.obolibrary.org/obo/CHEBI_8093,phenylephrine|phenylephrin|phenylefrine|fenilefrin|fenilefrina|fenilefrine|fenilephrin|phenilefrin,fenilefrin; pe,di_luar_pilot_v1
+ZAT-006,Chlorpheniramine (CTM),CHEBI:3587,http://purl.obolibrary.org/obo/CHEBI_3587,chlorpheniramine|chlorpeniramine|chlorpheniramini|chlorphenamine|chlorphenoramine|klorfeniramin|klorfeniramina|dexchlorpheniramine|ctm,ctm; klorfeniramin,zat_aktif_v1
+ZAT-007,Diphenhydramine,CHEBI:4634,http://purl.obolibrary.org/obo/CHEBI_4634,diphenhydramine|diphenhidramine|diphenhydramine25mg|difenhidramin|difenhidramine|dph,difenhidramin; dph,zat_aktif_v1
 ZAT-008,Cetirizine,CHEBI:3561,http://purl.obolibrary.org/obo/CHEBI_3561,cetirizine|cetirizin|setirizin,setirizin,di_luar_pilot_v1
 ZAT-009,Bromhexine,CHEBI:3180,http://purl.obolibrary.org/obo/CHEBI_3180,bromhexine|bromheksin|bromhexin,bromheksin,di_luar_pilot_v1
 ZAT-010,Ambroxol,CHEBI:2688,http://purl.obolibrary.org/obo/CHEBI_2688,ambroxol|ambroksol,ambroksol,di_luar_pilot_v1
-ZAT-011,Guaifenesin (Glyceryl Guaiacolate),CHEBI:5536,http://purl.obolibrary.org/obo/CHEBI_5536,guaifenesin|guafenesin|glyceryl guaiacolate|gliceryl guaiacolate|glicerylguaiacolat|gliseril guaiakolat|gg,gg; glyceryl guaiacolate; guafenesin,zat_aktif_v1
+ZAT-011,Guaifenesin (Glyceryl Guaiacolate),CHEBI:5536,http://purl.obolibrary.org/obo/CHEBI_5536,guaifenesin|guaifenesine|guaifenisin|guaiafenesin|guafenesin|guaiphenesin|glyceryl guaiacolate|gliceryl guaiacolate|glicerylguaiacolat|gliseril guaiakolat|gliseril guaiakoalat|gliseril guaikolat|guaiacolate|guaiacolate50|guaiacolat|guaiacolas|guaiacols|guaiacolsulphonate|guaiakolat|guaikolat|gg,gg; glyceryl guaiacolate; guafenesin,zat_aktif_v1
 ZAT-012,Simvastatin,CHEBI:9150,http://purl.obolibrary.org/obo/CHEBI_9150,simvastatin,simvastatin,zat_aktif_v1
 ZAT-013,Atorvastatin,CHEBI:39548,http://purl.obolibrary.org/obo/CHEBI_39548,atorvastatin,atorvastatin,di_luar_pilot_v1
 ZAT-014,Amlodipine,CHEBI:2668,http://purl.obolibrary.org/obo/CHEBI_2668,amlodipine|amlodipin,amlodipin,zat_aktif_v1
@@ -30,8 +30,7 @@ ZAT-028,Curcumin,CHEBI:3962,http://purl.obolibrary.org/obo/CHEBI_3962,curcumin|k
 ZAT-029,Gingerol,CHEBI:10136,http://purl.obolibrary.org/obo/CHEBI_10136,gingerol|jahe merah|jahe|zingiber,jahe; jahe merah; zingiber,senyawa_herbal_kandidat_v1
 ZAT-030,Triprolidine,CHEBI:84116,http://purl.obolibrary.org/obo/CHEBI_84116,triprolidine|tripolidine|triprolidin,tripolidine; triprolidin,zat_aktif_v1
 ZAT-031,Doxylamine,CHEBI:51380,http://purl.obolibrary.org/obo/CHEBI_51380,doxylamine|doksilamin|doxylamin,doksilamin suksinat,zat_aktif_v1
-
-ZAT-032,Phenylpropanolamine (PPA),CHEBI:8104,http://purl.obolibrary.org/obo/CHEBI_8104,phenylpropanolamine|fenilpropanolamin|ppa,fenilpropanolamin; ppa,zat_aktif_v2
-ZAT-033,Ephedrine,CHEBI:15407,http://purl.obolibrary.org/obo/CHEBI_15407,ephedrine|efedrin,efedrin hcl,zat_aktif_v2
+ZAT-032,Phenylpropanolamine (PPA),CHEBI:8104,http://purl.obolibrary.org/obo/CHEBI_8104,phenylpropanolamine|phenylpropanolamin|phenylpropalamine|fenilpropanolamin|fenilpropanolamina|ppa,fenilpropanolamin; ppa,zat_aktif_v2
+ZAT-033,Ephedrine,CHEBI:15407,http://purl.obolibrary.org/obo/CHEBI_15407,ephedrine|ephedrin|efedrin,efedrin hcl,zat_aktif_v2
 ZAT-034,Ethylephedrine (Etafedrine),CHEBI:134847,http://purl.obolibrary.org/obo/CHEBI_134847,ethylephedrine|etilefedrin|etafedrine,etilefedrin hcl,zat_aktif_v2
 ZAT-035,Promethazine,CHEBI:8461,http://purl.obolibrary.org/obo/CHEBI_8461,promethazine|prometazin,prometazin hcl,zat_aktif_v2
