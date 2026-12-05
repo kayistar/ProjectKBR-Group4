@@ -74,6 +74,32 @@ ProjectKBR-Group4/
 
 ## Cara Menjalankan Pipeline & Uji Regresi
 
+### 0. Frontend React (`web/`)
+Antarmuka ada di `web/` (React + Vite + TypeScript). Backend tetap `app.py` (Python stdlib) dan sekaligus menyajikan hasil build.
+
+```bash
+cd web
+npm install
+npm run build        # menghasilkan web/dist
+cd ..
+python app.py        # buka http://127.0.0.1:8000
+```
+
+Mode pengembangan dengan hot reload (dua terminal):
+
+```bash
+python app.py            # API di :8000
+cd web && npm run dev    # UI di :5173, proxy /api ke :8000
+```
+
+Struktur singkat:
+- `web/src/App.tsx` — state profil, keranjang, dan navigasi
+- `web/src/components/` — Header, ProfileCard, CatalogView, DetailPanel, CartView, EducationView
+- `web/src/lib/` — klien API, penyimpanan profil/keranjang, renderer markdown
+- `web/src/styles.css` — tema Liquid Glass
+
+Profil dan keranjang disimpan di `localStorage` perangkat. Folder `ui/` lama sudah dihapus; versi sebelumnya tetap tersedia di riwayat git.
+
 ### 1. Prasyarat
 - Python 3.10+ (pipeline `build_kb_v2.py`, `kbr_engine.py`, dan `test_kbr_regression.py` hanya memakai *Python standard library*; untuk skrip utilitas opsional lihat `requirements.txt`).
 - Java (JRE/JDK 11+) dan `robot.jar` (ROBOT 1.9+) untuk validasi HermiT, profil OWL 2 DL, `measure`, dan `query`.

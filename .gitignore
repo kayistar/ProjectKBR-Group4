@@ -78,3 +78,10 @@ Desktop.ini
 # -----------------------------------------------------------------------------
 *.log
 *.tmp
+
+# OpenChamber screenshots
+.openchamber/
+
+# Web app (React/Vite)
+web/node_modules/
+web/dist/

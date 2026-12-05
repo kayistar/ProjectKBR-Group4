@@ -21,7 +21,22 @@ sys.path.insert(0, os.path.join(ROOT, "scrape"))
 from kbr_engine import KBRKnowledgeEngine
 
 ENGINE = KBRKnowledgeEngine()
-UI_HTML_PATH = os.path.join(ROOT, "ui", "index.html")
+UI_HTML_PATH = os.path.join(ROOT, "web", "dist", "index.html")
+DIST_DIR = os.path.join(ROOT, "web", "dist")
+CONTENT_TYPES = {
+    ".html": "text/html; charset=utf-8",
+    ".js": "text/javascript; charset=utf-8",
+    ".css": "text/css; charset=utf-8",
+    ".svg": "image/svg+xml",
+    ".json": "application/json; charset=utf-8",
+    ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+    ".webp": "image/webp",
+    ".ico": "image/x-icon",
+    ".woff2": "font/woff2",
+    ".map": "application/json; charset=utf-8",
+}
 
 KONDISI_OPTIONS = [
     ("hipertensi_tidak_terkontrol", "Hipertensi Tidak Terkontrol"),
@@ -38,6 +53,82 @@ KONDISI_OPTIONS = [
     ("menyusui", "Ibu Menyusui"),
     ("lansia_65_plus", "Lansia >= 65 Tahun"),
 ]
+
+
+def partner_report(slug: str) -> dict:
+    """Daftar zat/produk yang berisiko bila dipakai bersama produk terpilih."""
+    product = ENGINE.find_product(slug)
+    if not product:
+        return {"error": f"Produk '{slug}' tidak ditemukan."}
+
+    def zat_name(zid: str) -> str:
+        return ENGINE.zat_by_id[zid]["nama_zat"]
+
+    related, seen = [], set()
+    for zid in product["zids"]:
+        for (za, zb), inter in ENGINE.interactions.items():
+            if zid not in (za, zb) or inter["level"] not in ("Major", "Moderate", "Unknown"):
+                continue
+            other = zb if za == zid else za
+            if (zid, other) in seen:
+                continue
+            seen.add((zid, other))
+            examples = [
+                q["nama"] for q in ENGINE.products.values()
+                if other in q["zids"] and q["slug"] != product["slug"]
+            ][:3]
+            related.append({
+                "level": inter["level"],
+                "tindak_lanjut": inter["tindak_lanjut"],
+                "zat": zat_name(zid),
+                "zat_lain": zat_name(other),
+                "efek": inter["efek"],
+                "rekomendasi": inter["rekomendasi"],
+                "sumber": inter["sumber"],
+                "contoh_produk": examples,
+            })
+    rank = {"Major": 0, "Moderate": 1, "Unknown": 2}
+    related.sort(key=lambda item: (rank.get(item["level"], 3), item["zat_lain"]))
+
+    duplicates = []
+    for q in ENGINE.products.values():
+        if q["slug"] == product["slug"]:
+            continue
+        shared = [zat_name(z) for z in q["zids"] if z in product["zids"]]
+        if shared:
+            duplicates.append({
+                "slug": q["slug"],
+                "nama": q["nama"],
+                "harga_rp": q["harga_rp"],
+                "zat_bersama": shared,
+            })
+    duplicates.sort(key=lambda item: (-len(item["zat_bersama"]), item["harga_rp"] or 10**9))
+
+    my_atc4 = {ENGINE.zat_by_id[z]["kode_atc"][:5] for z in product["zids"]} - {""}
+    same_class = []
+    for q in ENGINE.products.values():
+        if q["slug"] == product["slug"]:
+            continue
+        hits = sorted({ENGINE.zat_by_id[z]["kode_atc"][:5] for z in q["zids"]} & my_atc4)
+        if hits:
+            same_class.append({
+                "slug": q["slug"],
+                "nama": q["nama"],
+                "atc4": hits,
+                "harga_rp": q["harga_rp"],
+            })
+    same_class.sort(key=lambda item: (item["nama"], item["harga_rp"] or 10**9))
+
+    return {
+        "produk": {
+            "slug": product["slug"],
+            "nama": product["nama"],
+            "zat": [zat_name(z) for z in product["zids"]],
+        },
+        "interaksi": related[:12],
+        "duplikat_kandungan": duplicates[:10],
+        "sekelas_atc": same_class[:10],
+    }
 
 
 class KBRHandler(BaseHTTPRequestHandler):
@@ -59,16 +150,38 @@ class KBRHandler(BaseHTTPRequestHandler):
     def log_message(self, format, *args):
         return  # Keep console clean
 
+    def _serve_static(self, path: str) -> bool:
+        if path in ("/", "/index.html"):
+            target = os.path.join(DIST_DIR, "index.html")
+            if not os.path.isfile(target):
+                target = UI_HTML_PATH
+            if not os.path.isfile(target):
+                message = b"UI belum dibangun. Jalankan: cd web && npm install && npm run build"
+                self.send_response(503)
+                self.send_header("Content-Type", "text/plain; charset=utf-8")
+                self.send_header("Content-Length", str(len(message)))
+                self.end_headers()
+                self.wfile.write(message)
+                return True
+        else:
+            target = os.path.normpath(os.path.join(DIST_DIR, path.lstrip("/")))
+            if not target.startswith(DIST_DIR + os.sep) or not os.path.isfile(target):
+                return False
+        if not os.path.isfile(target):
+            return False
+        with open(target, "rb") as handle:
+            data = handle.read()
+        content_type = CONTENT_TYPES.get(os.path.splitext(target)[1].lower(), "application/octet-stream")
+        self.send_response(200)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(len(data)))
+        self.end_headers()
+        self.wfile.write(data)
+        return True
+
     def do_GET(self):
         parsed = urlparse(self.path)
-        if parsed.path in ("/", "/index.html"):
-            with open(UI_HTML_PATH, "rb") as f:
-                data = f.read()
-            self.send_response(200)
-            self.send_header("Content-Type", "text/html; charset=utf-8")
-            self.send_header("Content-Length", str(len(data)))
-            self.end_headers()
-            self.wfile.write(data)
+        if self._serve_static(parsed.path):
             return
 
         if parsed.path == "/api/meta":
@@ -81,12 +194,19 @@ class KBRHandler(BaseHTTPRequestHandler):
                 for oid, row in sorted(ENGINE.symp_map.items(), key=lambda x: x[1]["label_id"])
                 if row["kategori"] in ("GejalaIndikasi", "GejalaRedFlag")
             ]
+            symp_label = {oid: row["label_id"] for oid, row in ENGINE.symp_map.items()}
             products = [
                 {
                     "slug": p["slug"],
                     "nama": p["nama"],
                     "komposisi": p["komposisi"],
                     "harga_rp": p["harga_rp"],
+                    "golongan": p["golongan"],
+                    "kemasan": p["kemasan"],
+                    "zat": [ENGINE.zat_by_id[z]["nama_zat"] for z in p["zids"]],
+                    "indikasi": sorted(symp_label[g] for g in p["indikasi"] if g in symp_label),
+                    "harga_per_unit": p["harga_per_unit"],
+                    "satuan_unit": p["satuan_unit"],
                 }
                 for p in sorted(ENGINE.products.values(), key=lambda x: x["nama"])
             ]
@@ -152,6 +272,10 @@ class KBRHandler(BaseHTTPRequestHandler):
                 self._send_json({"markdown": md})
                 return
 
+            if parsed.path == "/api/partners":
+                self._send_json(partner_report(payload.get("product", "")))
+                return
+
             self._send_json({"error": "Unknown endpoint"}, 404)
         except Exception as exc:
             self._send_json({"error": str(exc)}, 400)
@@ -161,6 +285,7 @@ def main():
     port = int(os.environ.get("PORT", "8000"))
     server = ThreadingHTTPServer(("127.0.0.1", port), KBRHandler)
     print(f"KBR Group 4 Test UI berjalan di http://127.0.0.1:{port}")
+    print("UI React dilayani dari web/dist (jalankan `npm run build` di folder web bila kosong).")
     print("Tekan Ctrl+C untuk berhenti.")
     try:
         server.serve_forever()

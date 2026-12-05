@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KBR Group 4 — Web Design UI Reference (Spatial Glass Bento)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-canvas: #eef2fa;
+      --glass-light: rgba(255, 255, 255, 0.72);
+      --glass-strong: rgba(255, 255, 255, 0.88);
+      --glass-border: rgba(255, 255, 255, 0.86);
+      --glass-navy: rgba(20, 27, 58, 0.90);
+      --text-main: #0f172a;
+      --text-muted: #526077;
+      --text-on-dark: #f8fafc;
+      --text-muted-dark: #94a3b8;
+      --indigo: #4f46e5;
+      --blue: #2563eb;
+      --cyan: #06b6d4;
+      --mint: #10b981;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --shadow-frame: 0 30px 80px -20px rgba(30, 41, 88, 0.18), 0 0 0 1px rgba(255, 255, 255, 0.85) inset;
+      --shadow-card: 0 12px 32px -10px rgba(30, 41, 88, 0.10), 0 1px 0 rgba(255, 255, 255, 0.9) inset;
+      --shadow-pill: 0 4px 12px rgba(30, 41, 88, 0.06), 0 1px 0 rgba(255, 255, 255, 0.95) inset;
+      --radius-frame: 30px;
+      --radius-card: 22px;
+      --radius-sm: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      color: var(--text-main);
+      background: linear-gradient(135deg, #e5ecfa 0%, #f5f6fb 48%, #ebe7f9 100%);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Iridescent 3D Ambient Orbs (Inspired by Reference 1 & 3) */
+    .ambient-stage {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(70px);
+      opacity: 0.65;
+    }
+    .orb-1 {
+      width: 480px; height: 480px;
+      top: -120px; left: -100px;
+      background: radial-gradient(circle at 30% 30%, #93c5fd, #818cf8 60%, transparent);
+    }
+    .orb-2 {
+      width: 420px; height: 420px;
+      top: 120px; right: -110px;
+      background: radial-gradient(circle at 40% 40%, #fbcfe8, #c4b5fd 60%, transparent);
+    }
+    .orb-3 {
+      width: 520px; height: 520px;
+      bottom: -180px; left: 28%;
+      background: radial-gradient(circle at 50% 50%, #99f6e4, #93c5fd 65%, transparent);
+      opacity: 0.45;
+    }
+
+    /* Main Floating Pearl Window Frame (Inspired by Reference 2) */
+    .app-shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1220px;
+      margin: 28px auto 48px;
+      padding: 22px 26px 30px;
+      border-radius: var(--radius-frame);
+      background: rgba(248, 250, 255, 0.62);
+      backdrop-filter: blur(28px);
+      -webkit-backdrop-filter: blur(28px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: var(--shadow-frame);
+    }
+
+    /* Top Bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+    }
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .window-dots {
+      display: flex;
+      gap: 6px;
+      padding-right: 6px;
+    }
+    .window-dots span {
+      width: 10px; height: 10px; border-radius: 50%;
+      display: inline-block;
+    }
+    .dot-r { background: #ff5f57; }
+    .dot-y { background: #febc2e; }
+    .dot-g { background: #28c840; }
+
+    .brand-logo {
+      width: 36px; height: 36px; border-radius: 12px;
+      background: linear-gradient(135deg, #2563eb, #6366f1);
+      color: #fff;
+      display: grid; place-items: center;
+      font-weight: 800; font-size: 14px;
+      box-shadow: 0 8px 18px rgba(79, 70, 229, 0.28);
+    }
+    .brand-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .nav-pills {
+      display: flex;
+      gap: 6px;
+      padding: 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: var(--shadow-pill);
+      flex-wrap: wrap;
+    }
+    .nav-pill {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .nav-pill:hover { color: var(--text-main); background: rgba(255, 255, 255, 0.7); }
+    .nav-pill.active {
+      background: #0f172a;
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.2);
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .status-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--mint);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+    }
+
+    /* Hero Section (Inspired by Reference 2 & 3) */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 22px;
+      margin-top: 22px;
+      align-items: stretch;
+    }
+    .hero-left {
+      padding: 28px 28px;
+      border-radius: var(--radius-card);
+      background: var(--glass-light);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(79, 70, 229, 0.09);
+      color: var(--indigo);
+      font-size: 11.5px;
+      font-weight: 700;
+      width: fit-content;
+      margin-bottom: 14px;
+    }
+    .hero-left h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+    }
+    .hero-left p {
+      margin: 0 0 18px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      max-width: 54ch;
+    }
+    .disclaimer-bar {
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(245, 158, 11, 0.10);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      font-size: 12px;
+      color: #78350f;
+      margin-bottom: 18px;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn-primary-pill {
+      border: none;
+      border-radius: 999px;
+      padding: 12px 22px;
+      background: #0f172a;
+      color: #fff;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(15, 23, 42, 0.22);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-primary-pill:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 26px rgba(15, 23, 42, 0.26);
+    }
+    .btn-soft-pill {
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 999px;
+      padding: 10px 16px;
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow-pill);
+    }
+    .btn-soft-pill:hover { background: #fff; }
+
+    /* Hero Right: Floating Bento Visuals (Ref 1 + Ref 2 + Ref 3) */
+    .hero-right {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 14px;
+    }
+    .card-iridescent {
+      grid-column: 1 / -1;
+      border-radius: var(--radius-card);
+      padding: 20px 22px;
+      background: linear-gradient(135deg, rgba(251, 207, 232, 0.72) 0%, rgba(221, 214, 254, 0.78) 46%, rgba(147, 197, 253, 0.82) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .card-iridescent h3 { margin: 0 0 4px; font-size: 15px; font-weight: 700; }
+    .card-iridescent p { margin: 0; font-size: 12.5px; color: #334155; }
+
+    .card-navy {
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+      background: var(--glass-navy);
+      color: var(--text-on-dark);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 18px 36px -12px rgba(15, 23, 42, 0.45);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-navy .kpi-label { font-size: 11.5px; color: var(--text-muted-dark); font-weight: 600; }
+    .card-navy .kpi-val { font-size: 28px; font-weight: 800; letter-spacing: -0.03em; margin: 6px 0 4px; }
+    .card-navy .kpi-sub { font-size: 11.5px; color: #6ee7b7; font-weight: 600; }
+
+    .card-blue-grad {
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+      background: linear-gradient(145deg, #3b82f6 0%, #6366f1 100%);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 16px 32px -10px rgba(79, 70, 229, 0.42);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-blue-grad .kpi-label { font-size: 11.5px; opacity: 0.85; font-weight: 600; }
+    .card-blue-grad .kpi-val { font-size: 26px; font-weight: 800; letter-spacing: -0.03em; margin: 6px 0 4px; }
+    .card-blue-grad .kpi-sub { font-size: 11.5px; opacity: 0.9; }
+
+    /* Ontology Metrics Bento Strip (Ref 1) */
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .metric-tile {
+      border-radius: 18px;
+      padding: 15px 18px;
+      background: var(--glass-light);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-card);
+    }
+    .metric-tile .m-head {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 11.5px; color: var(--text-muted); font-weight: 600;
+    }
+    .metric-tile .m-num {
+      font-size: 22px; font-weight: 800; margin: 6px 0 2px; letter-spacing: -0.02em;
+    }
+    .metric-tile .m-foot {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px; color: var(--indigo);
+    }
+
+    /* Main Interactive Workspace (T1-T5) */
+    .workspace {
+      margin-top: 22px;
+    }
+    .panel { display: none; }
+    .panel.active { display: block; animation: fadeIn 0.22s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .bento-two-col {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .glass-card {
+      border-radius: var(--radius-card);
+      padding: 22px;
+      background: var(--glass-strong);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-card);
+    }
+    .section-title {
+      margin: 0 0 4px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .section-desc {
+      margin: 0 0 16px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .preset-row {
+      display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px;
+    }
+    .preset-chip {
+      border: 1px solid rgba(79, 70, 229, 0.16);
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--indigo);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: var(--shadow-pill);
+      transition: all 0.15s ease;
+    }
+    .preset-chip:hover { background: var(--indigo); color: #fff; }
+
+    .field-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .tactile-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .t-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      box-shadow: var(--shadow-pill);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.15s ease;
+    }
+    .t-pill input { accent-color: var(--indigo); margin: 0; }
+    .t-pill.redflag { border-color: rgba(239, 68, 68, 0.28); color: #991b1b; }
+    .t-pill:has(input:checked) {
+      background: rgba(79, 70, 229, 0.1);
+      border-color: var(--indigo);
+      color: var(--indigo);
+    }
+    .t-pill.redflag:has(input:checked) {
+      background: rgba(239, 68, 68, 0.12);
+      border-color: var(--red);
+      color: #b91c1c;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .input-box {
+      width: 100%;
+      padding: 10px 13px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      background: rgba(255, 255, 255, 0.9);
+      font-family: inherit;
+      font-size: 13.5px;
+      color: var(--text-main);
+      outline: none;
+    }
+    .input-box:focus {
+      border-color: var(--indigo);
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+    }
+
+    /* Result Cards & Triage Badges */
+    .triage-banner {
+      border-radius: 18px;
+      padding: 18px 20px;
+      background: var(--glass-navy);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .badge-triage {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .badge-Pantau { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .badge-TanyaApoteker { background: rgba(245, 158, 11, 0.22); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.45); }
+    .badge-SegeraKeDokter { background: rgba(239, 68, 68, 0.22); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.45); }
+
+    .prod-card {
+      border-radius: 16px;
+      padding: 15px 17px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(15, 23, 42, 0.07);
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+      margin-bottom: 12px;
+    }
+    .prod-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    .prod-name { font-weight: 700; font-size: 14.5px; }
+    .price-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(6, 182, 212, 0.12);
+      color: #0e7490;
+      white-space: nowrap;
+    }
+    .mono-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    /* Bar Chart Comparison (T2) */
+    .bar-row {
+      margin-bottom: 12px;
+    }
+    .bar-label {
+      display: flex; justify-content: space-between;
+      font-size: 12.5px; font-weight: 600; margin-bottom: 5px;
+    }
+    .bar-track {
+      height: 11px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.07);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #3b82f6, #06b6d4);
+    }
+    .bar-fill.baseline { background: linear-gradient(90deg, #64748b, #94a3b8); }
+
+    /* Education Card T5 */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .edu-block {
+      border-radius: 16px;
+      padding: 14px 16px;
+      background: rgba(248, 250, 252, 0.9);
+      border: 1px solid rgba(15, 23, 42, 0.07);
+    }
+    .edu-block h4 {
+      margin: 0 0 8px;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--indigo);
+    }
+    .edu-block ul { margin: 0; padding-left: 18px; font-size: 13px; color: var(--text-main); }
+    .edu-block li { margin-bottom: 4px; }
+
+    @media (max-width: 920px) {
+      .hero-grid, .bento-two-col, .edu-grid { grid-template-columns: 1fr; }
+      .metrics-strip { grid-template-columns: repeat(2, 1fr); }
+      .app-shell { margin: 12px; padding: 16px; border-radius: 22px; }
+    }
+    @media (max-width: 560px) {
+      .metrics-strip, .form-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-stage">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Floating Bar -->
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="window-dots" aria-hidden="true">
+          <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+        </div>
+        <div class="brand-logo">KBR</div>
+        <div>
+          <div class="brand-title">Swamedikasi KBR — Group 4</div>
+          <div class="brand-sub">UI Design Reference • Spatial Glass Bento</div>
+        </div>
+      </div>
+
+      <nav class="nav-pills" aria-label="Task Navigation">
+        <button class="nav-pill active" onclick="switchPanel('t1', this)">T1 Rekomendasi</button>
+        <button class="nav-pill" onclick="switchPanel('t2', this)">T2 Hemat Harga</button>
+        <button class="nav-pill" onclick="switchPanel('t3', this)">T3 Skrining Keranjang</button>
+        <button class="nav-pill" onclick="switchPanel('t4', this)">T4 Substitusi Aman</button>
+        <button class="nav-pill" onclick="switchPanel('t5', this)">T5 Kartu Edukasi</button>
+      </nav>
+
+      <div class="status-chip">
+        <span class="status-dot"></span>
+        <span id="mode-label">Mode Pratinjau UI</span>
+      </div>
+    </header>
+
+    <!-- Hero Section (Ref 2 + Ref 3 + Ref 1) -->
+    <section class="hero-grid">
+      <div class="hero-left">
+        <div>
+          <div class="eyebrow">OWL 2 DL • SROIQ(D) + 11 SWRL • HermiT Reasoner</div>
+          <h1>Swamedikasi Batuk &amp; Pilek Berbasis Pengetahuan Klinis.</h1>
+          <p>
+            Referensi antarmuka untuk 5 Task Final (T1–T5): rekomendasi terapi personal, pencarian alternatif ekonomis per unit, skrining interaksi &amp; duplikasi keranjang, substitusi aman, dan kartu edukasi transparan.
+          </p>
+          <div class="disclaimer-bar">
+            <strong>Disclaimer Klinis:</strong> Alat bantu edukasi &amp; keputusan berbasis ontologi—bukan resep medis. Pasangan interaksi tak tercatat selalu berstatus <code>tidak_diketahui</code> (<em>TanyaApoteker</em>).
+          </div>
+        </div>
+        <div class="hero-actions">
+          <button class="btn-primary-pill" onclick="scrollToWorkspace()">Mulai Uji Skenario T1</button>
+          <button class="btn-soft-pill" onclick="loadSampleT1('hipertensi')">Contoh: Hipertensi + Pilek</button>
+          <button class="btn-soft-pill" onclick="loadSampleT1('demam5')">Contoh: Red Flag 5 Hari</button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card-iridescent">
+          <div>
+            <h3>Katalog &amp; Penalaran Terverifikasi</h3>
+            <p>Terhubung ke 345+ produk K24Klik, 31 zat aktif kurasi, &amp; modul ChEBI/DrON/DINTO/SYMP.</p>
+          </div>
+          <!-- Radial SVG Ring ala Reference 1 -->
+          <svg width="72" height="72" viewBox="0 0 72 72" aria-label="Uji Regresi 100%">
+            <circle cx="36" cy="36" r="28" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="7"/>
+            <circle cx="36" cy="36" r="28" fill="none" stroke="#4f46e5" stroke-width="7" stroke-linecap="round"
+              stroke-dasharray="176" stroke-dashoffset="0" transform="rotate(-90 36 36)"/>
+            <text x="36" y="40" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">100%</text>
+          </svg>
+        </div>
+
+        <div class="card-navy">
+          <div class="kpi-label">STATUS TRIASE AKTIF</div>
+          <div class="kpi-val" id="hero-triase">Pantau</div>
+          <div class="kpi-sub">✓ Aman untuk swamedikasi</div>
+        </div>
+
+        <div class="card-blue-grad">
+          <div class="kpi-label">ESTIMASI HEMAT (T2)</div>
+          <div class="kpi-val">42,5%</div>
+          <div class="kpi-sub">Perbandingan Rp / unit setara</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ontology Metrics Bento Strip (Ref 1) -->
+    <section class="metrics-strip">
+      <div class="metric-tile">
+        <div class="m-head"><span>Produk Apotek</span><span>K24Klik</span></div>
+        <div class="m-num">345+</div>
+        <div class="m-foot">84 Batuk • 149 Pilek • 117 Komb</div>
+      </div>
+      <div class="metric-tile">
+        <div class="m-head"><span>Zat Aktif &amp; Gejala</span><span>Kurasi</span></div>
+        <div class="m-num">31 / 22</div>
+        <div class="m-foot">ATC L1–5 • SYMP Ontology</div>
+      </div>
+      <div class="metric-tile">
+        <div class="m-head"><span>Aksioma Ontologi</span><span>HermiT DL</span></div>
+        <div class="m-num">10,598</div>
+        <div class="m-foot">119 Kelas • 556 Individu</div>
+      </div>
+      <div class="metric-tile">
+        <div class="m-head"><span>Bukti Interaksi</span><span>DDInter</span></div>
+        <div class="m-num">65 / 21</div>
+        <div class="m-foot">Interaksi • SumberBukti</div>
+      </div>
+    </section>
+
+    <!-- Interactive Workspace T1-T5 -->
+    <main class="workspace" id="workspace">
+
+      <!-- T1: Rekomendasi Personal -->
+      <section id="panel-t1" class="panel active">
+        <div class="bento-two-col">
+          <div class="glass-card">
+            <h2 class="section-title">T1 — Rekomendasi Terapi Personal</h2>
+            <p class="section-desc">Pilih gejala, durasi, umur, kondisi penyerta, serta obat rutin/alergi untuk memicu aturan penyaringan personal.</p>
+
+            <div class="preset-row">
+              <button class="preset-chip" onclick="loadSampleT1('kering')">Batuk Kering Dewasa</button>
+              <button class="preset-chip" onclick="loadSampleT1('anak4')">Batuk Berdahak Anak 4 th</button>
+              <button class="preset-chip" onclick="loadSampleT1('hipertensi')">Hipertensi + Hidung Tersumbat</button>
+              <button class="preset-chip" onclick="loadSampleT1('demam5')">Demam 5 Hari (Red Flag)</button>
+            </div>
+
+            <span class="field-label">Gejala / Keluhan (SYMP)</span>
+            <div class="tactile-pills" id="t1-symp-list">
+              <label class="t-pill"><input type="checkbox" value="SYMP:0000025" checked> Batuk Kering</label>
+              <label class="t-pill"><input type="checkbox" value="SYMP:0020027"> Batuk Berdahak</label>
+              <label class="t-pill"><input type="checkbox" value="SYMP:0000869"> Hidung Tersumbat</label>
+              <label class="t-pill"><input type="checkbox" value="SYMP:0000085"> Pilek / Bersin</label>
+              <label class="t-pill redflag"><input type="checkbox" value="SYMP:0000613"> Demam Tinggi (Red Flag)</label>
+              <label class="t-pill redflag"><input type="checkbox" value="SYMP:0019153"> Sesak Napas (Red Flag)</label>
+            </div>
+
+            <div class="form-grid">
+              <div>
+                <span class="field-label">Durasi (Hari)</span>
+                <input id="t1-durasi" class="input-box" type="number" value="2" min="1" />
+              </div>
+              <div>
+                <span class="field-label">Umur (Tahun)</span>
+                <input id="t1-umur" class="input-box" type="number" value="28" min="0" />
+              </div>
+              <div>
+                <span class="field-label">Obat Rutin</span>
+                <input id="t1-rutin" class="input-box" type="text" placeholder="mis: Digoxin, Warfarin" />
+              </div>
+              <div>
+                <span class="field-label">Alergi</span>
+                <input id="t1-alergi" class="input-box" type="text" placeholder="mis: paracetamol, nsaid" />
+              </div>
+            </div>
+
+            <span class="field-label">Kondisi Khusus Pasien</span>
+            <div class="tactile-pills" id="t1-kond-list">
+              <label class="t-pill"><input type="checkbox" value="hipertensi_tidak_terkontrol"> Hipertensi</label>
+              <label class="t-pill"><input type="checkbox" value="pembesaran_prostat_bph"> Prostat (BPH)</label>
+              <label class="t-pill"><input type="checkbox" value="tukak_lambung_gerd"> Tukak Lambung</label>
+              <label class="t-pill"><input type="checkbox" value="hamil"> Ibu Hamil</label>
+              <label class="t-pill"><input type="checkbox" value="lansia_65_plus"> Lansia &ge; 65 th</label>
+            </div>
+
+            <button class="btn-primary-pill" onclick="renderT1()">Jalankan Rekomendasi T1</button>
+          </div>
+
+          <div class="glass-card" id="t1-output">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- T2: Alternatif Lebih Murah -->
+      <section id="panel-t2" class="panel">
+        <div class="bento-two-col">
+          <div class="glass-card">
+            <h2 class="section-title">T2 — Alternatif Lebih Murah (Perbandingan Unit)</h2>
+            <p class="section-desc">Membandingkan produk dengan kandungan zat aktif identik &amp; satuan sebanding (<code>mL</code> / <code>tablet</code> / <code>sachet</code>).</p>
+            <div style="margin-bottom: 14px;">
+              <span class="field-label">Produk Referensi</span>
+              <input id="t2-prod" class="input-box" type="text" value="PROCOLD-FLU&BATUK-CAPL-6S-STRIP-24S-2072" />
+            </div>
+            <button class="btn-primary-pill" onclick="renderT2()">Bandingkan Harga per Unit</button>
+          </div>
+
+          <div class="glass-card" id="t2-output"></div>
+        </div>
+      </section>
+
+      <!-- T3: Skrining Keranjang -->
+      <section id="panel-t3" class="panel">
+        <div class="bento-two-col">
+          <div class="glass-card">
+            <h2 class="section-title">T3 — Skrining Keranjang &amp; Obat Rutin</h2>
+            <p class="section-desc">Mendeteksi <code>DuplikasiKandungan</code>, <code>DuplikasiKelasATC</code>, interaksi terkurasi + DDInter, dan <code>InteraksiUnknown</code>.</p>
+            <div class="preset-row">
+              <button class="preset-chip" onclick="loadSampleT3('paracetamol')">Dobel Paracetamol</button>
+              <button class="preset-chip" onclick="loadSampleT3('komix_actifed')">Komix + Actifed</button>
+              <button class="preset-chip" onclick="loadSampleT3('actifed_digoxin')">Actifed + Digoxin Rutin</button>
+            </div>
+            <div class="form-grid">
+              <div>
+                <span class="field-label">Produk 1</span>
+                <input id="t3-p1" class="input-box" value="KOMIX-JERUK-NIPIS-7ML-SACH-30S-8909" />
+              </div>
+              <div>
+                <span class="field-label">Produk 2</span>
+                <input id="t3-p2" class="input-box" value="ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275" />
+              </div>
+            </div>
+            <div style="margin-bottom: 16px;">
+              <span class="field-label">Obat Rutin</span>
+              <input id="t3-rutin" class="input-box" placeholder="mis: Digoxin" />
+            </div>
+            <button class="btn-primary-pill" onclick="renderT3()">Skrining Keranjang</button>
+          </div>
+
+          <div class="glass-card" id="t3-output"></div>
+        </div>
+      </section>
+
+      <!-- T4: Substitusi Aman -->
+      <section id="panel-t4" class="panel">
+        <div class="bento-two-col">
+          <div class="glass-card">
+            <h2 class="section-title">T4 — Substitusi Aman (Kontraindikasi)</h2>
+            <p class="section-desc">Mengganti produk yang melanggar kondisi pasien (mis. PSE pada hipertensi, CTM pada BPH) dengan alternatif aman yang tetap menutup keluhan.</p>
+            <div class="preset-row">
+              <button class="preset-chip" onclick="loadSampleT4('actifed_ht')">Actifed Merah + Hipertensi</button>
+              <button class="preset-chip" onclick="loadSampleT4('komix_bph')">Komix + BPH</button>
+              <button class="preset-chip" onclick="loadSampleT4('proris_gerd')">Proris (Ibuprofen) + Tukak Lambung</button>
+            </div>
+            <div class="form-grid">
+              <div>
+                <span class="field-label">Produk Awal</span>
+                <input id="t4-prod" class="input-box" value="ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275" />
+              </div>
+              <div>
+                <span class="field-label">Kondisi Pasien</span>
+                <select id="t4-kond" class="input-box">
+                  <option value="hipertensi_tidak_terkontrol">Hipertensi Tidak Terkontrol</option>
+                  <option value="pembesaran_prostat_bph">Pembesaran Prostat (BPH)</option>
+                  <option value="tukak_lambung_gerd">Tukak Lambung / GERD</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn-primary-pill" onclick="renderT4()">Cari Substitusi Aman</button>
+          </div>
+
+          <div class="glass-card" id="t4-output"></div>
+        </div>
+      </section>
+
+      <!-- T5: Kartu Edukasi -->
+      <section id="panel-t5" class="panel">
+        <div class="glass-card">
+          <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; margin-bottom:18px;">
+            <div>
+              <h2 class="section-title">T5 — Kartu Edukasi &amp; Explainability</h2>
+              <p class="section-desc" style="margin-bottom:0;">Representasi visual terstruktur dari Markdown T5: aturan pakai, batas BB/umur, alergi silang OpenFDA, dan pemisahan Inferensi SWRL vs Data Kurasi.</p>
+            </div>
+            <div style="display:flex; gap:10px; align-items:center;">
+              <input id="t5-prod" class="input-box" style="min-width:290px;" value="ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275" />
+              <button class="btn-primary-pill" onclick="renderT5()">Muat Kartu</button>
+            </div>
+          </div>
+          <div id="t5-output"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    function switchPanel(id, btn) {
+      document.querySelectorAll('.nav-pill').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('panel-' + id).classList.add('active');
+    }
+
+    function scrollToWorkspace() {
+      document.getElementById('workspace').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function loadSampleT1(mode) {
+      const symps = document.querySelectorAll('#t1-symp-list input');
+      const konds = document.querySelectorAll('#t1-kond-list input');
+      symps.forEach(c => c.checked = false);
+      konds.forEach(c => c.checked = false);
+      document.getElementById('t1-rutin').value = '';
+      document.getElementById('t1-alergi').value = '';
+
+      if (mode === 'kering') {
+        symps[0].checked = true;
+        document.getElementById('t1-durasi').value = 2;
+        document.getElementById('t1-umur').value = 28;
+      } else if (mode === 'anak4') {
+        symps[1].checked = true;
+        document.getElementById('t1-durasi').value = 2;
+        document.getElementById('t1-umur').value = 4;
+      } else if (mode === 'hipertensi') {
+        symps[2].checked = true;
+        konds[0].checked = true;
+        document.getElementById('t1-durasi').value = 2;
+        document.getElementById('t1-umur').value = 50;
+      } else if (mode === 'demam5') {
+        symps[4].checked = true;
+        document.getElementById('t1-durasi').value = 5;
+        document.getElementById('t1-umur').value = 30;
+      }
+      renderT1();
+    }
+
+    function renderT1() {
+      const durasi = Number(document.getElementById('t1-durasi').value || 1);
+      const umur = Number(document.getElementById('t1-umur').value || 25);
+      const redFlagChecked = [...document.querySelectorAll('#t1-symp-list .redflag input:checked')].length > 0;
+      const htChecked = document.querySelector('#t1-kond-list input[value="hipertensi_tidak_terkontrol"]').checked;
+
+      let triase = 'Pantau';
+      let note = 'Aman untuk swamedikasi jangka pendek';
+      let products = [
+        {
+          nama: 'SILADEX COUGH & COLD SYR 60ML',
+          komposisi: 'Dextromethorphan HBr 7.5mg, Pseudoephedrine HCl 15mg, Doxylamine 2mg',
+          harga: 'Rp 18.500',
+          aturan: 'Dewasa: 10 mL, 3x sehari sesudah makan (maks 7 hari)'
+        },
+        {
+          nama: 'VICKS FORMULA 44 SIRUP 54ML',
+          komposisi: 'Dextromethorphan HBr 5mg, Doxylamine Succinate 2mg',
+          harga: 'Rp 21.000',
+          aturan: 'Dewasa: 10 mL tiap 4 jam (maks 6x/hari)'
+        }
+      ];
+
+      if (redFlagChecked || durasi >= 5) {
+        triase = 'SegeraKeDokter';
+        note = 'Terdeteksi Red Flag gejala atau durasi >= 5 hari — rujuk evaluasi dokter';
+        products = [];
+      } else if (htChecked || umur < 6) {
+        triase = 'TanyaApoteker';
+        note = htChecked ? 'Dekongestan oral (PSE/PPA) dikecualikan karena Hipertensi' : 'Pasien anak < 6 tahun memerlukan konfirmasi dosis apoteker';
+        products = [
+          {
+            nama: 'ILIADIN NASAL SPRAY 0.05% 10ML',
+            komposisi: 'Oxymetazoline HCl 0.05% (topikal)',
+            harga: 'Rp 64.000',
+            aturan: '1–2 semprot tiap lubang hidung, 2x sehari (maks 3–5 hari)'
+          }
+        ];
+      }
+
+      document.getElementById('hero-triase').textContent = triase;
+
+      const out = document.getElementById('t1-output');
+      out.innerHTML = `
+        <div class="triage-banner">
+          <div>
+            <div style="font-size:11.5px; color:#94a3b8; font-weight:600;">HASIL TRIASE KLINIS (T1)</div>
+            <div style="font-size:18px; font-weight:800; margin-top:2px;">${note}</div>
+          </div>
+          <span class="badge-triage badge-${triase}">${triase}</span>
+        </div>
+        ${products.length ? products.map(p => `
+          <div class="prod-card">
+            <div class="prod-card-head">
+              <div class="prod-name">${p.nama}</div>
+              <span class="price-pill">${p.harga}</span>
+            </div>
+            <div class="mono-meta">${p.komposisi}</div>
+            <div style="font-size:13px; margin-top:8px;"><strong>Aturan Pakai:</strong> ${p.aturan}</div>
+          </div>
+        `).join('') : '<div class="prod-card"><strong>Tidak ada produk swamedikasi yang disarankan.</strong><br><span class="mono-meta">Silakan segera konsultasi ke fasilitas kesehatan terdekat.</span></div>'}
+      `;
+    }
+
+    function renderT2() {
+      const out = document.getElementById('t2-output');
+      out.innerHTML = `
+        <div class="triage-banner">
+          <div>
+            <div style="font-size:11.5px; color:#94a3b8; font-weight:600;">PERBANDINGAN HARGA PER UNIT (T2)</div>
+            <div style="font-size:18px; font-weight:800; margin-top:2px;">Hemat hingga Rp 480 / tablet</div>
+          </div>
+          <span class="badge-triage badge-Pantau">Identik Zat Aktif</span>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>Procold Flu &amp; Batuk (Produk Awal)</span><span class="mono-meta">Rp 1.120 / kaplet</span></div>
+          <div class="bar-track"><div class="bar-fill baseline" style="width:100%;"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>Flutamol Kaplet (Kandungan Identik)</span><span class="mono-meta">Rp 790 / kaplet (-29%)</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:70%;"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>Paracetamol 500mg Generik (Mono-Kandungan)</span><span class="mono-meta">Rp 640 / tablet (-42%)</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:57%;"></div></div>
+        </div>
+      `;
+    }
+
+    function loadSampleT3(mode) {
+      if (mode === 'paracetamol') {
+        document.getElementById('t3-p1').value = 'PROCOLD-FLU&BATUK-CAPL-6S-STRIP-24S-2072';
+        document.getElementById('t3-p2').value = 'SANMOL-F-650MG-TAB-4S-STRIP-25S-17789';
+        document.getElementById('t3-rutin').value = '';
+      } else if (mode === 'komix_actifed') {
+        document.getElementById('t3-p1').value = 'KOMIX-JERUK-NIPIS-7ML-SACH-30S-8909';
+        document.getElementById('t3-p2').value = 'ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275';
+        document.getElementById('t3-rutin').value = '';
+      } else {
+        document.getElementById('t3-p1').value = 'ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275';
+        document.getElementById('t3-p2').value = '';
+        document.getElementById('t3-rutin').value = 'Digoxin';
+      }
+      renderT3();
+    }
+
+    function renderT3() {
+      const rutin = document.getElementById('t3-rutin').value.toLowerCase();
+      const isDigoxin = rutin.includes('digoxin');
+      const out = document.getElementById('t3-output');
+      out.innerHTML = `
+        <div class="triage-banner">
+          <div>
+            <div style="font-size:11.5px; color:#94a3b8; font-weight:600;">TRIASE SKRINING KERANJANG (T3)</div>
+            <div style="font-size:18px; font-weight:800; margin-top:2px;">${isDigoxin ? '1 Interaksi + Status Unknown' : 'Terdeteksi Duplikasi Kandungan'}</div>
+          </div>
+          <span class="badge-triage badge-TanyaApoteker">TanyaApoteker</span>
+        </div>
+        <div class="prod-card">
+          <div class="prod-card-head">
+            <div class="prod-name">${isDigoxin ? '[InteraksiUnknown] Pseudoephedrine × Digoxin' : '[DuplikasiKandungan] Dextromethorphan HBr'}</div>
+            <span class="badge-triage badge-TanyaApoteker">TanyaApoteker</span>
+          </div>
+          <div style="font-size:13px; margin-bottom:6px;">
+            ${isDigoxin
+              ? 'Pasangan interaksi tidak tercatat di DDInter/kurasi — wajib diperlakukan sebagai status tidak_diketahui, bukan aman.'
+              : 'Kedua produk sama-sama mengandung Dextromethorphan HBr (SWRL-R07/R08), berisiko overdosis antitusif.'}
+          </div>
+          <div class="mono-meta">Sumber: ${isDigoxin ? 'Aturan Keamanan Klinis KBR' : 'Inferensi HermiT OWL 2 DL (SWRL-R07)'}</div>
+        </div>
+      `;
+    }
+
+    function loadSampleT4(mode) {
+      if (mode === 'actifed_ht') {
+        document.getElementById('t4-prod').value = 'ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275';
+        document.getElementById('t4-kond').value = 'hipertensi_tidak_terkontrol';
+      } else if (mode === 'komix_bph') {
+        document.getElementById('t4-prod').value = 'KOMIX-JERUK-NIPIS-7ML-SACH-30S-8909';
+        document.getElementById('t4-kond').value = 'pembesaran_prostat_bph';
+      } else {
+        document.getElementById('t4-prod').value = 'PRORIS-200MG-CAPL-100S-19570';
+        document.getElementById('t4-kond').value = 'tukak_lambung_gerd';
+      }
+      renderT4();
+    }
+
+    function renderT4() {
+      const kond = document.getElementById('t4-kond').value;
+      const out = document.getElementById('t4-output');
+      out.innerHTML = `
+        <div class="triage-banner">
+          <div>
+            <div style="font-size:11.5px; color:#94a3b8; font-weight:600;">SUBSTITUSI AMAN (T4)</div>
+            <div style="font-size:17px; font-weight:800; margin-top:2px;">Produk awal ditolak (${kond.replaceAll('_', ' ')})</div>
+          </div>
+          <span class="badge-triage badge-SegeraKeDokter">Ditolak</span>
+        </div>
+        <div class="prod-card">
+          <div class="prod-card-head">
+            <div class="prod-name">Alternatif Aman: SILADEX ANTITUSSIVE SYR 60ML</div>
+            <span class="badge-triage badge-Pantau">Aman</span>
+          </div>
+          <div class="mono-meta">Dextromethorphan HBr • Chlorpheniramine Maleate (tanpa dekongestan simpatomimetik)</div>
+          <div style="font-size:13px; margin-top:8px;">Tetap menutup keluhan batuk kering tanpa memicu vasokonstriksi hipertensi.</div>
+        </div>
+      `;
+    }
+
+    function renderT5() {
+      const prod = document.getElementById('t5-prod').value || 'ACTIFED MERAH 60ML';
+      document.getElementById('t5-output').innerHTML = `
+        <div class="triage-banner" style="margin-bottom:16px;">
+          <div>
+            <div style="font-size:11.5px; color:#94a3b8; font-weight:600;">KARTU EDUKASI PASIEN (T5)</div>
+            <div style="font-size:18px; font-weight:800; margin-top:2px;">${prod}</div>
+          </div>
+          <span class="badge-triage badge-Pantau">Explainable KBR</span>
+        </div>
+        <div class="edu-grid">
+          <div class="edu-block">
+            <h4>Aturan Pakai &amp; Batas BB/Umur</h4>
+            <ul>
+              <li><strong>Dewasa &amp; Anak &gt; 12 th:</strong> 5 mL (1 sendok takar), 3x sehari.</li>
+              <li><strong>Batas BB rujukan:</strong> Cek <code>bb_min_swamedikasi_kg</code> pada anak 6–12 th.</li>
+              <li><strong>Durasi maksimal:</strong> 7 hari swamedikasi.</li>
+            </ul>
+          </div>
+          <div class="edu-block">
+            <h4>Pantangan &amp; Alergi Silang (OpenFDA)</h4>
+            <ul>
+              <li>Hindari pada <strong>Hipertensi tidak terkontrol</strong> &amp; <strong>Hipertiroid</strong> (mengandung Pseudoephedrine).</li>
+              <li>Peringatan kantuk akibat Triprolidine (AH1 generasi 1).</li>
+              <li>Alergi silang: Simpatomimetik / Piperidine antihistamin.</li>
+            </ul>
+          </div>
+          <div class="edu-block">
+            <h4>Inferensi Aturan (OWL 2 DL / SWRL)</h4>
+            <ul>
+              <li>Terklarifikasi sebagai <code>ObatKombinasiBatukPilek</code> &amp; <code>ProdukDenganPSE</code> (R-08).</li>
+              <li>Memicu <code>_AH1Product</code> (R-03) &amp; <code>_DekongestanProduct</code> (R-04).</li>
+            </ul>
+          </div>
+          <div class="edu-block">
+            <h4>Data Kurasi &amp; SumberBukti</h4>
+            <ul>
+              <li>Rantai bukti interaksi: DDInter + Kurasi Kelompok 4 (<code>evidence_interaksi.csv</code>).</li>
+              <li>Harga katalog: K24Klik terurai per unit <code>mL</code>.</li>
+            </ul>
+          </div>
+        </div>
+      `;
+    }
+
+    // Initialize default previews on load
+    renderT1();
+    renderT2();
+    renderT3();
+    renderT4();
+    renderT5();
+  </script>
+</body>
+</html>
