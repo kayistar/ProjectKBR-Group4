@@ -30,6 +30,7 @@ export default function CatalogView({
   onOpenProduct,
 }: Props) {
   const [symptoms, setSymptoms] = useState<string[]>([])
+  const [duration, setDuration] = useState(2)
   const [rec, setRec] = useState<T1Response | null>(null)
   const [recLoading, setRecLoading] = useState(false)
   const recToken = useRef(0)
@@ -46,7 +47,7 @@ export default function CatalogView({
       api
         .t1({
           gejala_ids: symptoms,
-          durasi_hari: 3,
+          durasi_hari: Math.max(1, duration),
           umur_tahun: profileAge(profile),
           kondisi: profile.kondisi,
           obat_rutin: splitList(profile.rutin),
@@ -64,7 +65,7 @@ export default function CatalogView({
         })
     }, 250)
     return () => window.clearTimeout(timer)
-  }, [symptoms, profile])
+  }, [symptoms, duration, profile])
 
   function toggleSymptom(id: string, checked: boolean) {
     setSymptoms((current) => (checked ? [...current, id] : current.filter((item) => item !== id)))
@@ -97,8 +98,20 @@ export default function CatalogView({
                 </label>
               ))}
             </div>
+            <div className="field" style={{ marginTop: 12, maxWidth: 220 }}>
+              <label className="field-label" htmlFor="t1-durasi">Sudah berlangsung berapa hari?</label>
+              <input
+                id="t1-durasi"
+                className="input"
+                type="number"
+                min={1}
+                max={30}
+                value={duration}
+                onChange={(event) => setDuration(Math.max(1, Number(event.target.value) || 1))}
+              />
+            </div>
             <div className="actions">
-              <button className="secondary" type="button" onClick={() => setSymptoms([])}>Reset keluhan</button>
+              <button className="secondary" type="button" onClick={() => { setSymptoms([]); setDuration(2) }}>Reset keluhan</button>
               <button className="secondary" type="button" onClick={onOpenList}>Daftar semua obat</button>
             </div>
           </section>

@@ -86,8 +86,18 @@ export default function CartView({ active, meta, profile, cart, onRemove, onCata
               const partners = partnerMap[slug]
               return (
                 <div className="cart-item" key={slug}>
-                  <div>
-                    <h4>{product?.nama ?? slug}</h4>
+                  <div style={{ display: 'flex', gap: 10, alignItems: 'start', minWidth: 0 }}>
+                    {product?.image_url && (
+                      <img
+                        className="cart-thumb"
+                        src={product.image_url}
+                        alt={product.nama}
+                        loading="lazy"
+                        onError={(e) => { e.currentTarget.style.display = 'none' }}
+                      />
+                    )}
+                    <div>
+                      <h4>{product?.nama ?? slug}</h4>
                     <small>{product?.komposisi ?? ''}</small>
                     <br />
                     <button className="link" type="button" onClick={() => void togglePartners(slug)}>
@@ -108,6 +118,7 @@ export default function CartView({ active, meta, profile, cart, onRemove, onCata
                     )}
                     <br />
                     <button className="link" type="button" onClick={() => onEducation(slug)}>Lihat edukasi obat</button>
+                    </div>
                   </div>
                   <div style={{ textAlign: 'right' }}>
                     <div className="price-tag">{money(product?.harga_rp)}</div>

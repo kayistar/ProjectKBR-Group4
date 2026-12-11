@@ -1,9 +1,15 @@
-import type { MetaProduct, PartnerResponse, T2Response } from '../types'
+import { humanizeConditions } from '../lib/format'
+import type { Kondisi, MetaProduct, PartnerResponse, T2Response, T4Response } from '../types'
 
 interface Props {
   product: MetaProduct
   compare: T2Response | null
   partners: PartnerResponse | null
+  kondisiList: Kondisi[]
+  subCondition: string
+  onSubConditionChange: (kondisi: string) => void
+  substitution: T4Response | null
+  subLoading: boolean
   loading: boolean
   onBack: () => void
   onAdd: (slug: string) => void
@@ -13,7 +19,20 @@ interface Props {
 const money = (value: number | null | undefined) =>
   value == null ? 'Harga belum tersedia' : `Rp${Number(value).toLocaleString('id-ID')}`
 
-export default function DetailPanel({ product, compare, partners, loading, onBack, onAdd, onEducation }: Props) {
+export default function DetailPanel({
+  product,
+  compare,
+  partners,
+  kondisiList,
+  subCondition,
+  onSubConditionChange,
+  substitution,
+  subLoading,
+  loading,
+  onBack,
+  onAdd,
+  onEducation,
+}: Props) {
   const alternatives = compare?.alternatif_lebih_murah ?? []
   const mono = compare?.alternatif_mono_kandungan ?? []
   const interactions = partners?.interaksi ?? []
@@ -23,7 +42,18 @@ export default function DetailPanel({ product, compare, partners, loading, onBac
     <aside className="card" aria-live="polite">
       <button className="link back" type="button" onClick={onBack}>← Kembali ke daftar</button>
       <div className="detail-head">
-        <h3>{product.nama}</h3>
+        <div style={{ display: 'flex', gap: 12, alignItems: 'center', minWidth: 0 }}>
+          {product.image_url && (
+            <img
+              className="detail-thumb"
+              src={product.image_url}
+              alt={product.nama}
+              loading="lazy"
+              onError={(e) => { e.currentTarget.style.display = 'none' }}
+            />
+          )}
+          <h3>{product.nama}</h3>
+        </div>
         <span className="price-tag">{money(product.harga_rp)}</span>
       </div>
       <div className="product-comp">{product.komposisi}</div>
@@ -87,6 +117,56 @@ export default function DetailPanel({ product, compare, partners, loading, onBac
           ))}
         </details>
       )}
+
+      <div className="group-title">Substitusi aman untuk kondisi khusus (T4)</div>
+      <div className="field" style={{ marginBottom: 8 }}>
+        <select
+          className="input"
+          aria-label="Pilih kondisi pasien untuk cek substitusi aman"
+          value={subCondition}
+          onChange={(event) => onSubConditionChange(event.target.value)}
+        >
+          <option value="">-- Pilih kondisi pasien --</option>
+          {kondisiList.map((k) => (
+            <option key={k.id} value={k.id}>{k.label}</option>
+          ))}
+        </select>
+      </div>
+      {!subCondition ? (
+        <p className="card-lead">Pilih kondisi pasien (mis. Hipertensi atau BPH) untuk mencari pengganti yang aman.</p>
+      ) : subLoading ? (
+        <div className="empty" style={{ minHeight: 70 }}>Mencari alternatif aman…</div>
+      ) : substitution ? (
+        substitution.alasan_penolakan.length > 0 ? (
+          <>
+            <div className="warn">
+              {substitution.alasan_penolakan.map((reason) => (
+                <div key={reason}>{humanizeConditions(reason, kondisiList)}</div>
+              ))}
+            </div>
+            {substitution.alternatif_aman.length > 0 ? (
+              substitution.alternatif_aman.map((alt) => (
+                <article className="product" style={{ marginTop: 8 }} key={alt.slug ?? alt.nama}>
+                  <div className="product-name">{alt.nama} <span className="badge Pantau">Aman</span></div>
+                  <span className="product-price">{money(alt.harga_rp)}</span>
+                  <div className="product-comp">{alt.komposisi}</div>
+                  <div className="product-meta">Menutup gejala: {alt.gejala_tercakup.join(', ')}</div>
+                  {alt.slug && (
+                    <div className="product-actions">
+                      <button className="mini" type="button" onClick={() => onAdd(alt.slug!)}>+ Keranjang</button>
+                      <button className="mini" type="button" onClick={() => onEducation(alt.slug!)}>Edukasi</button>
+                    </div>
+                  )}
+                </article>
+              ))
+            ) : (
+              <p className="card-lead" style={{ marginTop: 8 }}>Belum ditemukan alternatif swamedikasi bebas kontraindikasi untuk kondisi ini — konsultasikan ke apoteker.</p>
+            )}
+          </>
+        ) : (
+          <p className="card-lead">Tidak ada kontraindikasi tercatat pada produk ini untuk kondisi terpilih.</p>
+        )
+      ) : null}
     </aside>
   )
 }

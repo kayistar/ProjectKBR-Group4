@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { api } from '../lib/api'
-import type { Meta, MetaProduct, PartnerResponse, T2Response } from '../types'
+import type { Meta, MetaProduct, PartnerResponse, Profile, T2Response, T4Response } from '../types'
 import ProductRow from './ProductRow'
 import DetailPanel from './DetailPanel'
 
 interface Props {
   active: boolean
   meta: Meta
+  profile: Profile
   focusProduct: string | null
   onFocusConsumed: () => void
   onAddToCart: (slug: string) => void
@@ -21,15 +22,24 @@ function pageWindow(page: number, total: number): number[] {
   return Array.from({ length: Math.max(0, end - start + 1) }, (_, index) => start + index)
 }
 
-export default function DrugListView({ active, meta, focusProduct, onFocusConsumed, onAddToCart, onEducation }: Props) {
+export default function DrugListView({ active, meta, profile, focusProduct, onFocusConsumed, onAddToCart, onEducation }: Props) {
   const [query, setQuery] = useState('')
   const [symptoms, setSymptoms] = useState<string[]>([])
   const [page, setPage] = useState(1)
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null)
   const [compare, setCompare] = useState<T2Response | null>(null)
   const [partners, setPartners] = useState<PartnerResponse | null>(null)
+  const [subCondition, setSubCondition] = useState<string>(() => profile.kondisi[0] ?? '')
+  const [substitution, setSubstitution] = useState<T4Response | null>(null)
+  const [subLoading, setSubLoading] = useState(false)
   const [detailLoading, setDetailLoading] = useState(false)
   const detailRef = useRef<HTMLDivElement | null>(null)
+
+  useEffect(() => {
+    if (profile.kondisi.length && !subCondition) {
+      setSubCondition(profile.kondisi[0])
+    }
+  }, [profile.kondisi, subCondition])
 
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase()
@@ -89,6 +99,30 @@ export default function DrugListView({ active, meta, focusProduct, onFocusConsum
       alive = false
     }
   }, [selectedSlug])
+
+  useEffect(() => {
+    if (!selectedSlug || !subCondition) {
+      setSubstitution(null)
+      setSubLoading(false)
+      return
+    }
+    let alive = true
+    setSubLoading(true)
+    api
+      .t4(selectedSlug, subCondition)
+      .then((data) => {
+        if (alive) setSubstitution(data)
+      })
+      .catch(() => {
+        if (alive) setSubstitution(null)
+      })
+      .finally(() => {
+        if (alive) setSubLoading(false)
+      })
+    return () => {
+      alive = false
+    }
+  }, [selectedSlug, subCondition])
 
   useEffect(() => {
     if (selectedSlug) detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -213,6 +247,11 @@ export default function DrugListView({ active, meta, focusProduct, onFocusConsum
               product={selected}
               compare={compare}
               partners={partners}
+              kondisiList={meta.kondisi_list}
+              subCondition={subCondition}
+              onSubConditionChange={setSubCondition}
+              substitution={substitution}
+              subLoading={subLoading}
               loading={detailLoading}
               onBack={() => setSelectedSlug(null)}
               onAdd={onAddToCart}

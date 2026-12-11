@@ -581,6 +581,7 @@ class KBRKnowledgeEngine:
             "alasan_penolakan": [f"{z} berstatus {st} pada kondisi {kondisi_pasien}" for z, st in offending],
             "alternatif_aman": [
                 {
+                    "slug": p["slug"],
                     "nama": p["nama"],
                     "komposisi": p["komposisi"],
                     "harga_rp": p["harga_rp"],

@@ -1,3 +1,5 @@
+import type { AturanPakai } from '../types'
+
 interface RowProduct {
   slug: string
   nama: string
@@ -6,6 +8,9 @@ interface RowProduct {
   harga_per_unit?: number | null
   satuan_unit?: string
   golongan?: string
+  aturan_pakai_per_zat?: AturanPakai[]
+  peringatan_produk?: string[]
+  image_url?: string
 }
 
 interface Props {
@@ -26,14 +31,42 @@ export default function ProductRow({ product, recommended, onSelect, onAdd, onEd
       : product.harga_per_unit != null
         ? `${money(product.harga_per_unit)}/${product.satuan_unit || 'unit'}`
         : 'Harga belum tersedia'
+  const rules = product.aturan_pakai_per_zat ?? []
+  const warnings = product.peringatan_produk ?? []
   return (
-    <article className="product">
+    <article className={`product${product.image_url ? ' with-thumb' : ''}`}>
+      {product.image_url && (
+        <img
+          className="product-thumb"
+          src={product.image_url}
+          alt={product.nama}
+          loading="lazy"
+          onError={(e) => { e.currentTarget.style.display = 'none' }}
+        />
+      )}
       <div className="product-name">
         {product.nama} {recommended && <span className="badge neutral">Cocok</span>}
       </div>
       <span className="product-price">{price}</span>
       <div className="product-comp">{product.komposisi}</div>
       <div className="product-meta">{product.golongan || 'Golongan tidak tercatat'}</div>
+      {(rules.length > 0 || warnings.length > 0) && (
+        <details className="md-section" style={{ gridColumn: '1 / -1' }} open={recommended}>
+          <summary>Aturan pakai &amp; peringatan ({rules.length} zat)</summary>
+          {rules.map((item) => (
+            <p className="product-comp" key={item.zat}>
+              <strong>{item.zat}:</strong> {item.dosis} · {item.frekuensi} · {item.waktu_minum} (maks {item.maks_hari})
+            </p>
+          ))}
+          {warnings.length > 0 && (
+            <div className="warn">
+              {warnings.map((w) => (
+                <div key={w}>{w}</div>
+              ))}
+            </div>
+          )}
+        </details>
+      )}
       <div className="product-actions">
         <button className="mini solid" type="button" onClick={() => onSelect(product.slug)}>Bandingkan</button>
         <button className="mini" type="button" onClick={() => onAdd(product.slug)}>+ Keranjang</button>

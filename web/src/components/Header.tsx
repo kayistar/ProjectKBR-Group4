@@ -28,9 +28,9 @@ export default function Header({ profile, view, cartCount, onView, onProfile }: 
   return (
     <header className="topbar glass">
       <div className="brand">
-        <div className="brand-mark" aria-hidden="true">KBR</div>
+        <div className="brand-mark" aria-hidden="true">PG</div>
         <div>
-          <div className="brand-name">KBR Care</div>
+          <div className="brand-name">PharmGuard</div>
           <div className="brand-sub">Asisten swamedikasi batuk &amp; pilek</div>
         </div>
       </div>

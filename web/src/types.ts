@@ -9,6 +9,7 @@ export interface MetaProduct {
   indikasi: string[]
   harga_per_unit: number | null
   satuan_unit: string
+  image_url?: string
 }
 
 export interface Symptom {
@@ -61,6 +62,7 @@ export interface RecProduct {
   satuan_unit: string
   aturan_pakai_per_zat: AturanPakai[]
   peringatan_produk: string[]
+  image_url?: string
 }
 
 export interface T1Response {
@@ -150,6 +152,24 @@ export interface PartnerResponse {
   interaksi: PartnerInteraction[]
   duplikat_kandungan: PartnerDuplicate[]
   sekelas_atc: PartnerSameClass[]
+}
+
+export interface T4Alternative {
+  slug?: string
+  nama: string
+  komposisi: string
+  harga_rp: number | null
+  harga_per_unit: number | null
+  satuan_unit: string
+  gejala_tercakup: string[]
+  image_url?: string
+}
+
+export interface T4Response {
+  produk_awal: string
+  kondisi_pasien: string
+  alasan_penolakan: string[]
+  alternatif_aman: T4Alternative[]
 }
 
 export type View = 'katalog' | 'daftar' | 'keranjang' | 'edukasi'

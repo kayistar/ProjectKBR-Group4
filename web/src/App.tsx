@@ -122,6 +122,7 @@ export default function App() {
         <DrugListView
           active={view === 'daftar'}
           meta={meta}
+          profile={profile}
           focusProduct={focusProduct}
           onFocusConsumed={() => setFocusProduct(null)}
           onAddToCart={addToCart}

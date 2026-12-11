@@ -9,6 +9,7 @@ Cara menjalankan:
 Lalu buka http://127.0.0.1:8000 di browser.
 """
 
+import csv
 import json
 import os
 import sys
@@ -16,11 +17,23 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(ROOT, "scrape"))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
 
-from kbr_engine import KBRKnowledgeEngine
+from scrape.kbr_engine import KBRKnowledgeEngine
 
 ENGINE = KBRKnowledgeEngine()
+
+
+def load_image_map() -> dict[str, str]:
+    path = os.path.join(ROOT, "data", "apotek", "produk_images.csv")
+    if not os.path.isfile(path):
+        return {}
+    with open(path, "r", encoding="utf-8-sig") as f:
+        return {r["slug"].strip(): r["image_url"].strip() for r in csv.DictReader(f) if r.get("image_url")}
+
+
+IMAGE_MAP = load_image_map()
 UI_HTML_PATH = os.path.join(ROOT, "web", "dist", "index.html")
 DIST_DIR = os.path.join(ROOT, "web", "dist")
 CONTENT_TYPES = {
@@ -207,6 +220,7 @@ class KBRHandler(BaseHTTPRequestHandler):
                     "indikasi": sorted(symp_label[g] for g in p["indikasi"] if g in symp_label),
                     "harga_per_unit": p["harga_per_unit"],
                     "satuan_unit": p["satuan_unit"],
+                    "image_url": IMAGE_MAP.get(p["slug"], ""),
                 }
                 for p in sorted(ENGINE.products.values(), key=lambda x: x["nama"])
             ]
@@ -238,6 +252,8 @@ class KBRHandler(BaseHTTPRequestHandler):
                     alergi_keywords=payload.get("alergi_keywords", []),
                     top_n=int(payload.get("top_n", 3)),
                 )
+                for item in res.get("rekomendasi_produk", []):
+                    item["image_url"] = IMAGE_MAP.get(item.get("slug", ""), "")
                 self._send_json(res)
                 return
 
@@ -264,6 +280,8 @@ class KBRHandler(BaseHTTPRequestHandler):
                     kondisi_pasien=payload.get("kondisi", ""),
                     limit=int(payload.get("limit", 3)),
                 )
+                for item in res.get("alternatif_aman", []):
+                    item["image_url"] = IMAGE_MAP.get(item.get("slug", ""), "")
                 self._send_json(res)
                 return
 
@@ -284,7 +302,7 @@ class KBRHandler(BaseHTTPRequestHandler):
 def main():
     port = int(os.environ.get("PORT", "8000"))
     server = ThreadingHTTPServer(("127.0.0.1", port), KBRHandler)
-    print(f"KBR Group 4 Test UI berjalan di http://127.0.0.1:{port}")
+    print(f"PharmGuard server berjalan di http://127.0.0.1:{port}")
     print("UI React dilayani dari web/dist (jalankan `npm run build` di folder web bila kosong).")
     print("Tekan Ctrl+C untuk berhenti.")
     try:
