@@ -172,4 +172,4 @@ export interface T4Response {
   alternatif_aman: T4Alternative[]
 }
 
-export type View = 'katalog' | 'daftar' | 'keranjang' | 'edukasi'
+export type View = 'beranda' | 'katalog' | 'daftar' | 'keranjang' | 'edukasi'

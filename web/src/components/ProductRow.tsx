@@ -16,6 +16,7 @@ interface RowProduct {
 interface Props {
   product: RowProduct
   recommended?: boolean
+  rank?: number
   onSelect: (slug: string) => void
   onAdd: (slug: string) => void
   onEducation: (slug: string) => void
@@ -24,7 +25,7 @@ interface Props {
 const money = (value: number | null | undefined) =>
   value == null ? 'Harga belum tersedia' : `Rp${Number(value).toLocaleString('id-ID')}`
 
-export default function ProductRow({ product, recommended, onSelect, onAdd, onEducation }: Props) {
+export default function ProductRow({ product, recommended, rank, onSelect, onAdd, onEducation }: Props) {
   const price =
     product.harga_rp != null
       ? money(product.harga_rp)
@@ -45,6 +46,7 @@ export default function ProductRow({ product, recommended, onSelect, onAdd, onEd
         />
       )}
       <div className="product-name">
+        {rank != null && <span className="badge Pantau" style={{ marginRight: 6 }}>Top #{rank}</span>}
         {product.nama} {recommended && <span className="badge neutral">Cocok</span>}
       </div>
       <span className="product-price">{price}</span>

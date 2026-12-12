@@ -140,7 +140,7 @@ export default function CartView({ active, meta, profile, cart, onRemove, onCata
           </div>
         </div>
 
-        <aside className="card" aria-live="polite">
+        <aside className="card sticky-rail" aria-live="polite">
           {!cart.length ? (
             <div className="empty">
               <div>

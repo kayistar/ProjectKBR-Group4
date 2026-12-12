@@ -300,9 +300,10 @@ class KBRHandler(BaseHTTPRequestHandler):
 
 
 def main():
+    host = os.environ.get("HOST", "0.0.0.0")
     port = int(os.environ.get("PORT", "8000"))
-    server = ThreadingHTTPServer(("127.0.0.1", port), KBRHandler)
-    print(f"PharmGuard server berjalan di http://127.0.0.1:{port}")
+    server = ThreadingHTTPServer((host, port), KBRHandler)
+    print(f"PharmGuard server berjalan di http://{host}:{port}")
     print("UI React dilayani dari web/dist (jalankan `npm run build` di folder web bila kosong).")
     print("Tekan Ctrl+C untuk berhenti.")
     try:

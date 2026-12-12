@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import type { Profile, View } from '../types'
 
 interface Props {
@@ -15,33 +16,54 @@ function summary(profile: Profile): string {
   if (profile.kondisi.length) bits.push(`${profile.kondisi.length} kondisi`)
   if (profile.alergi) bits.push('alergi')
   if (profile.rutin) bits.push('obat rutin')
-  return bits.length ? bits.join(' · ') : 'Profil belum diisi'
+  return bits.length ? bits.join(' · ') : 'Profil'
 }
 
 export default function Header({ profile, view, cartCount, onView, onProfile }: Props) {
+  const [overDark, setOverDark] = useState(view === 'beranda')
+
+  useEffect(() => {
+    if (view !== 'beranda') {
+      setOverDark(false)
+      return
+    }
+    const update = () => {
+      // Runway spans ~185vh of dark indigo/cobalt fluid canvas
+      setOverDark(window.scrollY < window.innerHeight * 1.45)
+    }
+    update()
+    window.addEventListener('scroll', update, { passive: true })
+    window.addEventListener('resize', update)
+    return () => {
+      window.removeEventListener('scroll', update)
+      window.removeEventListener('resize', update)
+    }
+  }, [view])
+
   const items: Array<{ id: View; label: string }> = [
-    { id: 'katalog', label: 'Katalog' },
+    { id: 'beranda', label: 'Beranda' },
+    { id: 'katalog', label: 'Cek Keluhan' },
     { id: 'daftar', label: 'Daftar Obat' },
     { id: 'keranjang', label: 'Keranjang' },
     { id: 'edukasi', label: 'Edukasi' },
   ]
+
   return (
-    <header className="topbar glass">
-      <div className="brand">
-        <div className="brand-mark" aria-hidden="true">PG</div>
-        <div>
-          <div className="brand-name">PharmGuard</div>
-          <div className="brand-sub">Asisten swamedikasi batuk &amp; pilek</div>
-        </div>
+    <header className={`nv-topbar${overDark ? ' over-dark' : ' over-light'}`}>
+      <div
+        className="nv-brand"
+        onClick={() => onView('beranda')}
+        role="button"
+        tabIndex={0}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') onView('beranda')
+        }}
+      >
+        <div className="nv-brand-word">PHARMGUARD</div>
+        <div className="nv-brand-sub">CLINICAL REASONING</div>
       </div>
-      <button className="profile-chip" type="button" onClick={onProfile}>
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-          <circle cx="12" cy="8" r="3.2" />
-          <path d="M5 20c0-3.6 3.1-5.5 7-5.5s7 1.9 7 5.5" />
-        </svg>
-        <span>{summary(profile)}</span>
-      </button>
-      <nav className="nav" aria-label="Navigasi utama">
+
+      <nav className="nv-min-nav" aria-label="Navigasi utama">
         {items.map((item) => (
           <button
             key={item.id}
@@ -51,11 +73,29 @@ export default function Header({ profile, view, cartCount, onView, onProfile }: 
           >
             {item.label}
             {item.id === 'keranjang' && (
-              <span className="count" hidden={cartCount === 0}>{cartCount}</span>
+              <span className="nv-nav-count" hidden={cartCount === 0}>{cartCount}</span>
             )}
           </button>
         ))}
       </nav>
+
+      <div className="nv-topbar-right">
+        <button className="nv-cta-mini" type="button" onClick={() => onView('katalog')}>
+          Cek Keluhan
+        </button>
+        <button
+          className="nv-profile-sq"
+          type="button"
+          title={summary(profile)}
+          aria-label={`Profil pasien: ${summary(profile)}`}
+          onClick={onProfile}
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" aria-hidden="true">
+            <circle cx="12" cy="8" r="3.4" />
+            <path d="M5 20c0-3.6 3.1-5.5 7-5.5s7 1.9 7 5.5" />
+          </svg>
+        </button>
+      </div>
     </header>
   )
 }

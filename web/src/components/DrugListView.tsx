@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { api } from '../lib/api'
-import type { Meta, MetaProduct, PartnerResponse, Profile, T2Response, T4Response } from '../types'
+import { humanizeConditions, triageLabel } from '../lib/format'
+import type { Meta, MetaProduct, PartnerResponse, Profile, T1Response, T2Response, T4Response } from '../types'
 import ProductRow from './ProductRow'
 import DetailPanel from './DetailPanel'
 
@@ -8,10 +9,14 @@ interface Props {
   active: boolean
   meta: Meta
   profile: Profile
+  activeSymptoms: string[]
+  rec: T1Response | null
+  recLoading: boolean
   focusProduct: string | null
   onFocusConsumed: () => void
   onAddToCart: (slug: string) => void
   onEducation: (slug: string) => void
+  onGoCatalog: () => void
 }
 
 const PAGE_SIZE = 12
@@ -22,7 +27,19 @@ function pageWindow(page: number, total: number): number[] {
   return Array.from({ length: Math.max(0, end - start + 1) }, (_, index) => start + index)
 }
 
-export default function DrugListView({ active, meta, profile, focusProduct, onFocusConsumed, onAddToCart, onEducation }: Props) {
+export default function DrugListView({
+  active,
+  meta,
+  profile,
+  activeSymptoms,
+  rec,
+  recLoading,
+  focusProduct,
+  onFocusConsumed,
+  onAddToCart,
+  onEducation,
+  onGoCatalog,
+}: Props) {
   const [query, setQuery] = useState('')
   const [symptoms, setSymptoms] = useState<string[]>([])
   const [page, setPage] = useState(1)
@@ -41,6 +58,11 @@ export default function DrugListView({ active, meta, profile, focusProduct, onFo
     }
   }, [profile.kondisi, subCondition])
 
+  const topSlugs = useMemo(
+    () => new Set((rec?.rekomendasi_produk ?? []).map((item) => item.slug)),
+    [rec],
+  )
+
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase()
     const labels = symptoms
@@ -48,6 +70,9 @@ export default function DrugListView({ active, meta, profile, focusProduct, onFo
       .filter((symptom) => symptom && symptom.kategori !== 'GejalaRedFlag')
       .map((symptom) => symptom!.label)
     return meta.products.filter((product) => {
+      if (!needle && !symptoms.length && activeSymptoms.length > 0 && topSlugs.has(product.slug)) {
+        return false
+      }
       if (needle) {
         const haystack = [product.nama, product.komposisi, ...product.zat, ...product.indikasi].join(' ').toLowerCase()
         if (!haystack.includes(needle)) return false
@@ -55,7 +80,7 @@ export default function DrugListView({ active, meta, profile, focusProduct, onFo
       if (labels.length && !product.indikasi.some((label) => labels.includes(label))) return false
       return true
     })
-  }, [meta.products, meta.symptoms, symptoms, query])
+  }, [meta.products, meta.symptoms, symptoms, query, activeSymptoms.length, topSlugs])
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
   const currentPage = Math.min(page, totalPages)
@@ -136,10 +161,74 @@ export default function DrugListView({ active, meta, profile, focusProduct, onFo
 
   return (
     <section className={`view${active ? ' active' : ''}`} aria-labelledby="title-daftar">
+      {activeSymptoms.length > 0 ? (
+        <section className="card top-rec-card" aria-live="polite">
+          <div className="section-head" style={{ marginBottom: 10 }}>
+            <div>
+              <div className="eyebrow">Top 5 Rekomendasi Personal</div>
+              <h2 className="section-title">Paling aman &amp; rasional untuk keluhanmu</h2>
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              {!recLoading && rec && (
+                <span className={`badge ${rec.triase}`}>{triageLabel[rec.triase] ?? rec.triase}</span>
+              )}
+              <button className="mini" type="button" onClick={onGoCatalog}>Ubah keluhan</button>
+            </div>
+          </div>
+          <p className="card-lead">
+            Diurutkan berdasarkan keamanan profil, jumlah zat aktif paling minimal, dan harga per unit paling ekonomis.
+          </p>
+          {!recLoading && rec?.peringatan.length ? (
+            <div className="warn" style={{ marginBottom: 12 }}>
+              {rec.peringatan.map((warning) => (
+                <div key={warning}>{humanizeConditions(warning, meta.kondisi_list)}</div>
+              ))}
+            </div>
+          ) : null}
+          {recLoading || !rec ? (
+            <div className="empty" style={{ minHeight: 100 }}>
+              <div>Menyusun Top 5 rekomendasi obat…</div>
+            </div>
+          ) : rec.rekomendasi_produk.length ? (
+            <div className="top-grid">
+              {rec.rekomendasi_produk.map((product, index) => (
+                <ProductRow
+                  key={product.slug}
+                  product={product}
+                  recommended
+                  rank={index + 1}
+                  onSelect={(slug) => setSelectedSlug(slug)}
+                  onAdd={onAddToCart}
+                  onEducation={onEducation}
+                />
+              ))}
+            </div>
+          ) : (
+            <div className="empty" style={{ minHeight: 100 }}>
+              <div>Tidak ada obat bebas yang lolos saringan profil. Ikuti status triase di atas.</div>
+            </div>
+          )}
+        </section>
+      ) : (
+        <section className="card top-rec-card">
+          <div className="section-head" style={{ marginBottom: 0 }}>
+            <div>
+              <div className="eyebrow">Rekomendasi Personal</div>
+              <p className="card-lead" style={{ margin: '4px 0 0' }}>
+                Belum memilih keluhan? Isi profil &amp; keluhan terlebih dahulu untuk melihat <strong>Top 5 obat paling aman</strong> di bagian atas katalog.
+              </p>
+            </div>
+            <button className="primary" type="button" onClick={onGoCatalog}>Isi profil &amp; keluhan</button>
+          </div>
+        </section>
+      )}
+
       <div className="section-head">
         <div>
           <div className="eyebrow">03 / Daftar obat</div>
-          <h2 className="section-title" id="title-daftar">Semua obat di katalog</h2>
+          <h2 className="section-title" id="title-daftar">
+            {activeSymptoms.length > 0 ? 'Obat lainnya di katalog' : 'Semua obat di katalog'}
+          </h2>
         </div>
         <p className="section-hint">{filtered.length} dari {meta.products.length} obat</p>
       </div>
