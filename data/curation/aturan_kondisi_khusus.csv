@@ -1,0 +1,33 @@
+kondisi_id,id_zat,status_override,catatan_klinis,sumber_rujukan
+hamil_t1,ZAT-001,AmanDenganBatas,Trimester 1: Paracetamol adalah pilihan lini pertama untuk demam/nyeri pada dosis efektif terendah dan durasi sesingkat mungkin.,NHS & FDA
+hamil_t1,ZAT-003,AmanDenganBatas,Trimester 1: Dextromethorphan umumnya dapat diterima untuk batuk kering bila langkah non-farmakologis belum memadai.,NHS & MotherToBaby
+hamil_t1,ZAT-002,Kontraindikasi,Trimester 1: Hindari Ibuprofen/NSAID pada kehamilan awal kecuali atas instruksi dokter.,NHS & FDA
+hamil_t1,ZAT-004,Kontraindikasi,Trimester 1: Hindari Pseudoephedrine oral karena risiko vasokonstriksi pembuluh darah plasenta; utamakan semprot salin.,NHS & FDA
+hamil_t1,ZAT-005,Kontraindikasi,Trimester 1: Hindari Phenylephrine oral karena risiko vasokonstriksi plasenta; utamakan semprot salin.,NHS & FDA
+hamil_t1,ZAT-032,Kontraindikasi,Trimester 1: Hindari Phenylpropanolamine (PPA) pada kehamilan awal.,NHS & FDA
+hamil_t1,ZAT-033,Kontraindikasi,Trimester 1: Hindari Ephedrine pada kehamilan awal.,NHS & FDA
+hamil_t1,ZAT-034,Kontraindikasi,Trimester 1: Hindari Ethylephedrine pada kehamilan awal.,NHS & FDA
+hamil_t2,ZAT-001,AmanDenganBatas,Trimester 2: Paracetamol aman sebagai lini pertama demam/nyeri pada dosis efektif terendah.,NHS & FDA
+hamil_t2,ZAT-003,AmanDenganBatas,Trimester 2: Dextromethorphan dapat dipertimbangkan untuk batuk kering yang mengganggu.,NHS & MotherToBaby
+hamil_t2,ZAT-002,Kontraindikasi,Trimester 2 (>= 20 minggu): Hindari Ibuprofen/NSAID karena risiko penurunan cairan ketuban (oligohidramnion).,FDA Safety Communication
+hamil_t3,ZAT-001,AmanDenganBatas,Trimester 3: Paracetamol tetap menjadi pilihan utama pereda demam/nyeri bila diperlukan.,NHS & FDA
+hamil_t3,ZAT-003,AmanDenganBatas,Trimester 3: Dextromethorphan dapat diterima bila diperlukan untuk batuk kering.,NHS & MotherToBaby
+hamil_t3,ZAT-002,Kontraindikasi,Trimester 3: KONTRAINDIKASI KETAT Ibuprofen/NSAID — berisiko menutup dini ductus arteriosus janin dan memicu oligohidramnion.,FDA & NHS
+hipertensi_terkontrol,ZAT-004,PerluHatiHati_TanyaDokter,Hipertensi terkontrol (AHA): Utamakan obat bebas dekongestan; bila memakai Pseudoephedrine jangka pendek wajib pantau tekanan darah.,AHA Scientific Statement
+hipertensi_terkontrol,ZAT-005,PerluHatiHati_TanyaDokter,Hipertensi terkontrol (AHA): Utamakan obat bebas dekongestan atau pantau tekanan darah.,AHA Scientific Statement
+hipertensi_terkontrol,ZAT-032,PerluHatiHati_TanyaDokter,Hipertensi terkontrol: Hindari PPA bila ada pilihan bebas simpatomimetik; pantau tekanan darah.,AHA
+hipertensi_terkontrol,ZAT-033,PerluHatiHati_TanyaDokter,Hipertensi terkontrol: Ephedrine berisiko menaikkan TD & nadi; pantau tekanan darah.,AHA
+hipertensi_terkontrol,ZAT-034,PerluHatiHati_TanyaDokter,Hipertensi terkontrol: Ethylephedrine berisiko menaikkan TD & nadi; pantau tekanan darah.,AHA
+gangguan_ginjal_berat,ZAT-004,Kontraindikasi,Gangguan ginjal berat (eGFR < 50-60 mL/min): Klirens Pseudoephedrine turun tajam -> risiko akumulasi, lonjakan TD, dan aritmia.,BNF & Renal Dosing Guidelines
+gangguan_hati_berat,ZAT-001,Kontraindikasi,Gangguan hati berat: Risiko hepatotoksisitas metabolit NAPQI; pada gangguan hati ringan-sedang batas harian harus diturunkan menjadi maks 2.000 mg/hari.,BASL Clinical Guidance
+pembesaran_prostat_bph,ZAT-006,Kontraindikasi,AGS Beers Criteria: Antihistamin gen-1 (CTM) berefek antikolinergik kuat dan memicu retensi urin akut pada BPH.,AGS Beers Criteria
+pembesaran_prostat_bph,ZAT-007,Kontraindikasi,AGS Beers Criteria: Diphenhydramine berefek antikolinergik kuat dan memicu retensi urin akut pada BPH.,AGS Beers Criteria
+pembesaran_prostat_bph,ZAT-030,Kontraindikasi,AGS Beers Criteria: Promethazine berefek antikolinergik kuat dan berisiko memicu retensi urin akut pada BPH.,AGS Beers Criteria
+glaukoma_sudut_sempit,ZAT-006,Kontraindikasi,AGS Beers Criteria: Efek antikolinergik memicu dilatasi pupil dan serangan glaukoma sudut tertutup akut.,AGS Beers Criteria
+glaukoma_sudut_sempit,ZAT-007,Kontraindikasi,AGS Beers Criteria: Efek antikolinergik memicu dilatasi pupil dan lonjakan tekanan bola mata akut.,AGS Beers Criteria
+glaukoma_sudut_sempit,ZAT-030,Kontraindikasi,AGS Beers Criteria: Efek antikolinergik memicu dilatasi pupil dan serangan glaukoma sudut tertutup.,AGS Beers Criteria
+lansia_65_plus,ZAT-006,PerluHatiHati_TanyaDokter,AGS Beers Criteria (>= 65 th): Antihistamin gen-1 meningkatkan risiko kantuk berat, kebingungan, dan jatuh.,AGS Beers Criteria
+lansia_65_plus,ZAT-007,Kontraindikasi,AGS Beers Criteria (>= 65 th): Hindari Diphenhydramine karena efek antikolinergik berat & risiko delirium/jatuh.,AGS Beers Criteria
+lansia_65_plus,ZAT-030,Kontraindikasi,AGS Beers Criteria (>= 65 th): Hindari Promethazine karena efek antikolinergik berat & risiko sedasi/jatuh.,AGS Beers Criteria
+menyusui,ZAT-004,Kontraindikasi,Menyusui: Pseudoephedrine oral dapat menurunkan produksi ASI secara signifikan dan membuat bayi gelisah.,FDA & NHS
+menyusui,ZAT-007,Kontraindikasi,Menyusui: Diphenhydramine masuk ke ASI, dapat memicu kantuk pada bayi dan menurunkan suplai ASI.,NHS & LactMed

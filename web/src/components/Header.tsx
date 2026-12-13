@@ -28,8 +28,12 @@ export default function Header({ profile, view, cartCount, onView, onProfile }: 
       return
     }
     const update = () => {
-      // Runway spans ~185vh of dark indigo/cobalt fluid canvas
-      setOverDark(window.scrollY < window.innerHeight * 1.45)
+      const runway = document.querySelector('.nv-flow-runway')
+      if (runway) {
+        setOverDark(runway.getBoundingClientRect().bottom > 86)
+      } else {
+        setOverDark(window.scrollY < window.innerHeight * 1.45)
+      }
     }
     update()
     window.addEventListener('scroll', update, { passive: true })

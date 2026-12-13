@@ -38,6 +38,16 @@ class KBRKnowledgeEngine:
         self.sheet2_rows = load_csv("data/curation/sheet2_interaksi.csv")
         self.ddinter_rows = load_csv("data/interactions/ddinter_31zat_pairs.csv")
         self.evidence_rows = load_csv("data/curation/evidence_interaksi.csv")
+        kondisi_override_path = os.path.join(ROOT, "data/curation/aturan_kondisi_khusus.csv")
+        self.kondisi_override_map = {}
+        if os.path.exists(kondisi_override_path):
+            for row in load_csv("data/curation/aturan_kondisi_khusus.csv"):
+                key = (row["kondisi_id"].strip(), row["id_zat"].strip())
+                self.kondisi_override_map[key] = {
+                    "status": row["status_override"].strip(),
+                    "catatan": row["catatan_klinis"].strip(),
+                    "sumber": row["sumber_rujukan"].strip(),
+                }
         self.atc4_names = {
             r["atc_code"].strip(): r["atc_name"].strip()
             for r in load_csv("data/atc/atc_all.csv")
@@ -103,6 +113,7 @@ class KBRKnowledgeEngine:
                 "zids": tuple(sorted(zids)),
                 "indikasi": self._infer_product_indications(zids),
                 "is_anak_product": bool(re.search(r"\b(anak|child|kids|pediatrik|baby|drop|sirup|syrup|syr)\b", r["nama"], re.IGNORECASE)),
+                "is_liquid_sweet": bool(re.search(r"\b(sirup|syrup|syr|elixir|drop|tetes|madu|larutan)\b", r["nama"], re.IGNORECASE)),
             }
 
         # Index evidence by interaction id
@@ -236,9 +247,9 @@ class KBRKnowledgeEngine:
         if umur_tahun < 2:
             triase = "SegeraKeDokter"
             peringatan.append("Pasien anak usia < 2 tahun: swamedikasi obat batuk-pilek bebas tidak dianjurkan; konsultasikan ke dokter.")
-        if "hamil" in kondisi and triase == "Pantau":
+        if any(k == "hamil" or k.startswith("hamil_") for k in kondisi) and triase == "Pantau":
             triase = "TanyaApoteker"
-            peringatan.append("Pasien hamil: seluruh pilihan obat harus dikonfirmasi terlebih dahulu dengan dokter/apoteker.")
+            peringatan.append("Pasien hamil: seluruh pilihan obat harus dikonfirmasi terlebih dahulu dengan dokter/apoteker/bidan.")
 
         # If red flag or age < 2 -> stop product recommendation and refer!
         if triase == "SegeraKeDokter":
@@ -271,14 +282,17 @@ class KBRKnowledgeEngine:
                     blocked = True
                     break
 
-                # Check conditions
+                # Check conditions (using specific clinical override rules when available)
                 for k in kondisi:
-                    st = kt.get(k, "AmanDenganBatas")
+                    st, note, _ = self._condition_status_and_note(zid, k)
                     if st == "Kontraindikasi":
                         blocked = True
                         break
                     elif st == "PerluHatiHati_TanyaDokter":
-                        prod_warnings.append(f"{self.zat_by_id[zid]['nama_zat']}: perlu kehati-hatian pada kondisi {k} (konsultasi dokter/apoteker).")
+                        msg = note or f"{self.zat_by_id[zid]['nama_zat']}: perlu kehati-hatian pada kondisi {k} (konsultasi dokter/apoteker)."
+                        prod_warnings.append(msg)
+                    elif note:
+                        prod_warnings.append(note)
                 if blocked:
                     break
 
@@ -313,7 +327,11 @@ class KBRKnowledgeEngine:
             if blocked:
                 continue
 
-            # Prefer mono/minimal ingredients, then cheaper unit price
+            if "diabetes_melitus" in kondisi and p["is_liquid_sweet"]:
+                prod_warnings.append("[Diabetes · ADA/NHS] Sediaan sirup/cair berpotensi mengandung gula (sukrosa); periksa label bebas gula atau pilih sediaan tablet/kaplet.")
+
+            # Prefer mono/minimal ingredients, solid forms for diabetes, then cheaper unit price
+            diabetes_penalty = 1 if ("diabetes_melitus" in kondisi and p["is_liquid_sweet"]) else 0
             unit_p = p["harga_per_unit"] if p["harga_per_unit"] is not None else 999999.0
             aturan_list = [
                 {
@@ -326,11 +344,11 @@ class KBRKnowledgeEngine:
                 }
                 for z in p["zids"]
             ]
-            candidates.append((len(p["zids"]), unit_p, p, aturan_list, list(dict.fromkeys(prod_warnings))))
+            candidates.append((diabetes_penalty, len(p["zids"]), unit_p, p, aturan_list, list(dict.fromkeys(prod_warnings))))
 
-        candidates.sort(key=lambda x: (x[0], x[1], x[2]["nama"]))
+        candidates.sort(key=lambda x: (x[0], x[1], x[2], x[3]["nama"]))
         picked = []
-        for _, _, p, aturan_list, pwarn in candidates[:top_n]:
+        for _, _, _, p, aturan_list, pwarn in candidates[:top_n]:
             picked.append({
                 "slug": p["slug"],
                 "nama": p["nama"],
@@ -519,26 +537,48 @@ class KBRKnowledgeEngine:
         for zid in uniq_zids:
             kt = self.kontra_map.get(zid, {})
             for k in kondisi:
-                st = kt.get(k, "AmanDenganBatas")
+                st, note, src = self._condition_status_and_note(zid, k)
                 if st == "Kontraindikasi":
                     masalah.append({
                         "jenis": "KontraindikasiKondisi",
-                        "detail": f"{self.zat_by_id[zid]['nama_zat']} KONTRAINDIKASI untuk kondisi {k}.",
+                        "detail": note or f"{self.zat_by_id[zid]['nama_zat']} KONTRAINDIKASI untuk kondisi {k}.",
                         "aksi": "SegeraKeDokter",
-                        "sumber": kt.get("sumber_rujukan", "PIONAS BPOM"),
+                        "sumber": src or kt.get("sumber_rujukan", "PIONAS BPOM"),
                     })
                     triase = "SegeraKeDokter"
                 elif st == "PerluHatiHati_TanyaDokter":
                     masalah.append({
                         "jenis": "PeringatanKondisi",
-                        "detail": f"{self.zat_by_id[zid]['nama_zat']} perlu kehati-hatian pada kondisi {k}.",
+                        "detail": note or f"{self.zat_by_id[zid]['nama_zat']} perlu kehati-hatian pada kondisi {k}.",
                         "aksi": "TanyaApoteker",
-                        "sumber": kt.get("sumber_rujukan", "PIONAS BPOM"),
+                        "sumber": src or kt.get("sumber_rujukan", "PIONAS BPOM"),
                     })
                     if triase == "Pantau":
                         triase = "TanyaApoteker"
 
+        if "diabetes_melitus" in kondisi and any(p["is_liquid_sweet"] for p in found_products):
+            masalah.append({
+                "jenis": "PeringatanKondisi",
+                "detail": "Terdapat sediaan sirup/cair yang berpotensi mengandung gula (sukrosa). Periksa label bebas gula atau pilih tablet/kaplet.",
+                "aksi": "TanyaApoteker",
+                "sumber": "ADA & NHS Sick-Day Guidance",
+            })
+            if triase == "Pantau":
+                triase = "TanyaApoteker"
+
         return {"keranjang": items, "triase_akhir": triase, "jumlah_masalah": len(masalah), "masalah": masalah}
+
+    def _condition_status_and_note(self, zid: str, kondisi_id: str) -> tuple[str, str, str]:
+        """Ambil status keamanan & catatan klinis khusus (override) dengan fallback ke tabel utama."""
+        ov = self.kondisi_override_map.get((kondisi_id, zid))
+        if ov:
+            return ov["status"], ov["catatan"], ov["sumber"]
+        kt = self.kontra_map.get(zid, {})
+        base_key = "hamil" if kondisi_id.startswith("hamil_") else kondisi_id
+        if base_key == "hipertensi_terkontrol":
+            return "AmanDenganBatas", "", kt.get("sumber_rujukan", "AHA")
+        st = kt.get(base_key, "AmanDenganBatas")
+        return st, "", kt.get("sumber_rujukan", "PIONAS BPOM")
 
     # ------------------------------------------------------------------
     # T4: Substitusi Aman
@@ -550,9 +590,9 @@ class KBRKnowledgeEngine:
 
         offending = []
         for zid in orig["zids"]:
-            st = self.kontra_map.get(zid, {}).get(kondisi_pasien, "AmanDenganBatas")
+            st, note, _ = self._condition_status_and_note(zid, kondisi_pasien)
             if st in ("Kontraindikasi", "PerluHatiHati_TanyaDokter"):
-                offending.append((self.zat_by_id[zid]["nama_zat"], st))
+                offending.append((self.zat_by_id[zid]["nama_zat"], st, note))
 
         # Target symptoms from original product (excluding symptom covered ONLY by the offending drug if unavoidable)
         target_inds = orig["indikasi"]
@@ -563,7 +603,8 @@ class KBRKnowledgeEngine:
             # Must not trigger Kontraindikasi or PerluHatiHati for kondisi_pasien
             safe = True
             for zid in p["zids"]:
-                if self.kontra_map.get(zid, {}).get(kondisi_pasien, "AmanDenganBatas") in ("Kontraindikasi", "PerluHatiHati_TanyaDokter"):
+                st, _, _ = self._condition_status_and_note(zid, kondisi_pasien)
+                if st in ("Kontraindikasi", "PerluHatiHati_TanyaDokter"):
                     safe = False
                     break
             if not safe:
@@ -571,14 +612,18 @@ class KBRKnowledgeEngine:
             overlap = len(p["indikasi"] & target_inds)
             if overlap == 0:
                 continue
+            diabetes_penalty = 1 if (kondisi_pasien == "diabetes_melitus" and p["is_liquid_sweet"]) else 0
             unit_p = p["harga_per_unit"] if p["harga_per_unit"] is not None else 999999.0
-            substitutes.append((-overlap, len(p["zids"]), unit_p, p))
+            substitutes.append((diabetes_penalty, -overlap, len(p["zids"]), unit_p, p))
 
-        substitutes.sort(key=lambda x: (x[0], x[1], x[2], x[3]["nama"]))
+        substitutes.sort(key=lambda x: (x[0], x[1], x[2], x[3], x[4]["nama"]))
         return {
             "produk_awal": orig["nama"],
             "kondisi_pasien": kondisi_pasien,
-            "alasan_penolakan": [f"{z} berstatus {st} pada kondisi {kondisi_pasien}" for z, st in offending],
+            "alasan_penolakan": [
+                (f"{z} berstatus {st} pada kondisi {kondisi_pasien}" + (f" — {note}" if note else ""))
+                for z, st, note in offending
+            ],
             "alternatif_aman": [
                 {
                     "slug": p["slug"],
@@ -589,7 +634,7 @@ class KBRKnowledgeEngine:
                     "satuan_unit": p["satuan_unit"],
                     "gejala_tercakup": [self.symp_map[g]["label_id"] for g in sorted(p["indikasi"] & target_inds)],
                 }
-                for _, _, _, p in substitutes[:limit]
+                for _, _, _, _, p in substitutes[:limit]
             ],
         }
 

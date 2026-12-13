@@ -53,6 +53,7 @@ CONTENT_TYPES = {
 
 KONDISI_OPTIONS = [
     ("hipertensi_tidak_terkontrol", "Hipertensi Tidak Terkontrol"),
+    ("hipertensi_terkontrol", "Hipertensi Terkontrol"),
     ("penyakit_jantung_koroner_aritmia", "Penyakit Jantung Koroner / Aritmia"),
     ("gagal_jantung", "Gagal Jantung"),
     ("hipertiroid", "Hipertiroid"),
@@ -62,7 +63,9 @@ KONDISI_OPTIONS = [
     ("tukak_lambung_gerd", "Tukak Lambung / GERD"),
     ("gangguan_hati_berat", "Gangguan Hati Berat"),
     ("gangguan_ginjal_berat", "Gangguan Ginjal Berat"),
-    ("hamil", "Ibu Hamil"),
+    ("hamil_t1", "Ibu Hamil (Trimester 1)"),
+    ("hamil_t2", "Ibu Hamil (Trimester 2)"),
+    ("hamil_t3", "Ibu Hamil (Trimester 3)"),
     ("menyusui", "Ibu Menyusui"),
     ("lansia_65_plus", "Lansia >= 65 Tahun"),
 ]

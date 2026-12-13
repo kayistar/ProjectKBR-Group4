@@ -190,6 +190,34 @@ def test_t6_promethazine_and_sympathomimetic_safety():
             assert bad not in komp, f"Dekongestan ({bad}) lolos untuk hipertensi: {item['nama']}"
 
 
+def test_t7_clinical_threshold_refinements():
+    eng = KBRKnowledgeEngine()
+
+    # 1. Trimester kehamilan: Ibuprofen & PSE diblokir pada hamil_t1/t3; Paracetamol tetap diizinkan dengan status TanyaApoteker
+    rec_t1_preg = eng.recommend_t1(["SYMP:0000613"], durasi_hari=1, umur_tahun=28, kondisi=["hamil_t1"], top_n=10)
+    assert rec_t1_preg["triase"] == "TanyaApoteker"
+    assert len(rec_t1_preg["rekomendasi_produk"]) >= 1
+    for item in rec_t1_preg["rekomendasi_produk"]:
+        assert "ibuprofen" not in item["komposisi"].lower()
+
+    s_t3_ibu = eng.safe_substitution_t4(
+        next(p["slug"] for p in eng.products.values() if "ZAT-002" in p["zids"]),
+        "hamil_t3",
+    )
+    assert any("ductus arteriosus" in a.lower() for a in s_t3_ibu["alasan_penolakan"])
+    assert len(s_t3_ibu["alternatif_aman"]) >= 1
+
+    # 2. Diabetes: sediaan padat/tablet diprioritaskan di atas sirup manis
+    rec_dm = eng.recommend_t1(["SYMP:0000025"], durasi_hari=2, umur_tahun=45, kondisi=["diabetes_melitus"], top_n=5)
+    assert len(rec_dm["rekomendasi_produk"]) >= 1
+    first_prod = eng.products[rec_dm["rekomendasi_produk"][0]["slug"]]
+    assert not first_prod["is_liquid_sweet"], f"Produk sirup muncul di peringkat #1 untuk diabetes: {first_prod['nama']}"
+
+    # 3. Gangguan ginjal berat: PSE ditolak (eGFR < 50-60)
+    s_renal = eng.safe_substitution_t4("ACTIFED-PLUS-COUGH-SUPPRESS-SYR-MERAH-60ML-275", "gangguan_ginjal_berat")
+    assert any("egfr" in a.lower() for a in s_renal["alasan_penolakan"])
+
+
 if __name__ == "__main__":
     test_t1_five_scenarios()
     print("[PASS] T1: 5 skenario rekomendasi personal")
@@ -203,4 +231,6 @@ if __name__ == "__main__":
     print("[PASS] T5: 5 kartu edukasi & explainability")
     test_t6_promethazine_and_sympathomimetic_safety()
     print("[PASS] T6: Keamanan Promethazine (BPH/glaukoma/lansia) & PPA/Ephedrine/Ethylephedrine (hipertensi)")
+    test_t7_clinical_threshold_refinements()
+    print("[PASS] T7: Batasan klinis valid (Trimester kehamilan, Diabetes sediaan padat, Ginjal eGFR)")
     print("=== SEMUA UJI REGRESI LULUS 100% ===")

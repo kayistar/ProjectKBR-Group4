@@ -38,9 +38,17 @@ export default function ProfileCard({ meta, profile, savedAt, onChange }: Props)
   const set = (patch: Partial<Profile>) => setDraft((current) => ({ ...current, ...patch }))
   const toggleCondition = (id: string, checked: boolean) => {
     setDraft((current) => {
+      let base = current.kondisi
+      if (checked) {
+        if (id.startsWith('hamil_')) {
+          base = base.filter((item) => !item.startsWith('hamil_'))
+        } else if (id === 'hipertensi_terkontrol' || id === 'hipertensi_tidak_terkontrol') {
+          base = base.filter((item) => item !== 'hipertensi_terkontrol' && item !== 'hipertensi_tidak_terkontrol')
+        }
+      }
       const kondisi = checked
-        ? [...current.kondisi, id]
-        : current.kondisi.filter((item) => item !== id)
+        ? [...base, id]
+        : base.filter((item) => item !== id)
       return { ...current, kondisi }
     })
   }

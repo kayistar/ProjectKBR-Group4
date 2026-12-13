@@ -19,8 +19,6 @@ interface Props {
   onGoCatalog: () => void
 }
 
-const PAGE_SIZE = 12
-
 function pageWindow(page: number, total: number): number[] {
   const start = Math.max(1, Math.min(page - 2, total - 4))
   const end = Math.min(total, start + 4)
@@ -43,7 +41,15 @@ export default function DrugListView({
   const [query, setQuery] = useState('')
   const [symptoms, setSymptoms] = useState<string[]>([])
   const [page, setPage] = useState(1)
+  const [pageSizeMode, setPageSizeMode] = useState<'auto' | number>('auto')
+  const [isCompact, setIsCompact] = useState(() => (typeof window !== 'undefined' ? window.innerWidth <= 860 : false))
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null)
+
+  useEffect(() => {
+    const onResize = () => setIsCompact(window.innerWidth <= 860)
+    window.addEventListener('resize', onResize)
+    return () => window.removeEventListener('resize', onResize)
+  }, [])
   const [compare, setCompare] = useState<T2Response | null>(null)
   const [partners, setPartners] = useState<PartnerResponse | null>(null)
   const [subCondition, setSubCondition] = useState<string>(() => profile.kondisi[0] ?? '')
@@ -82,15 +88,16 @@ export default function DrugListView({
     })
   }, [meta.products, meta.symptoms, symptoms, query, activeSymptoms.length, topSlugs])
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
+  const pageSize = pageSizeMode === 'auto' ? (isCompact ? 10 : selectedSlug ? 12 : 15) : pageSizeMode
+  const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize))
   const currentPage = Math.min(page, totalPages)
-  const visible = filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)
-  const from = filtered.length ? (currentPage - 1) * PAGE_SIZE + 1 : 0
-  const to = Math.min(currentPage * PAGE_SIZE, filtered.length)
+  const visible = filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize)
+  const from = filtered.length ? (currentPage - 1) * pageSize + 1 : 0
+  const to = Math.min(currentPage * pageSize, filtered.length)
 
   useEffect(() => {
     setPage(1)
-  }, [query, symptoms])
+  }, [query, symptoms, pageSizeMode])
 
   useEffect(() => {
     if (!active || !focusProduct) return
@@ -150,7 +157,9 @@ export default function DrugListView({
   }, [selectedSlug, subCondition])
 
   useEffect(() => {
-    if (selectedSlug) detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    if (selectedSlug && window.innerWidth <= 860) {
+      detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
   }, [selectedSlug])
 
   const selected: MetaProduct | undefined = meta.products.find((product) => product.slug === selectedSlug)
@@ -232,7 +241,7 @@ export default function DrugListView({
         </div>
         <p className="section-hint">{filtered.length} dari {meta.products.length} obat</p>
       </div>
-      <div className="layout">
+      <div className={`layout${selected ? '' : ' single-col'}`}>
         <div>
           <section className="card">
             <div className="toolbar">
@@ -246,6 +255,24 @@ export default function DrugListView({
                   value={query}
                   onChange={(event) => setQuery(event.target.value)}
                 />
+              </div>
+              <div className="field" style={{ minWidth: 165 }}>
+                <label className="field-label" htmlFor="drug-page-size">Per halaman</label>
+                <select
+                  id="drug-page-size"
+                  className="input"
+                  value={String(pageSizeMode)}
+                  onChange={(event) => {
+                    const val = event.target.value
+                    setPageSizeMode(val === 'auto' ? 'auto' : Number(val))
+                  }}
+                >
+                  <option value="auto">Otomatis ({isCompact ? 10 : selectedSlug ? 12 : 15})</option>
+                  <option value="10">10 obat</option>
+                  <option value="15">15 obat</option>
+                  <option value="20">20 obat</option>
+                  <option value="30">30 obat</option>
+                </select>
               </div>
             </div>
             <div className="group-title">Filter keluhan</div>
@@ -280,6 +307,7 @@ export default function DrugListView({
                   <ProductRow
                     key={product.slug}
                     product={product}
+                    selected={selectedSlug === product.slug}
                     onSelect={setSelectedSlug}
                     onAdd={onAddToCart}
                     onEducation={onEducation}
@@ -330,8 +358,8 @@ export default function DrugListView({
           </section>
         </div>
 
-        <div ref={detailRef}>
-          {selected ? (
+        {selected && (
+          <div ref={detailRef} className="sticky-rail">
             <DetailPanel
               product={selected}
               compare={compare}
@@ -346,17 +374,8 @@ export default function DrugListView({
               onAdd={onAddToCart}
               onEducation={onEducation}
             />
-          ) : (
-            <aside className="card">
-              <div className="empty">
-                <div>
-                  <div className="empty-mark" aria-hidden="true">↗</div>
-                  Pilih obat untuk melihat perbandingan harga dan larangan kombinasi.
-                </div>
-              </div>
-            </aside>
-          )}
-        </div>
+          </div>
+        )}
       </div>
     </section>
   )

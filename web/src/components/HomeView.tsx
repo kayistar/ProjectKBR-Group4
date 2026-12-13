@@ -203,11 +203,16 @@ export default function HomeView({
 
       const el = runwayRef.current
       if (el) {
-        const rect = el.getBoundingClientRect()
-        const runwayDist = Math.max(1, el.offsetHeight - window.innerHeight)
-        const raw = Math.min(1, Math.max(0, -rect.top / runwayDist))
-        flowProgressRef.current = raw
-        setFlowProgress(raw)
+        if (window.innerWidth <= 960) {
+          flowProgressRef.current = 0
+          setFlowProgress(0)
+        } else {
+          const rect = el.getBoundingClientRect()
+          const runwayDist = Math.max(1, el.offsetHeight - window.innerHeight)
+          const raw = Math.min(1, Math.max(0, -rect.top / runwayDist))
+          flowProgressRef.current = raw
+          setFlowProgress(raw)
+        }
       }
 
       const dialEl = dialRunwayRef.current
