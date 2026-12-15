@@ -35,6 +35,7 @@ P_SHEET1 = os.path.join(ROOT, "data", "curation", "sheet1_zat_aktif.csv")
 P_SINONIM = os.path.join(ROOT, "data", "curation", "sinonim_zat.csv")
 P_ATURAN = os.path.join(ROOT, "data", "curation", "substansi_aturan_pakai.csv")
 P_KONTRA = os.path.join(ROOT, "data", "curation", "substansi_kontraindikasi.csv")
+P_KOND_OVERRIDE = os.path.join(ROOT, "data", "curation", "aturan_kondisi_khusus.csv")
 P_ALERGI = os.path.join(ROOT, "data", "curation", "substansi_alergi.csv")
 P_DURASI = os.path.join(ROOT, "data", "curation", "aturan_durasi.csv")
 P_SHEET2 = os.path.join(ROOT, "data", "curation", "sheet2_interaksi.csv")
@@ -99,6 +100,14 @@ zat_rows = load_csv(P_SHEET1)
 sinonim_rows = load_csv(P_SINONIM)
 aturan_map = {r["id_zat"].strip(): r for r in load_csv(P_ATURAN)}
 kontra_map = {r["id_zat"].strip(): r for r in load_csv(P_KONTRA)}
+kondisi_override_map = {}
+if os.path.exists(P_KOND_OVERRIDE):
+    for r in load_csv(P_KOND_OVERRIDE):
+        kondisi_override_map[(r["kondisi_id"].strip(), r["id_zat"].strip())] = (
+            r["status_override"].strip(),
+            r["catatan_klinis"].strip(),
+            r["sumber_rujukan"].strip(),
+        )
 alergi_map = {r["id_zat"].strip(): r for r in load_csv(P_ALERGI)}
 durasi_map = {r["obo_id"].strip(): r for r in load_csv(P_DURASI)}
 sheet2_rows = load_csv(P_SHEET2)
@@ -144,6 +153,7 @@ for slug, r in produk_map.items():
 # Condition column -> KondisPasien local class name + label
 KONDISI_SPEC = {
     "hipertensi_tidak_terkontrol": ("HipertensiTidakTerkontrol", "Hipertensi Tidak Terkontrol"),
+    "hipertensi_terkontrol": ("HipertensiTerkontrol", "Hipertensi Terkontrol"),
     "penyakit_jantung_koroner_aritmia": ("PenyakitJantungAritmia", "Penyakit Jantung Koroner / Aritmia"),
     "hipertiroid": ("Hipertiroid", "Hipertiroid"),
     "diabetes_melitus": ("DiabetesMelitus", "Diabetes Melitus"),
@@ -154,6 +164,9 @@ KONDISI_SPEC = {
     "gangguan_hati_berat": ("GangguanHatiBerat", "Gangguan Hati Berat"),
     "gangguan_ginjal_berat": ("GangguanGinjalBerat", "Gangguan Ginjal Berat"),
     "hamil": ("Kehamilan", "Ibu Hamil"),
+    "hamil_t1": ("KehamilanTrimester1", "Ibu Hamil (Trimester 1)"),
+    "hamil_t2": ("KehamilanTrimester2", "Ibu Hamil (Trimester 2)"),
+    "hamil_t3": ("KehamilanTrimester3", "Ibu Hamil (Trimester 3)"),
     "menyusui": ("Menyusui", "Ibu Menyusui"),
     "anak_bawah_2_tahun": ("AnakBawah2Tahun", "Anak Usia < 2 Tahun"),
     "lansia_65_plus": ("Lansia65Plus", "Lansia Usia >= 65 Tahun"),
@@ -394,10 +407,11 @@ for lname, lbl, parent in cls_hier:
     w(f'    <rdfs:subClassOf rdf:resource="{ptag}"/>')
     w("  </owl:Class>")
 
-# Declare 14 KondisiPasien subclasses & individuals
-for _, (klname, klbl) in KONDISI_SPEC.items():
+# Declare KondisiPasien subclasses & individuals (with trimester sub-hierarchy under Kehamilan)
+for col, (klname, klbl) in KONDISI_SPEC.items():
+    parent_cls = "Kehamilan" if col.startswith("hamil_") else "KondisiPasien"
     w(f'  <owl:Class rdf:about="{iri(klname)}">')
-    w(f'    <rdfs:subClassOf rdf:resource="{iri("KondisiPasien")}"/>')
+    w(f'    <rdfs:subClassOf rdf:resource="{iri(parent_cls)}"/>')
     w(f'    <rdfs:label xml:lang="id">{xml_safe(klbl)}</rdfs:label>')
     w("  </owl:Class>")
     w(f'  <owl:NamedIndividual rdf:about="{iri(klname)}">')
@@ -605,9 +619,17 @@ for r in zat_rows:
     for s_iri in infer_zat_indications(r.get("peran_farmakologis", "")):
         w(f'    <kbr:mengindikasikanGejalaZat rdf:resource="{s_iri}"/>')
 
-    # Link kontraindikasi & perluHatiHati at ZatAktif level (propagated to ProduktObat via property chain!)
+    # Link kontraindikasi & perluHatiHati at ZatAktif level (with override rules from aturan_kondisi_khusus.csv)
     for col, (klname, _) in KONDISI_SPEC.items():
-        val = (kt.get(col) or "").strip()
+        ov = kondisi_override_map.get((col, zid))
+        if ov:
+            val = ov[0]
+        elif col.startswith("hamil_"):
+            val = (kt.get("hamil") or "").strip()
+        elif col == "hipertensi_terkontrol":
+            val = "AmanDenganBatas"
+        else:
+            val = (kt.get(col) or "").strip()
         if val == "Kontraindikasi":
             w(f'    <kbr:kontraindikasiBagi rdf:resource="{iri(klname)}"/>')
             kontra_link_count += 1

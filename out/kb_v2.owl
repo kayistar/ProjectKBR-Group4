@@ -14,7 +14,7 @@
     <rdfs:label xml:lang="id">KB v2 Basis Pengetahuan Interaksi Obat Batuk-Pilek &amp; Swamedikasi (Group 4)</rdfs:label>
     <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v2.owl/2.0"/>
     <rdfs:comment xml:lang="id">KB v2 non-hardcode sesuai RENCANA_KERJA.md. Memuat 31 zat aktif + enzim CYP450 + ATC-4, aturan pakai/waktu konsumsi/umur/BB, 14 kondisi kontraindikasi, alergi OpenFDA, 22 gejala + durasi, 20 interaksi kurasi + DDInter domain (termasuk Unknown), 21 SumberBukti, dan 345+ produk apotek + herbal.</rdfs:comment>
-    <oboInOwl:date>2026-12-01T22:29:30.772268+07:00</oboInOwl:date>
+    <oboInOwl:date>2026-12-15T08:16:08.034518+07:00</oboInOwl:date>
     <oboInOwl:creator xml:lang="id">Group 4 KBR - Universitas Sebelas Maret</oboInOwl:creator>
   </owl:Ontology>
 
@@ -489,6 +489,14 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
     <rdfs:label xml:lang="id">Hipertensi Tidak Terkontrol</rdfs:label>
   </owl:NamedIndividual>
+  <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol">
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KondisiPasien"/>
+    <rdfs:label xml:lang="id">Hipertensi Terkontrol</rdfs:label>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
+    <rdfs:label xml:lang="id">Hipertensi Terkontrol</rdfs:label>
+  </owl:NamedIndividual>
   <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia">
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KondisiPasien"/>
     <rdfs:label xml:lang="id">Penyakit Jantung Koroner / Aritmia</rdfs:label>
@@ -568,6 +576,30 @@
   <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
     <rdfs:label xml:lang="id">Ibu Hamil</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1">
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <rdfs:label xml:lang="id">Ibu Hamil (Trimester 1)</rdfs:label>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <rdfs:label xml:lang="id">Ibu Hamil (Trimester 1)</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2">
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <rdfs:label xml:lang="id">Ibu Hamil (Trimester 2)</rdfs:label>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <rdfs:label xml:lang="id">Ibu Hamil (Trimester 2)</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3">
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <rdfs:label xml:lang="id">Ibu Hamil (Trimester 3)</rdfs:label>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
+    <rdfs:label xml:lang="id">Ibu Hamil (Trimester 3)</rdfs:label>
   </owl:NamedIndividual>
   <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui">
     <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KondisiPasien"/>
@@ -961,6 +993,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
     <kbr:dosisDewasa>200-400 mg tiap 4-6 jam</kbr:dosisDewasa>
@@ -1035,13 +1070,18 @@
     <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R01BA"/>
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -1078,6 +1118,7 @@
     <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R01BA"/>
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
@@ -1085,6 +1126,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -1124,10 +1168,13 @@
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000372"/>
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000139"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
-    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -1172,6 +1219,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -1210,6 +1260,9 @@
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000139"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -1251,6 +1304,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>8 mg 3 kali sehari</kbr:dosisDewasa>
@@ -1291,6 +1347,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>30 mg 2-3 kali sehari</kbr:dosisDewasa>
@@ -1328,6 +1387,9 @@
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0020027"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>200-400 mg tiap 4 jam</kbr:dosisDewasa>
@@ -1364,6 +1426,9 @@
     <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P08684"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>10-40 mg sekali sehari (maks 20 mg bila bersama Amlodipine)</kbr:dosisDewasa>
@@ -1400,6 +1465,9 @@
     <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P08684"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>10-80 mg sekali sehari</kbr:dosisDewasa>
@@ -1437,6 +1505,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>5-10 mg sekali sehari</kbr:dosisDewasa>
@@ -1472,6 +1543,9 @@
     <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_C09AA"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -1510,6 +1584,9 @@
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -1548,6 +1625,9 @@
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -1589,6 +1669,9 @@
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
     <kbr:dosisDewasa>Disesuaikan target INR (umumnya 2-10 mg/hari)</kbr:dosisDewasa>
@@ -1627,6 +1710,9 @@
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>75 mg sekali sehari</kbr:dosisDewasa>
@@ -1664,6 +1750,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
     <kbr:dosisDewasa>0.125-0.25 mg sekali sehari</kbr:dosisDewasa>
@@ -1701,6 +1790,9 @@
     <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P33261"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>20 mg sekali sehari (atau 20-40 mg tergantung indikasi)</kbr:dosisDewasa>
@@ -1737,6 +1829,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -1808,6 +1903,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>100-200 mg 1-2 kali sehari</kbr:dosisDewasa>
@@ -1845,6 +1943,9 @@
     <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P11712"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>200 mg sekali sehari</kbr:dosisDewasa>
@@ -1885,6 +1986,9 @@
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:dosisDewasa>50-400 mg sekali sehari</kbr:dosisDewasa>
     <kbr:dosisAnak>3-12 mg/kg sekali sehari (resep)</kbr:dosisAnak>
@@ -1919,6 +2023,9 @@
     <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_A16AX"/>
     <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P08684"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>Sesuai label produk terdaftar (mis. Garcia 1 kapsul 3x/hari)</kbr:dosisDewasa>
@@ -1956,6 +2063,9 @@
     <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P11712"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>Sesuai label produk terdaftar (jamu/OHT)</kbr:dosisDewasa>
@@ -1991,6 +2101,9 @@
     <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_A16AX"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:dosisDewasa>Sesuai label produk terdaftar (sachet/sirup jahe)</kbr:dosisDewasa>
@@ -2028,12 +2141,15 @@
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000372"/>
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000139"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
-    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
-    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
     <kbr:dosisDewasa>2.5 mg tiap 4-6 jam</kbr:dosisDewasa>
     <kbr:dosisAnak>6-12 th: 1.25 mg tiap 4-6 jam</kbr:dosisAnak>
     <kbr:dosisMgPerKg>Berbasis umur (non-mg/kg)</kbr:dosisMgPerKg>
@@ -2073,6 +2189,9 @@
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -2109,6 +2228,7 @@
     <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R01BA"/>
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
@@ -2117,6 +2237,9 @@
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -2153,6 +2276,7 @@
     <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R03CA"/>
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
@@ -2161,6 +2285,9 @@
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -2197,6 +2324,7 @@
     <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R03CA"/>
     <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
@@ -2205,6 +2333,9 @@
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
@@ -2247,6 +2378,9 @@
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
     <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
     <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
