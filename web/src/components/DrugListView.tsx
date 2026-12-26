@@ -157,8 +157,8 @@ export default function DrugListView({
   }, [selectedSlug, subCondition])
 
   useEffect(() => {
-    if (selectedSlug && window.innerWidth <= 860) {
-      detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    if (selectedSlug) {
+      window.scrollTo({ top: 0, behavior: 'smooth' })
     }
   }, [selectedSlug])
 
@@ -166,6 +166,32 @@ export default function DrugListView({
 
   function toggleSymptom(id: string, checked: boolean) {
     setSymptoms((current) => (checked ? [...current, id] : current.filter((item) => item !== id)))
+  }
+
+  if (selected) {
+    return (
+      <section className={`view${active ? ' active' : ''}`} aria-labelledby="title-bandingkan">
+        <div ref={detailRef}>
+          <DetailPanel
+            product={selected}
+            compare={compare}
+            partners={partners}
+            kondisiList={meta.kondisi_list}
+            subCondition={subCondition}
+            onSubConditionChange={setSubCondition}
+            substitution={substitution}
+            subLoading={subLoading}
+            loading={detailLoading}
+            onBack={() => {
+              setSelectedSlug(null)
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }}
+            onAdd={onAddToCart}
+            onEducation={onEducation}
+          />
+        </div>
+      </section>
+    )
   }
 
   return (
@@ -241,7 +267,7 @@ export default function DrugListView({
         </div>
         <p className="section-hint">{filtered.length} dari {meta.products.length} obat</p>
       </div>
-      <div className={`layout${selected ? '' : ' single-col'}`}>
+      <div className="layout single-col">
         <div>
           <section className="card">
             <div className="toolbar">
@@ -358,24 +384,6 @@ export default function DrugListView({
           </section>
         </div>
 
-        {selected && (
-          <div ref={detailRef} className="sticky-rail">
-            <DetailPanel
-              product={selected}
-              compare={compare}
-              partners={partners}
-              kondisiList={meta.kondisi_list}
-              subCondition={subCondition}
-              onSubConditionChange={setSubCondition}
-              substitution={substitution}
-              subLoading={subLoading}
-              loading={detailLoading}
-              onBack={() => setSelectedSlug(null)}
-              onAdd={onAddToCart}
-              onEducation={onEducation}
-            />
-          </div>
-        )}
       </div>
     </section>
   )

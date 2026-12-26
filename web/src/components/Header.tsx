@@ -11,7 +11,8 @@ interface Props {
 
 function summary(profile: Profile): string {
   const bits: string[] = []
-  if (profile.nama) bits.push(profile.nama)
+  if (profile.jenis_kelamin === 'L') bits.push('Laki-laki')
+  else if (profile.jenis_kelamin === 'P') bits.push('Perempuan')
   if (profile.umur !== '') bits.push(`${profile.umur} th`)
   if (profile.kondisi.length) bits.push(`${profile.kondisi.length} kondisi`)
   if (profile.alergi) bits.push('alergi')

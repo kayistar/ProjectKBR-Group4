@@ -22,6 +22,13 @@ export interface Zat {
   id: string
   nama: string
   kategori: string
+  peran?: string
+}
+
+export interface AlergiOption {
+  value: string
+  label: string
+  detail?: string
 }
 
 export interface Kondisi {
@@ -33,11 +40,14 @@ export interface Meta {
   products: MetaProduct[]
   symptoms: Symptom[]
   zat_list: Zat[]
+  alergi_options?: AlergiOption[]
   kondisi_list: Kondisi[]
 }
 
+export type Gender = '' | 'L' | 'P'
+
 export interface Profile {
-  nama: string
+  jenis_kelamin: Gender
   umur: string
   alergi: string
   rutin: string

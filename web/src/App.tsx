@@ -203,7 +203,7 @@ export default function App() {
           onCatalog={() => setView('katalog')}
           onEducation={openEducation}
         />
-        <EducationView active={view === 'edukasi'} initialProduct={eduProduct} />
+        <EducationView active={view === 'edukasi'} initialProduct={eduProduct} cart={cart} meta={meta} />
       </div>
 
       <footer className="footer">

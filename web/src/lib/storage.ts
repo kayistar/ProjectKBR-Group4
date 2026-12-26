@@ -1,10 +1,10 @@
-import type { Profile } from '../types'
+import type { Gender, Profile } from '../types'
 
 const PROFILE_KEY = 'kbr_care_profile_v1'
 const CART_KEY = 'kbr_care_cart_v1'
 
 const DEFAULT_PROFILE: Profile = {
-  nama: '',
+  jenis_kelamin: '',
   umur: '',
   alergi: '',
   rutin: '',
@@ -16,8 +16,9 @@ export function loadProfile(): Profile {
     const raw = localStorage.getItem(PROFILE_KEY)
     if (!raw) return DEFAULT_PROFILE
     const parsed = JSON.parse(raw) as Partial<Profile>
+    const jk: Gender = parsed.jenis_kelamin === 'L' || parsed.jenis_kelamin === 'P' ? parsed.jenis_kelamin : ''
     return {
-      nama: typeof parsed.nama === 'string' ? parsed.nama : '',
+      jenis_kelamin: jk,
       umur: typeof parsed.umur === 'string' ? parsed.umur : '',
       alergi: typeof parsed.alergi === 'string' ? parsed.alergi : '',
       rutin: typeof parsed.rutin === 'string' ? parsed.rutin : '',

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public" xml:base="">
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="duplicate:http://purl.obolibrary.org/obo/chebi.owl" uri="chebi_modul.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="duplicate:http://purl.obolibrary.org/obo/chebi.owl" uri="chebi_modul_clean.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="duplicate:http://purl.obolibrary.org/obo/chebi.owl" uri="referensi_modul.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="http://purl.obolibrary.org/obo/dron.owl" uri="dron_modul.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="http://purl.obolibrary.org/obo/kbr-group4/dinto_modul.owl" uri="dinto_modul.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="http://purl.obolibrary.org/obo/kbr-group4/enzim_modul.owl" uri="enzim_modul.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="duplicate:http://purl.obolibrary.org/obo/kbr-group4/kb_referensi_lengkap.owl" uri="kb_referensi_lengkap.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="duplicate:http://purl.obolibrary.org/obo/kbr-group4/kb_referensi_lengkap.owl" uri="kb_v1_lengkap.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="http://purl.obolibrary.org/obo/kbr-group4/kb_v2.owl" uri="kb_v2_reasoned.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="http://purl.obolibrary.org/obo/kbr-group4/kb_v2_lengkap.owl" uri="kb_v2_lengkap.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797298022014" name="http://purl.obolibrary.org/obo/symp.owl" uri="symptom_modul.owl"/>
+    </group>
+</catalog>

@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
-import type { Meta, Profile } from '../types'
+import { splitList } from '../lib/storage'
+import type { Gender, Meta, Profile } from '../types'
+import SearchMultiSelect, { type SelectOption } from './SearchMultiSelect'
 
 interface Props {
   meta: Meta
@@ -8,9 +10,28 @@ interface Props {
   onChange: (profile: Profile) => void
 }
 
+const FEMALE_ADULT_CONDITIONS = new Set(['hamil_t1', 'hamil_t2', 'hamil_t3', 'menyusui'])
+
+function isEligibleForPregnancy(gender: Gender, umurRaw: string): boolean {
+  if (gender !== 'P') return false
+  const trimmed = umurRaw.trim()
+  if (trimmed === '') return false
+  const age = Number(trimmed)
+  return Number.isFinite(age) && age >= 19
+}
+
+function sanitizeConditions(kondisi: string[], gender: Gender, umurRaw: string): string[] {
+  const allowPregnancy = isEligibleForPregnancy(gender, umurRaw)
+  return kondisi.filter((id) => {
+    if (FEMALE_ADULT_CONDITIONS.has(id) && !allowPregnancy) return false
+    if (id === 'pembesaran_prostat_bph' && gender === 'P') return false
+    return true
+  })
+}
+
 function sameProfile(a: Profile, b: Profile): boolean {
   return (
-    a.nama === b.nama &&
+    a.jenis_kelamin === b.jenis_kelamin &&
     a.umur === b.umur &&
     a.alergi === b.alergi &&
     a.rutin === b.rutin &&
@@ -27,16 +48,57 @@ export default function ProfileCard({ meta, profile, savedAt, onChange }: Props)
   }, [profile])
 
   const isDirty = useMemo(() => !sameProfile(draft, profile), [draft, profile])
-  const hasSavedData = Boolean(profile.nama || profile.umur || profile.kondisi.length || profile.alergi || profile.rutin)
-  const hasDraftData = Boolean(draft.nama || draft.umur || draft.kondisi.length || draft.alergi || draft.rutin)
+  const hasSavedData = Boolean(profile.jenis_kelamin || profile.umur || profile.kondisi.length || profile.alergi || profile.rutin)
+  const hasDraftData = Boolean(draft.jenis_kelamin || draft.umur || draft.kondisi.length || draft.alergi || draft.rutin)
 
   const kondisiLabelMap = useMemo(
     () => new Map(meta.kondisi_list.map((item) => [item.id, item.label])),
     [meta.kondisi_list],
   )
 
-  const set = (patch: Partial<Profile>) => setDraft((current) => ({ ...current, ...patch }))
+  const rutinOptions = useMemo<SelectOption[]>(
+    () =>
+      meta.zat_list.map((z) => ({
+        value: z.nama,
+        label: z.nama,
+        detail: z.peran || z.kategori,
+      })),
+    [meta.zat_list],
+  )
+
+  const alergiOptions = useMemo<SelectOption[]>(() => {
+    if (meta.alergi_options?.length) {
+      return meta.alergi_options.map((a) => ({
+        value: a.value,
+        label: a.label,
+        detail: a.detail,
+      }))
+    }
+    return rutinOptions
+  }, [meta.alergi_options, rutinOptions])
+
+  const allowPregnancy = isEligibleForPregnancy(draft.jenis_kelamin, draft.umur)
+  const ageNum = draft.umur.trim() === '' ? null : Number(draft.umur)
+
+  const updateGender = (jenis_kelamin: Gender) => {
+    setDraft((current) => ({
+      ...current,
+      jenis_kelamin,
+      kondisi: sanitizeConditions(current.kondisi, jenis_kelamin, current.umur),
+    }))
+  }
+
+  const updateAge = (umur: string) => {
+    setDraft((current) => ({
+      ...current,
+      umur,
+      kondisi: sanitizeConditions(current.kondisi, current.jenis_kelamin, umur),
+    }))
+  }
+
   const toggleCondition = (id: string, checked: boolean) => {
+    if (checked && FEMALE_ADULT_CONDITIONS.has(id) && !allowPregnancy) return
+    if (checked && id === 'pembesaran_prostat_bph' && draft.jenis_kelamin === 'P') return
     setDraft((current) => {
       let base = current.kondisi
       if (checked) {
@@ -46,32 +108,37 @@ export default function ProfileCard({ meta, profile, savedAt, onChange }: Props)
           base = base.filter((item) => item !== 'hipertensi_terkontrol' && item !== 'hipertensi_tidak_terkontrol')
         }
       }
-      const kondisi = checked
-        ? [...base, id]
-        : base.filter((item) => item !== id)
+      const kondisi = checked ? [...base, id] : base.filter((item) => item !== id)
       return { ...current, kondisi }
     })
   }
 
   function handleSave(event: React.FormEvent) {
     event.preventDefault()
+    const cleanKondisi = sanitizeConditions(draft.kondisi, draft.jenis_kelamin, draft.umur)
     onChange({
       ...draft,
-      nama: draft.nama.trim(),
       umur: draft.umur.trim(),
       alergi: draft.alergi.trim(),
       rutin: draft.rutin.trim(),
+      kondisi: cleanKondisi,
     })
   }
 
   function handleReset() {
-    const empty: Profile = { nama: '', umur: '', alergi: '', rutin: '', kondisi: [] }
+    const empty: Profile = { jenis_kelamin: '', umur: '', alergi: '', rutin: '', kondisi: [] }
     setDraft(empty)
     onChange(empty)
   }
 
   const displayTarget = isDirty ? draft : profile
   const displayKondisi = displayTarget.kondisi.map((id) => kondisiLabelMap.get(id) ?? id)
+  const displayGender =
+    displayTarget.jenis_kelamin === 'L'
+      ? 'Laki-laki'
+      : displayTarget.jenis_kelamin === 'P'
+        ? 'Perempuan'
+        : 'Belum dipilih'
 
   return (
     <section className="card profile-top" id="profile-card" aria-labelledby="title-profile">
@@ -89,42 +156,110 @@ export default function ProfileCard({ meta, profile, savedAt, onChange }: Props)
                 : 'Belum ada data tersimpan'}
           </p>
         </div>
+
         <div className="profile-split">
           <div>
             <div className="form-grid">
               <div className="field">
-                <label className="field-label" htmlFor="p-nama">Nama panggilan (opsional)</label>
-                <input id="p-nama" className="input" type="text" placeholder="Contoh: Rani" value={draft.nama} onChange={(event) => set({ nama: event.target.value })} />
+                <label className="field-label" htmlFor="p-jk">Jenis kelamin</label>
+                <div className="gender-group" id="p-jk" role="radiogroup" aria-label="Jenis kelamin">
+                  <button
+                    type="button"
+                    role="radio"
+                    aria-checked={draft.jenis_kelamin === 'L'}
+                    className={`gender-btn${draft.jenis_kelamin === 'L' ? ' active' : ''}`}
+                    onClick={() => updateGender(draft.jenis_kelamin === 'L' ? '' : 'L')}
+                  >
+                    Laki-laki
+                  </button>
+                  <button
+                    type="button"
+                    role="radio"
+                    aria-checked={draft.jenis_kelamin === 'P'}
+                    className={`gender-btn${draft.jenis_kelamin === 'P' ? ' active' : ''}`}
+                    onClick={() => updateGender(draft.jenis_kelamin === 'P' ? '' : 'P')}
+                  >
+                    Perempuan
+                  </button>
+                </div>
               </div>
               <div className="field">
-                <label className="field-label" htmlFor="p-umur">Umur</label>
-                <input id="p-umur" className="input" type="number" min={0} max={120} placeholder="Contoh: 28" value={draft.umur} onChange={(event) => set({ umur: event.target.value })} />
+                <label className="field-label" htmlFor="p-umur">Umur (tahun)</label>
+                <input
+                  id="p-umur"
+                  className="input"
+                  type="number"
+                  min={0}
+                  max={120}
+                  placeholder="Contoh: 28"
+                  value={draft.umur}
+                  onChange={(event) => updateAge(event.target.value)}
+                />
               </div>
             </div>
+
             <div className="field" style={{ marginTop: 10 }}>
-              <label className="field-label" htmlFor="p-alergi">Alergi obat</label>
-              <input id="p-alergi" className="input" type="text" placeholder="Pisahkan dengan koma, mis. paracetamol, nsaid" value={draft.alergi} onChange={(event) => set({ alergi: event.target.value })} />
+              <label className="field-label" htmlFor="p-alergi">Alergi obat (sesuai basis pengetahuan)</label>
+              <SearchMultiSelect
+                id="p-alergi"
+                placeholder="Cari & pilih alergi, mis. Paracetamol, NSAID…"
+                options={alergiOptions}
+                selected={splitList(draft.alergi)}
+                onChange={(items) => setDraft((current) => ({ ...current, alergi: items.join(', ') }))}
+              />
             </div>
+
             <div className="field" style={{ marginTop: 10 }}>
-              <label className="field-label" htmlFor="p-rutin">Obat rutin</label>
-              <input id="p-rutin" className="input" type="text" list="zat-list" placeholder="Pisahkan dengan koma, mis. digoxin, warfarin" value={draft.rutin} onChange={(event) => set({ rutin: event.target.value })} />
+              <label className="field-label" htmlFor="p-rutin">Obat rutin (sesuai basis pengetahuan)</label>
+              <SearchMultiSelect
+                id="p-rutin"
+                placeholder="Cari & pilih obat rutin, mis. Digoxin, Warfarin…"
+                options={rutinOptions}
+                selected={splitList(draft.rutin)}
+                onChange={(items) => setDraft((current) => ({ ...current, rutin: items.join(', ') }))}
+              />
             </div>
           </div>
+
           <div>
             <div className="group-title" style={{ marginTop: 0 }}>Kondisi khusus</div>
             <div className="chips">
-              {meta.kondisi_list.map((condition) => (
-                <label className="chip" key={condition.id}>
-                  <input
-                    type="checkbox"
-                    value={condition.id}
-                    checked={draft.kondisi.includes(condition.id)}
-                    onChange={(event) => toggleCondition(condition.id, event.target.checked)}
-                  />
-                  <span>{condition.label}</span>
-                </label>
-              ))}
+              {meta.kondisi_list.map((condition) => {
+                const isPreg = FEMALE_ADULT_CONDITIONS.has(condition.id)
+                const isBphFemale = condition.id === 'pembesaran_prostat_bph' && draft.jenis_kelamin === 'P'
+                const disabled = (isPreg && !allowPregnancy) || isBphFemale
+                const title = isPreg && !allowPregnancy
+                  ? 'Hanya tersedia untuk Perempuan usia >= 19 tahun'
+                  : isBphFemale
+                    ? 'Hanya berlaku untuk Laki-laki'
+                    : undefined
+                return (
+                  <label
+                    className={`chip${disabled ? ' disabled' : ''}`}
+                    key={condition.id}
+                    title={title}
+                  >
+                    <input
+                      type="checkbox"
+                      value={condition.id}
+                      disabled={disabled}
+                      checked={!disabled && draft.kondisi.includes(condition.id)}
+                      onChange={(event) => toggleCondition(condition.id, event.target.checked)}
+                    />
+                    <span>{condition.label}</span>
+                  </label>
+                )
+              })}
             </div>
+            {!allowPregnancy && (
+              <p className="section-hint" style={{ marginTop: 8 }}>
+                {draft.jenis_kelamin === 'L'
+                  ? 'Opsi Ibu Hamil & Menyusui dinonaktifkan untuk Laki-laki.'
+                  : draft.jenis_kelamin === 'P' && ageNum !== null && ageNum < 19
+                    ? 'Opsi Ibu Hamil & Menyusui tidak aktif untuk usia di bawah 19 tahun.'
+                    : 'Pilih Perempuan & isi umur ≥ 19 tahun untuk mengaktifkan opsi Ibu Hamil / Menyusui.'}
+              </p>
+            )}
           </div>
         </div>
 
@@ -159,8 +294,8 @@ export default function ProfileCard({ meta, profile, savedAt, onChange }: Props)
             </div>
             <div className="confirm-grid">
               <div className="confirm-item">
-                <strong>Nama</strong>
-                <span>{displayTarget.nama || '-'}</span>
+                <strong>Jenis kelamin</strong>
+                <span>{displayGender}</span>
               </div>
               <div className="confirm-item">
                 <strong>Umur</strong>

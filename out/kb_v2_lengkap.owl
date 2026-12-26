@@ -20,7 +20,7 @@
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v2_lengkap.owl">
         <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v2_lengkap.owl/2.0"/>
         <oboInOwl:creator xml:lang="id">Group 4 KBR - Universitas Sebelas Maret</oboInOwl:creator>
-        <oboInOwl:date>2026-12-01T22:29:30.772268+07:00</oboInOwl:date>
+        <oboInOwl:date>2026-12-15T08:16:08.034518+07:00</oboInOwl:date>
         <rdfs:comment xml:lang="id">KB v2 non-hardcode sesuai RENCANA_KERJA.md. Memuat 31 zat aktif + enzim CYP450 + ATC-4, aturan pakai/waktu konsumsi/umur/BB, 14 kondisi kontraindikasi, alergi OpenFDA, 22 gejala + durasi, 20 interaksi kurasi + DDInter domain (termasuk Unknown), 21 SumberBukti, dan 345+ produk apotek + herbal.</rdfs:comment>
         <rdfs:label xml:lang="id">KB v2 Basis Pengetahuan Interaksi Obat Batuk-Pilek &amp; Swamedikasi (Group 4)</rdfs:label>
     </owl:Ontology>
@@ -26989,6 +26989,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     
 
 
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KondisiPasien"/>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol">
@@ -27117,6 +27125,30 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KondisiPasien"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
     </owl:Class>
     
 
@@ -27609,6 +27641,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5383"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_J01MA"/>
@@ -27652,6 +27687,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_B01AA"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
@@ -27691,6 +27729,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:menghasilkanInteraksi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#int_INT-007"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
         <kbr:aksiBawahBatas>Ikuti batas usia kemasan produk</kbr:aksiBawahBatas>
@@ -27728,6 +27769,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
@@ -27735,7 +27777,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
         <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep dokter</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
@@ -27772,6 +27817,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
@@ -27779,7 +27825,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
         <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep dokter</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
@@ -27821,6 +27870,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:aksiBawahBatas>Obat keras / resep dokter</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>ResepDokter</kbr:bbMinSwamedikasi>
@@ -27892,6 +27944,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
         <kbr:aksiBawahBatas>Konsultasi dokter bila &lt;2 th</kbr:aksiBawahBatas>
@@ -27932,6 +27987,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
         <kbr:aksiBawahBatas>Konsultasi dokter bila &lt;2 th</kbr:aksiBawahBatas>
@@ -27966,6 +28024,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5855"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_C09AA"/>
         <kbr:menghasilkanInteraksi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#int_INT-014"/>
@@ -28040,6 +28101,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:aksiBawahBatas>Konsultasi dokter/apoteker bila &lt;2 th</kbr:aksiBawahBatas>
@@ -28076,6 +28140,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P10635"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4480"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46081"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4634"/>
@@ -28089,9 +28154,11 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000372"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
-        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
         <kbr:aksiBawahBatas>Konsultasi dokter/apoteker untuk anak &lt;6 th</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>12</kbr:bbMinSwamedikasi>
@@ -28130,6 +28197,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_B01AC"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:aksiBawahBatas>Obat keras / resep dokter</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>ResepDokter</kbr:bbMinSwamedikasi>
@@ -28165,6 +28235,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_C10AA"/>
         <kbr:aksiBawahBatas>Obat keras / resep dokter</kbr:aksiBawahBatas>
@@ -28204,6 +28277,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:menghasilkanInteraksi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#int_INT-008"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
         <kbr:aksiBawahBatas>Ikuti batas usia kemasan produk jamu/OHT</kbr:aksiBawahBatas>
@@ -28285,6 +28361,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
@@ -28322,6 +28401,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P11712"/>
         <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P33261"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_J02AC"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
@@ -28427,6 +28509,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
         <kbr:chebiID>CHEBI:4634</kbr:chebiID>
@@ -28462,6 +28547,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_39548"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_J02AB"/>
@@ -28498,8 +28586,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ZatAktif"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4551"/>
@@ -28512,7 +28602,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
         <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep</kbr:aksiBawahBatas>
@@ -28557,6 +28650,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000372"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
         <kbr:chebiID>CHEBI:51380</kbr:chebiID>
@@ -28592,6 +28688,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_6801"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_A10BB"/>
@@ -28632,6 +28731,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000614"/>
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0020027"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
         <kbr:aksiBawahBatas>Tidak untuk anak &lt;2 th</kbr:aksiBawahBatas>
@@ -28669,6 +28771,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#TukakLambungGERD"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_100241"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_10033"/>
@@ -28738,6 +28843,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_9150"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_J02AC"/>
@@ -28782,6 +28890,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:menghasilkanInteraksi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#int_INT-003"/>
         <kbr:menghasilkanInteraksi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#int_INT-004"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:aksiBawahBatas>Swamedikasi herbal dewasa; hindari pada anak</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>40</kbr:bbMinSwamedikasi>
@@ -28819,6 +28930,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_A10BA"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:aksiBawahBatas>Obat keras / resep dokter</kbr:aksiBawahBatas>
@@ -28861,6 +28975,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:aksiBawahBatas>Swamedikasi hanya dewasa &gt;=18 th</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>40</kbr:bbMinSwamedikasi>
@@ -28896,6 +29013,7 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GagalJantung"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4551"/>
         <kbr:memilikiInteraksiDengan rdf:resource="http://purl.obolibrary.org/obo/CHEBI_5383"/>
@@ -28907,7 +29025,10 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
@@ -28946,13 +29067,17 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Hipertiroid"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R01BA"/>
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000869"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#DiabetesMelitus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanGinjalBerat"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep dokter</kbr:aksiBawahBatas>
@@ -28988,14 +29113,17 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:dimetabolismeOleh rdf:resource="http://purl.obolibrary.org/obo/PR_P10635"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_R06AX"/>
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000139"/>
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000372"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
-        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
-        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#ProstatBPH"/>
         <kbr:aksiBawahBatas>Tidak untuk anak &lt;6 th tanpa resep</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
         <kbr:chebiID>CHEBI:84116</kbr:chebiID>
@@ -29037,6 +29165,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:mengindikasikanGejalaZat rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000372"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:perluHatiHatiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#PenyakitJantungAritmia"/>
         <kbr:aksiBawahBatas>KONTRAINDIKASI mutlak anak &lt;2 th (risiko depresi napas fatal)</kbr:aksiBawahBatas>
         <kbr:bbMinSwamedikasi>20</kbr:bbMinSwamedikasi>
@@ -29072,6 +29203,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#AnakBawah2Tahun"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GangguanHatiBerat"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+        <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
         <kbr:kontraindikasiBagi rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Menyusui"/>
         <kbr:memilikiKelasATC4 rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#atc4_C10AA"/>
         <kbr:aksiBawahBatas>Obat keras / resep dokter</kbr:aksiBawahBatas>
@@ -29465,6 +29599,14 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     
 
 
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol -->
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol">
@@ -29493,6 +29635,30 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3"/>
     </owl:NamedIndividual>
     
 
@@ -48676,6 +48842,9 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#GlaukomaSudutSempit">
         <rdfs:label xml:lang="id">Glaukoma Sudut Sempit</rdfs:label>
     </rdf:Description>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTerkontrol">
+        <rdfs:label xml:lang="id">Hipertensi Terkontrol</rdfs:label>
+    </rdf:Description>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#HipertensiTidakTerkontrol">
         <rdfs:label xml:lang="id">Hipertensi Tidak Terkontrol</rdfs:label>
     </rdf:Description>
@@ -48687,6 +48856,15 @@ The &apos;adverse event&apos; defined in the above paper has now been changed to
     </rdf:Description>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Kehamilan">
         <rdfs:label xml:lang="id">Ibu Hamil</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester1">
+        <rdfs:label xml:lang="id">Ibu Hamil (Trimester 1)</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester2">
+        <rdfs:label xml:lang="id">Ibu Hamil (Trimester 2)</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#KehamilanTrimester3">
+        <rdfs:label xml:lang="id">Ibu Hamil (Trimester 3)</rdfs:label>
     </rdf:Description>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/kbr-group4/kb_v1.owl#Lansia65Plus">
         <rdfs:label xml:lang="id">Lansia Usia &gt;= 65 Tahun</rdfs:label>

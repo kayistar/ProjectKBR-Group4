@@ -228,13 +228,45 @@ class KBRHandler(BaseHTTPRequestHandler):
                 for p in sorted(ENGINE.products.values(), key=lambda x: x["nama"])
             ]
             zat_list = [
-                {"id": zid, "nama": z["nama_zat"], "kategori": z["kategori"]}
+                {
+                    "id": zid,
+                    "nama": z["nama_zat"],
+                    "kategori": z["kategori"],
+                    "peran": z.get("peran_farmakologis", ""),
+                }
                 for zid, z in sorted(ENGINE.zat_by_id.items(), key=lambda x: x[1]["nama_zat"])
             ]
+            # Pilihan alergi berbasis Knowledge Base: seluruh 35 zat + golongan alergen terkurasi
+            alergi_options = []
+            seen_al = set()
+            for zid, z in sorted(ENGINE.zat_by_id.items(), key=lambda x: x[1]["nama_zat"]):
+                nama = z["nama_zat"]
+                al = ENGINE.alergi_map.get(zid, {})
+                gol = al.get("golongan_alergen", "")
+                key = nama.lower()
+                if key not in seen_al:
+                    seen_al.add(key)
+                    alergi_options.append({
+                        "value": nama,
+                        "label": nama,
+                        "detail": gol or z.get("peran_farmakologis", ""),
+                    })
+            for kw, lbl, det in [
+                ("NSAID", "NSAID (Aspirin / Ibuprofen / Asam Mefenamat)", "Golongan antiinflamasi non-steroid"),
+                ("Aspirin", "Aspirin (Alergi Silang NSAID)", "Golongan salisilat / NSAID"),
+                ("Fenotiazin", "Fenotiazin (Promethazine / Chlorpromazine)", "Golongan antihistamin fenotiazin"),
+                ("Simpatomimetik", "Simpatomimetik Amina (PSE / PPA / Ephedrine)", "Golongan dekongestan oral"),
+                ("Penisilin", "Penisilin / Beta-Laktam (Amoxicillin)", "Golongan antibiotik beta-laktam"),
+                ("Sulfit", "Sulfit (Pengawet Sediaan Sirup)", "Pemicu hipersensitivitas pada sediaan tertentu"),
+            ]:
+                if kw.lower() not in seen_al:
+                    seen_al.add(kw.lower())
+                    alergi_options.append({"value": kw, "label": lbl, "detail": det})
             self._send_json({
                 "symptoms": symptoms,
                 "products": products,
                 "zat_list": zat_list,
+                "alergi_options": alergi_options,
                 "kondisi_list": [{"id": k, "label": v} for k, v in KONDISI_OPTIONS],
             })
             return
@@ -306,9 +338,10 @@ def main():
     host = os.environ.get("HOST", "0.0.0.0")
     port = int(os.environ.get("PORT", "8000"))
     server = ThreadingHTTPServer((host, port), KBRHandler)
-    print(f"PharmGuard server berjalan di http://{host}:{port}")
-    print("UI React dilayani dari web/dist (jalankan `npm run build` di folder web bila kosong).")
-    print("Tekan Ctrl+C untuk berhenti.")
+    display_host = "localhost" if host == "0.0.0.0" else host
+    print(f"PharmGuard server berjalan di http://{display_host}:{port} (bind {host}:{port})")
+    print("UI React dilayani dari web/dist (jalankan `npm --prefix web run build` bila kosong).")
+    print("Biarkan terminal ini tetap terbuka selama mengakses web. Tekan Ctrl+C untuk berhenti.")
     try:
         server.serve_forever()
     except KeyboardInterrupt:
