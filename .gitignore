@@ -85,3 +85,9 @@ Desktop.ini
 # Web app (React/Vite)
 web/node_modules/
 web/dist/
+
+# Dokumen laporan, artikel referensi, log, dan arsip legacy (disimpan di luar repo)
+docs/
+artikel/
+logs/
+archive_legacy/
